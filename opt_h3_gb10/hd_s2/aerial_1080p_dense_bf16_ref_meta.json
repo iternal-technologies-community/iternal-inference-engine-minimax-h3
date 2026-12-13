@@ -1,0 +1,17 @@
+{
+  "tag": "aerial_1080p_dense_bf16_ref",
+  "task": "aerial_forest_1080p",
+  "clip_id": "aerial-helicopter-forest-1080p",
+  "resolution": "1920x1088",
+  "frames": 90,
+  "quant_mode": "bf16_folded_adaln",
+  "dit_cuda_gib": 37.91,
+  "decode_s": 32.81,
+  "mode": "geoshrink_post",
+  "elapsed_s": 4093.39,
+  "steps": 50,
+  "computed_steps": 33,
+  "skipped_steps": 16,
+  "sec_per_computed_step": 124.042,
+  "losa_mean_density": 1.0
+}

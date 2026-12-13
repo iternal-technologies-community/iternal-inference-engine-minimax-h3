@@ -1,0 +1,29 @@
+{
+  "tag": "e3c_gold04_640p_h3native_ultradry_260tok",
+  "task": "prompt_direct_h3_native",
+  "clip_id": "gold-04-boardroom-strategy-multicut-6s",
+  "resolution": "640x352",
+  "frames": 124,
+  "quant_mode": "nvlabs_fp8_no_fc2",
+  "sparse_backend": "sol_attn",
+  "dit_cuda_gib": 24.64,
+  "elapsed_s": 131.14,
+  "encode_s": 1.906,
+  "decode_s": 6.56,
+  "prompt_chars": 891,
+  "prompt_words": 138,
+  "audio_metrics": {
+    "rms_dbfs": -34.2,
+    "quiet_floor_dbfs": -63.25,
+    "dynamic_range_db": 36.63,
+    "spectral_flatness": 0.4819,
+    "tonal_sustain_ratio": 0.1332,
+    "sustained_energy_frac": 0.0458,
+    "music_score": 0.4073
+  },
+  "music_ratio": 0.4073,
+  "verdict": "pass",
+  "note": "Direct H3-Native Prompt E3: 891 chars (~222 tok), encode=1.906s, denoise=131.14s | Audio music_score=0.407, sustained_frac=0.046, quiet_floor=-63.2 dBFS.",
+  "ref_mp4": "./opt_h3_gb10/exp_overnight/e3a_gold04_640p_verbose_1344tok.mp4",
+  "ref_desc": "E3-A Verbose Baseline (music_score=0.544)"
+}

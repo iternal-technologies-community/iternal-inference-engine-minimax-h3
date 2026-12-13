@@ -1,0 +1,36 @@
+{
+  "b2_sol_attn_1080p": {
+    "S": 50688,
+    "H": 42,
+    "D": 128,
+    "sink_tokens": 1536,
+    "dense_sdpa_ms": 640.07,
+    "sol_attn_triton_ms": 267.61,
+    "sol_attn_triton_speedup": 2.39,
+    "sol_attn_triton_cos": 0.999968,
+    "sol_attn_triton_prefix_maxerr": 0.00195,
+    "sol_attn_cute_backend": "cute_sm120",
+    "sol_attn_cute_ms": 158.55,
+    "sol_attn_cute_speedup": 4.04,
+    "sol_attn_cute_cos": 0.999968,
+    "sol_attn_cute_prefix_maxerr": 0.00195
+  },
+  "b1_sol_h3_vae_1080p": {
+    "shape": [
+      90,
+      1088,
+      1920
+    ],
+    "official_36L_b12_s": 69.43,
+    "official_36L_peak_gib": 17.62,
+    "sol_24L_ref_load_s": 38.93,
+    "sol_24L_ref_run1_s": 26.46,
+    "sol_24L_ref_run2_s": 25.07,
+    "sol_24L_peak_gib": 42.52,
+    "speedup_vs_36L_b12": 2.77,
+    "psnr_sol_vs_36L_db": 40.02,
+    "ssim_sol_vs_36L": 0.98946,
+    "psnr_sol_vs_src_db": 36.51,
+    "psnr_36L_vs_src_db": 38.02
+  }
+}

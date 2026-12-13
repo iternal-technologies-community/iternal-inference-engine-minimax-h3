@@ -1,0 +1,25 @@
+{
+  "tag": "live_clip01_720p_gold06_ref2va",
+  "task": "live_clip01_720p_prod",
+  "clip_id": "gold-06-rain-bedroom-thriller-multicut-10s",
+  "mode": "ref2va",
+  "resolution": "1280x704",
+  "frames": 124,
+  "quant_mode": "nvlabs_fp8_no_fc2",
+  "sparse_backend": "sol_attn",
+  "dit_cuda_gib": 37.65,
+  "elapsed_s": 621.7,
+  "encode_s": 1.983,
+  "decode_s": 57.07,
+  "arri_grade_s": 13.15,
+  "dit_swap_s": 33.58,
+  "total_s": 715.86,
+  "baked_loras": [
+    "h3-realism-people-t2v-i2v-r2v.safetensors@0.55",
+    "cinemagrade_style_h3_ep50.safetensors@0.55"
+  ],
+  "e1_zero_music_applied": true,
+  "arri_grade_applied": true,
+  "verdict": "champion",
+  "note": "LIVE :8092 Promoted CLIP-01 720p (REF2VA, Qwen4 + HyperBridge + Dream Cinema Duo 0.55/0.55 + E1 Zero-Music + ARRI Finishing v2) | denoise=621.7s (10.36m), decode=57.07s, arri=13.15s, total=715.86s."
+}

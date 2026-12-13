@@ -1,0 +1,602 @@
+[
+  {
+    "index": 0,
+    "id": "still_001",
+    "world": "01_mediterranean",
+    "prompt": "Sun-drenched Amalfi coastal stone kitchen at midday, a weathered Italian grandmother in a flour-dusted linen apron rolling handmade tagliatelle on a scarred olive-wood table beside a ceramic bowl of glossy crimson San Marzano tomatoes, fresh basil, and a green glass olive oil cruet; open wooden shutters framing bright azure sea and whitewashed cliffs outside; crisp 5600K diagonal sunlight casting hard shutter slats across terracotta tiles; shot on 35mm Kodak Portra 400, 50mm f/2.8, natural film grain, cinematic widescreen frame."
+  },
+  {
+    "index": 1,
+    "id": "still_002",
+    "world": "01_mediterranean",
+    "prompt": "Bustling morning fish market in a sun-baked Greek island harbor, crushed ice glistening in blue wooden crates overflowing with silver sea bream, ruby red mullet, and coiled octopus tentacles; a bearded fisherman in a faded striped cotton shirt weighing fish on a hanging brass scale while limestone arches and bobbing white wooden fishing boats glow behind him under blinding Mediterranean sunlight; 35mm Kodak Portra 400, 35mm lens, sharp specular ice highlights."
+  },
+  {
+    "index": 2,
+    "id": "still_003",
+    "world": "01_mediterranean",
+    "prompt": "Overlooking a cliffside lemon grove terrace in Sicily during bright afternoon sun, heavy yellow Sorrento lemons hanging from glossy dark green leaves beneath weathered wooden pergolas; a young man in a rolled-sleeve white cotton shirt carrying a woven wicker basket along a dry-stone path beside bright magenta bougainvillea and turquoise sea far below; crisp natural daylight, 40mm cinema lens, rich organic color."
+  },
+  {
+    "index": 3,
+    "id": "still_004",
+    "world": "01_mediterranean",
+    "prompt": "Outdoor stone courtyard dining table in coastal Croatia at late afternoon, dappled vine-leaf shadows dancing across a rumpled cream tablecloth set with grilled whole sea bass on hand-painted blue-and-white earthenware, charred lemon halves, crusty sourdough, and two glasses of chilled amber white wine catching golden sunbeams; 50mm lens, shallow depth of field, warm natural 4800K sun."
+  },
+  {
+    "index": 4,
+    "id": "still_005",
+    "world": "01_mediterranean",
+    "prompt": "Sunlit ceramicist's whitewashed patio workshop in coastal Portugal, shelves stacked with cobalt-glazed azulejo tiles drying in bright sun; a female artisan with clay-streaked forearms painting intricate cobalt geometric motifs with a fine sable brush at a sunlit wooden workbench beside terracotta pots and turquoise ocean glimpse through an arched doorway; 35mm Kodak Portra 400, 35mm lens."
+  },
+  {
+    "index": 5,
+    "id": "still_006",
+    "world": "02_scandi_botanical",
+    "prompt": "High-key minimalist Copenhagen botanical research greenhouse bathed in bright diffuse 6500K Nordic skylight; rows of crystalline borosilicate glass bell jars housing rare alpine mosses and translucent albino ferns on pale birch laboratory benches; a Scandinavian female botanist in a crisp ivory lab coat examining a misted leaf specimen with stainless steel forceps; clean architectural glass roof, ultra-crisp 50mm lens."
+  },
+  {
+    "index": 6,
+    "id": "still_007",
+    "world": "02_scandi_botanical",
+    "prompt": "Bright minimalist Nordic seed-vault preparation room with pale matte concrete walls and brushed aluminum shelving; hundreds of neatly indexed amber and clear glass vials holding diverse heirloom grains, sunflower seeds, and pine cones arranged on an illuminated white light-table; gloved hands aligning a labeled glass tube under diffuse overhead 6000K daylight; 35mm clean architectural photography."
+  },
+  {
+    "index": 7,
+    "id": "still_008",
+    "world": "02_scandi_botanical",
+    "prompt": "Sun-filled Scandinavian glass conservatory atrium during crisp winter morning light, frost delicately rimming tall steel-mullioned windows while lush emerald monstera, maidenhair ferns, and white orchids thrive inside in matte pale ceramic planters; bright white reflection across polished pale limestone floor; wide 28mm architectural frame, clean clinical clarity."
+  },
+  {
+    "index": 8,
+    "id": "still_009",
+    "world": "02_scandi_botanical",
+    "prompt": "Close-up high-key laboratory macro view of delicate green plant tissue cultures growing in crystal-clear agar gel inside stacked glass Petri dishes on a brushed white tabletop; fine condensation pearls lining the glass lids, soft cool Nordic skylight reflections, razor-sharp 85mm macro optics, airy pristine palette."
+  },
+  {
+    "index": 9,
+    "id": "still_010",
+    "world": "02_scandi_botanical",
+    "prompt": "Modern minimalist Nordic herbalist apothecary studio in Oslo with pale oak drawers, glass distillation coils dripping clear cedar hydrosol into a volumetric flask, hanging bundles of silver-green eucalyptus and dried chamomile silhouetted against huge bright frosted windows; diffuse 6200K natural daylight, clean medium shot."
+  },
+  {
+    "index": 10,
+    "id": "still_011",
+    "world": "03_stopmotion_clay",
+    "prompt": "Hand-crafted stop-motion animation miniature set of a cozy woodland clockmaker's cottage interior; a charming badger puppet made of sculpted polymer clay and stitched tweed wool felt with visible thumbprint textures adjusting tiny brass watch gears with tweezers at a balsa-wood workbench; warm glowing miniature tungsten fairy-bulb desk lamp, tiny glued paper books, shallow tilt-shift 100mm macro lens depth of field."
+  },
+  {
+    "index": 11,
+    "id": "still_012",
+    "world": "03_stopmotion_clay",
+    "prompt": "Tactile stop-motion miniature diorama of a whimsical coastal lighthouse perched on sculpted grey plasticine cliffs above crinkled blue cellophane and spun-cotton ocean waves; a small knitted-wool lighthouse keeper puppet holding a glowing brass pin-bulb lantern on the catwalk; painted cardboard stormy sky backdrop, visible handmade craft imperfections, macro photography."
+  },
+  {
+    "index": 12,
+    "id": "still_013",
+    "world": "03_stopmotion_clay",
+    "prompt": "Hand-built stop-motion miniature bakery storefront made of painted balsa wood, corrugated cardboard roof shingles, and sculpted matte clay croissants and braided loaves arranged on tiny wire trays; a plump hedgehog baker puppet in a stitched cotton apron dusting real flour across a miniature marble counter; warm studio practical key lighting, razor-shallow macro focus."
+  },
+  {
+    "index": 13,
+    "id": "still_014",
+    "world": "03_stopmotion_clay",
+    "prompt": "Playful stop-motion claymation miniature train station platform set in autumn; a miniature tin-and-cardboard steam locomotive puffing teased cotton-batting smoke beside clay-sculpted passengers in miniature wool overcoats holding tiny leather suitcases made of real stitched scraps; real dried moss bushes, warm overhead miniature streetlamps, tangible stop-motion scale."
+  },
+  {
+    "index": 14,
+    "id": "still_015",
+    "world": "03_stopmotion_clay",
+    "prompt": "Intricate stop-motion miniature astronomical observatory dome built from hammered copper foil and varnished popsicle-stick floorboards; a bespectacled owl puppet crafted from layered felt feathers peering through a tiny brass-tube telescope toward a painted indigo ceiling pinned with glowing fiber-optic stars; rich tactile handmade craft textures, 90mm macro lens."
+  },
+  {
+    "index": 15,
+    "id": "still_016",
+    "world": "04_anime_90s",
+    "prompt": "Authentic 1990s theatrical Japanese hand-painted cel-shaded anime film frame; a quiet Tokyo hillside residential street at pastel summer dusk with tangled overhead power lines, glowing white-and-blue beverage vending machines, and a teenage girl in a summer pleated school uniform standing with a bicycle looking down over a sprawling orange-lit metropolis and towering cumulo-nimbus clouds; hand-painted gouache background, subtle 35mm cel halation and film grain."
+  },
+  {
+    "index": 16,
+    "id": "still_017",
+    "world": "04_anime_90s",
+    "prompt": "Classic 1990s cel-animated Japanese railway crossing beside a seaside town on a crystal-clear summer afternoon; striped yellow-and-black barrier gates lowered as a gleaming two-car cream-and-green commuter train speeds past sparkling turquoise ocean waves and dazzling white cumulus clouds; crisp black ink character outlines, hand-painted watercolor sky, nostalgic theatrical anime framing."
+  },
+  {
+    "index": 17,
+    "id": "still_018",
+    "world": "04_anime_90s",
+    "prompt": "Detailed 1990s hand-painted anime interior of a cramped sunlit second-hand bookshop in Kyoto; towering wooden shelves jammed with colorful paperbacks, dust motes glowing in warm late-afternoon window beams, a tabby cat curled beside a vintage rotary phone, and an elderly shopkeeper behind a cluttered wooden desk; lush Studio-style gouache painting with clean cel overlays."
+  },
+  {
+    "index": 18,
+    "id": "still_019",
+    "world": "04_anime_90s",
+    "prompt": "Retro 1990s Japanese cel-shaded anime frame of a bustling nocturnal ramen yatai food stall under a brick railway viaduct; billowing hand-drawn white steam rising from bubbling broth pots, red paper chochin lanterns casting warm amber light on wooden stools and glossy wet pavement, crisp ink contours and rich hand-painted shadows."
+  },
+  {
+    "index": 19,
+    "id": "still_020",
+    "world": "04_anime_90s",
+    "prompt": "Expansive 1990s hand-painted cel-shaded anime landscape of a lush terraced mountain valley after rain; bright emerald rice paddies reflecting lavender-and-gold sunset clouds, a winding dirt road leading to a red wooden torii gate and mossy stone steps, delicate ink lines, subtle analog animation camera bloom."
+  },
+  {
+    "index": 20,
+    "id": "still_021",
+    "world": "05_archival_16mm_sports",
+    "prompt": "Authentic 1976 archival 16mm documentary film still of a collegiate cinder running track in bright afternoon sun; four track sprinters in vintage high-waisted cotton singlets and worn suede spikes crouched in metal starting blocks, chalk dust suspended in the dry air, wooden bleachers packed with spectators in 1970s casual wear behind them; authentic Kodak Ektachrome 7242 color palette, coarse 16mm grain, warm sun flare."
+  },
+  {
+    "index": 21,
+    "id": "still_022",
+    "world": "05_archival_16mm_sports",
+    "prompt": "Vintage 1970s 16mm sports documentary frame inside a sunlit wooden-floored high-school gymnasium; a weathered boxing coach in a grey heather sweatshirt wrapping white cotton hand tape around a young amateur boxer's knuckles beside heavy canvas punching bags and tall dusty wire-mesh windows streaming shafts of bright daylight; organic 16mm halation and muted archival color."
+  },
+  {
+    "index": 22,
+    "id": "still_023",
+    "world": "05_archival_16mm_sports",
+    "prompt": "Sun-drenched 1974 16mm archival film still of an outdoor community Olympic swimming pool; swimmers diving off numbered white concrete blocks into shimmering turquoise chlorinated water exploding with white spray, colorful 1970s striped umbrellas and wooden lifeguard chair in soft background; telephoto 135mm lens compression, authentic Ektachrome cyan-yellow cast."
+  },
+  {
+    "index": 23,
+    "id": "still_024",
+    "world": "05_archival_16mm_sports",
+    "prompt": "Candid 1970s 16mm documentary still of vintage steel-frame road cyclists climbing a sun-baked Alpine switchback during a summer race; wool jerseys with pinned paper race numbers, leather hairnet helmets, spectators cheering along weathered stone walls under harsh midday mountain sun; handheld documentary realism, rich 16mm grain."
+  },
+  {
+    "index": 24,
+    "id": "still_025",
+    "world": "05_archival_16mm_sports",
+    "prompt": "Archival 1975 16mm film still of a dusty sandlot baseball diamond at late afternoon golden hour; a teenage pitcher mid-windup in faded stirrup socks and flannel uniform kicking up a plume of dry red infield clay, rusted chain-link backstop and elm trees glowing warmly behind; genuine vintage 16mm lens softness and warm shadow grain."
+  },
+  {
+    "index": 25,
+    "id": "still_026",
+    "world": "06_deepsea_biolum",
+    "prompt": "Ultra-sharp underwater scientific macro photograph of a translucent deep-sea comb jelly pulsing with electric cyan, emerald, and magenta bioluminescent ciliary waves against pitch-black abyssal ocean water; delicate shimmering marine snow particles drifting in the dark water column; crystal-clear submersible optical dome clarity."
+  },
+  {
+    "index": 26,
+    "id": "still_027",
+    "world": "06_deepsea_biolum",
+    "prompt": "Vibrant sunlit shallow-reef underwater macro photograph in the Coral Triangle; neon-orange clownfish nestled inside undulating pearlescent-tipped sea anemone tentacles surrounded by purple staghorn coral and dappled golden caustic sunlight ribbons dancing across white sand; ultra-wide underwater dome port, crystal visibility."
+  },
+  {
+    "index": 27,
+    "id": "still_028",
+    "world": "06_deepsea_biolum",
+    "prompt": "Ethereal deep-ocean wide shot illuminated by subtle ROV floodlights and natural bioluminescence; a giant lacy colonial siphonophore drifting gracefully past a rugged black-smoker hydrothermal vent chimney encrusted with pale blind shrimp and crimson tube worms; dramatic abyssal scale and particulate depth."
+  },
+  {
+    "index": 28,
+    "id": "still_029",
+    "world": "06_deepsea_biolum",
+    "prompt": "Close-up underwater natural-history photograph of a vibrant blue-ringed octopus perched on volcanic black reef rock, pulsing iridescent cobalt rings flashing across golden-ochre skin texture; sparkling micro-bubbles and tiny cleaner shrimp nearby; crisp underwater strobes, razor-sharp eye focus."
+  },
+  {
+    "index": 29,
+    "id": "still_030",
+    "world": "06_deepsea_biolum",
+    "prompt": "Majestic underwater wide-angle shot looking up through a sunlit Monterey kelp forest; towering golden-brown giant kelp fronds swaying in shafts of silvery 5800K surface sunlight while a dense shimmering bait-ball of silver sardines parts around a sleek harbor seal; luminous blue-green water gradients."
+  },
+  {
+    "index": 30,
+    "id": "still_031",
+    "world": "07_desert_imax",
+    "prompt": "Sweeping IMAX 65mm widescreen photograph of towering knife-edge apricot and ochre sand dunes in the Namib Desert at crisp early morning sun; razor-sharp wind-rippled sand ridges dividing blazing sunlit golden slopes from deep cobalt shadow troughs, a tiny line of four expedition camels casting impossibly long linear shadows across the crest; vast atmospheric clarity."
+  },
+  {
+    "index": 31,
+    "id": "still_032",
+    "world": "07_desert_imax",
+    "prompt": "Blinding midday wide landscape of the Salar de Uyuni salt flats in Bolivia under a fierce deep-cobalt high-altitude sky; endless geometric hexagonal salt-crust polygons stretching to snow-dusted volcanic peaks on the horizon, a dust-coated white vintage Land Cruiser parked beside survey tripods shimmering in heat haze; crisp 70mm large-format detail."
+  },
+  {
+    "index": 32,
+    "id": "still_033",
+    "world": "07_desert_imax",
+    "prompt": "Dramatic red sandstone slot canyon in Utah illuminated by a blazing vertical shaft of midday 5600K sunbeam cutting down through sculpted swirling terracotta, burnt-orange, and violet Navajo rock strata, illuminating fine falling quartz dust particles in the narrow chasm; large-format architectural clarity."
+  },
+  {
+    "index": 33,
+    "id": "still_034",
+    "world": "07_desert_imax",
+    "prompt": "High-altitude Atacama Desert astronomical radio-telescope array on a barren rust-colored plateau under stark crisp afternoon sunlight; immaculate gleaming white 12-meter parabolic dish antennas angled identically toward a deep sapphire sky with thin wispy cirrus clouds and jagged Andean peaks behind; razor-sharp 65mm telephoto perspective."
+  },
+  {
+    "index": 34,
+    "id": "still_035",
+    "world": "07_desert_imax",
+    "prompt": "Sun-bleached nomadic Berber encampment pitched in a rocky Moroccan desert wadi at bright late afternoon; hand-woven crimson-and-black wool tent awnings rippling in dry wind, hammered brass mint-tea pots over glowing desert scrub embers, towering ochre canyon walls glowing behind; authentic documentary large-format film clarity."
+  },
+  {
+    "index": 35,
+    "id": "still_036",
+    "world": "08_baroque_atelier",
+    "prompt": "17th-century Dutch Golden Age painter's atelier illuminated by cool raking north-window daylight and a single dripping 1900K beeswax taper; a master painter in a dark velvet doublet grinding ultramarine lapis pigment with a stone muller on a marble slab beside a wooden easel holding a half-finished still life, boar-bristle brushes, and linseed oil flasks; rich Rembrandt chiaroscuro."
+  },
+  {
+    "index": 36,
+    "id": "still_037",
+    "world": "08_baroque_atelier",
+    "prompt": "Authentic 1660s Venetian apothecary chamber in dramatic warm 1950K beeswax candlelight; dark oak floor-to-ceiling shelving lined with hand-blown tinted glass carboys, tin-glazed majolica albarello jars labeled in Latin calligraphy, tarnished brass balance scales, mortar and pestle, and dried botanical bundles hanging from timber beams; lush painterly natural shadows."
+  },
+  {
+    "index": 37,
+    "id": "still_038",
+    "world": "08_baroque_atelier",
+    "prompt": "Period 17th-century cartographer's study lit by tallow candles and late-afternoon leaded-glass window glow; a massive parchment maritime atlas weighted with brass dividers and a hand-painted celestial globe on a scarred oak table; bearded scholar in pleated linen collar inspecting fine copperplate compass roses; authentic period textiles and warm patina."
+  },
+  {
+    "index": 38,
+    "id": "still_039",
+    "world": "08_baroque_atelier",
+    "prompt": "Candlelit 17th-century Dutch kitchen still-life interior; a maidservant in a starched white linen cap and ochre wool bodice pouring cream from a glazed earthenware pitcher beside a hammered pewter platter of sliced crusty bread, peeled lemon spiral, walnuts, and silver goblet; soft painterly window light and deep velvety umber shadows."
+  },
+  {
+    "index": 39,
+    "id": "still_040",
+    "world": "08_baroque_atelier",
+    "prompt": "Historical 17th-century printing press workshop glowing in warm oil-lamp light; an ink-stained journeyman pulling the heavy wooden screw lever of a Gutenberg-style oak press while freshly printed rag-paper broadsheets hang drying on hemp lines overhead; lead movable type trays glinting sharply on wooden composing stones."
+  },
+  {
+    "index": 40,
+    "id": "still_041",
+    "world": "09_monsoon_bazaar",
+    "prompt": "Vibrant daytime monsoon flower market in Mumbai bursting with dense garlands of blinding saffron-orange and canary-yellow marigolds, crimson roses, and white jasmine stacked on wet wooden stalls beneath bright cobalt plastic tarps; steady silver rain droplets bouncing off slick stone pavement, vendors in bright patterned saris; rich Fuji Velvia saturation, 35mm cinema lens."
+  },
+  {
+    "index": 41,
+    "id": "still_042",
+    "world": "09_monsoon_bazaar",
+    "prompt": "Bustling Bangkok floating canal market under bright tropical overcast sky; narrow long-tail wooden sampan boats jammed bow-to-stern overflowing with pyramids of ruby dragonfruit, glossy green mangoes, golden pineapples, and steaming clay wok braziers; vendors in woven bamboo conical hats exchanging baskets over emerald canal water; crisp vivid colors."
+  },
+  {
+    "index": 42,
+    "id": "still_043",
+    "world": "09_monsoon_bazaar",
+    "prompt": "Narrow Old Delhi spice bazaar alley right after a tropical cloudburst; towering burlap sacks split open to reveal vivid conical mounds of crimson Kashmiri chili, bright turmeric yellow, emerald cardamom pods, and star anise; sun breaking through storm clouds creating gleaming reflections on wet cobblestones; rich sensory textures, 40mm lens."
+  },
+  {
+    "index": 43,
+    "id": "still_044",
+    "world": "09_monsoon_bazaar",
+    "prompt": "Colorful daytime street-side fabric dyers' courtyard in Jaipur; yards of freshly dyed magenta, peacock-turquoise, and vermilion cotton saris billowing overhead on bamboo drying lines against weathered terracotta stucco walls while artisans rinse wet indigo bolts in stone dye vats below; vivid bright daylight, dynamic movement."
+  },
+  {
+    "index": 44,
+    "id": "still_045",
+    "world": "09_monsoon_bazaar",
+    "prompt": "Energetic daytime Saigon alleyway tea and noodle corner during a warm passing rain shower; gleaming chrome espresso phin filters dripping dark coffee on miniature red and blue plastic stools, billowing white pho broth steam mixing with glistening silver rain falling from corrugated tin awnings; rich saturated color contrast."
+  },
+  {
+    "index": 45,
+    "id": "still_046",
+    "world": "10_arctic_polar",
+    "prompt": "Blinding high-albedo Arctic expedition camp on vast wind-sculpted white sea ice under crisp pale 7500K polar daylight; three bright international-orange geodesic dome tents anchored by steel ice screws, fluttering expedition flags, spindrift snow skimming across razor-sharp turquoise pressure ridges in the background; ultra-crisp 35mm cinema lens."
+  },
+  {
+    "index": 46,
+    "id": "still_047",
+    "world": "10_arctic_polar",
+    "prompt": "Massive crimson-hulled polar icebreaker bow crushing through thick fractured white sea ice and deep navy-black Arctic water; towering chunks of translucent glacial-blue ice upending along the steel prow while frost-rimmed ship superstructures rise against pale golden low-angle polar horizon light; epic 28mm wide maritime view."
+  },
+  {
+    "index": 47,
+    "id": "still_048",
+    "world": "10_arctic_polar",
+    "prompt": "Inside a translucent aquamarine glacial ice cave in Svalbard illuminated solely by filtered sky-blue daylight shining down through thick sculpted ice walls; a glaciologist in a bright yellow Gore-Tex parka and crampons measuring ice-core stratigraphy with an aluminum caliper; crystalline frozen air bubbles and razor-sharp icicles."
+  },
+  {
+    "index": 48,
+    "id": "still_049",
+    "world": "10_arctic_polar",
+    "prompt": "Close-up outdoor portrait of a polar meteorologist on an Antarctic ice shelf in fierce blowing snow; frost-encrusted eyelashes and frozen breath crystallizing on the fur-trimmed hood of an orange expedition parka, mirrored ski goggles reflecting stark white ice plains and a spinning anemometer tower; crisp high-albedo exposure."
+  },
+  {
+    "index": 49,
+    "id": "still_050",
+    "world": "10_arctic_polar",
+    "prompt": "Wide snow-blanketed Greenlandic fjord harbor at crisp twilight blue hour; colorful timber houses painted bright mustard-yellow, cobalt, and crimson perched on snow-dusted granite rocks above drifting tabular icebergs glowing pale cyan in glassy dark fjord water; clear crisp polar atmosphere."
+  },
+  {
+    "index": 50,
+    "id": "still_051",
+    "world": "11_technicolor_50s",
+    "prompt": "Gleaming 1956 American roadside chrome diner interior bathed in crisp morning sunlight streaming through venetian blinds; cherry-red vinyl swivel stools, turquoise Formica counter, gleaming chrome milkshake mixers, glass pie domes holding lattice-crust cherry pies, and a waitress in a crisp pastel-pink uniform pouring black coffee into heavy white ceramic mugs; lush three-strip Technicolor palette."
+  },
+  {
+    "index": 51,
+    "id": "still_052",
+    "world": "11_technicolor_50s",
+    "prompt": "Sun-drenched 1958 Palm Springs mid-century modern poolside patio; crisp butterfly-roof architectural pavilion with breeze-block walls, sparkling turquoise swimming pool with bright yellow striped beach umbrellas, a gleaming mint-green tailfin convertible parked in the driveway beneath tall fan palms and stark desert mountains; vivid three-strip Technicolor clarity."
+  },
+  {
+    "index": 52,
+    "id": "still_053",
+    "world": "11_technicolor_50s",
+    "prompt": "Vibrant 1955 suburban American kitchen in gleaming pastel mint-green and butter-yellow enamel; rounded chrome refrigerator, checkerboard linoleum floor, ceramic fruit bowl of glossy red apples on a tubular chrome dinette table, fresh white curtains billowing in bright morning breeze; immaculate period set design and saturated Technicolor light."
+  },
+  {
+    "index": 53,
+    "id": "still_054",
+    "world": "11_technicolor_50s",
+    "prompt": "Classic 1957 sunlit main-street vintage barbershop with red-and-white striped pole spinning outside plate-glass windows; gleaming porcelain-and-chrome hydraulic barber chairs, glass jars of emerald Barbicide, crisp white linen capes, checkered marble tile floor, sunlit dust-free retro clarity; rich Technicolor color fidelity."
+  },
+  {
+    "index": 54,
+    "id": "still_055",
+    "world": "11_technicolor_50s",
+    "prompt": "Golden late-afternoon 1950s drive-in movie theater lot before dusk; neat rows of gleaming pastel coral, turquoise, and cream chrome classic sedans angled toward a towering white painted screen, cast-aluminum window speakers clipped to car doors, glowing neon snack-bar marquee against a vivid peach-and-cerulean sky."
+  },
+  {
+    "index": 55,
+    "id": "still_056",
+    "world": "12_macro_rainforest",
+    "prompt": "Extreme natural-history macro photograph of a metallic emerald-and-gold jewel scarab beetle gripping the serrated edge of a wet velvet monstera leaf in a Costa Rican cloud forest; crystal-clear spherical morning dewdrops acting as tiny refracting lenses along the leaf veins, soft luminous emerald bokeh behind; razor-sharp 100mm macro optics."
+  },
+  {
+    "index": 56,
+    "id": "still_057",
+    "world": "12_macro_rainforest",
+    "prompt": "Vibrant macro close-up of a translucent neon-green red-eyed tree frog with vivid tangerine toes clinging to a curved crimson heliconia bract; tiny glistening water beads across smooth amphibian skin, bright ruby iris with vertical pupil catching soft canopy daylight; ultra-crisp natural wildlife photography."
+  },
+  {
+    "index": 57,
+    "id": "still_058",
+    "world": "12_macro_rainforest",
+    "prompt": "Intricate extreme macro shot of a shimmering iridescent blue morpho butterfly perched with wings half-open on mossy bark beside glowing orange bracket fungi; microscopic wing scales visibly shimmering electric cobalt against sunlit dappled rainforest mist; ultra-high-resolution wildlife optics."
+  },
+  {
+    "index": 58,
+    "id": "still_059",
+    "world": "12_macro_rainforest",
+    "prompt": "Dramatic probe-lens ground-level macro view of a column of auburn leafcutter ants marching along a wet mossy vine carrying bright lime-green freshly cut leaf crescents overhead like tiny sails; golden shafts of rainforest sun filtering through towering mist-shrouded buttress roots behind; rich micro-world scale."
+  },
+  {
+    "index": 59,
+    "id": "still_060",
+    "world": "12_macro_rainforest",
+    "prompt": "Ethereal backlit macro photograph of a translucent pink-and-white orchid mantis camouflaged seamlessly atop fresh dew-laden phalaenopsis petals; delicate petal veining glowing softly in warm morning sunlight, razor-sharp focus on compound eyes and serrated forelegs."
+  },
+  {
+    "index": 60,
+    "id": "still_061",
+    "world": "13_cleanroom_tech",
+    "prompt": "Immaculate semiconductor photolithography cleanroom bathed in signature golden-amber 580nm UV-filtered lighting; gleaming stainless-steel automated wafer transport tracks overhead, a cleanroom engineer in a pristine white hooded bunny suit and clear visor inspecting a mirror-like 300mm silicon wafer shimmering with rainbow micro-circuit diffraction; ultra-sharp 35mm industrial photography."
+  },
+  {
+    "index": 61,
+    "id": "still_062",
+    "world": "13_cleanroom_tech",
+    "prompt": "High-precision optical laser physics laboratory under cool sterile 5200K overhead LEDs; massive vibration-isolated perforated steel optical bench packed with anodized aluminum mirror mounts, crystal prisms, micrometer stages, and a razor-thin emerald green laser beam intersecting fine alignment apertures; crisp clinical focus."
+  },
+  {
+    "index": 62,
+    "id": "still_063",
+    "world": "13_cleanroom_tech",
+    "prompt": "State-of-the-art aerospace satellite assembly cleanroom high-bay; a gleaming gold Kapton multi-layer-insulated spacecraft bus suspended in an aluminum cleanroom gantry while two technicians in light-blue ESD cleanroom suits torque titanium fasteners beside spotless epoxy floors; bright 5600K high-bay lighting, sweeping 28mm industrial frame."
+  },
+  {
+    "index": 63,
+    "id": "still_064",
+    "world": "13_cleanroom_tech",
+    "prompt": "Ultra-clean contemporary biotech automation laboratory bathed in crisp cool white 5500K lighting; articulated brushed-titanium robotic pipetting arms precisely dispensing translucent ruby and turquoise reagents into crystal-clear 96-well microplates behind gleaming glass enclosures; razor-sharp commercial tech clarity."
+  },
+  {
+    "index": 64,
+    "id": "still_065",
+    "world": "13_cleanroom_tech",
+    "prompt": "Close-up industrial macro shot inside a precision Swiss mechanical watchmaking cleanroom bench; a master horologist's gloved fingertips holding a microscopic ruby balance-wheel jewel with fine titanium tweezers above an exposed gleaming blued-steel and brass tourbillon movement under crisp 5400K ring-light illumination."
+  },
+  {
+    "index": 65,
+    "id": "still_066",
+    "world": "14_concert_luthiery",
+    "prompt": "Warm sunlit Cremona master luthier's wooden workshop filled with hanging hand-carved spruce and flamed-maple violin bodies drying in golden window shafts; spiral pine shavings curled across a worn maple bench beside brass thumb planes, hide-glue pot, horsehair bows, and amber oil varnish bottles; rich 3800K warm acoustic atmosphere."
+  },
+  {
+    "index": 66,
+    "id": "still_067",
+    "world": "14_concert_luthiery",
+    "prompt": "Grand gilded European symphony concert hall photographed from just behind the cello section during rehearsal; gleaming curved mahogany cellos, rosin dust sparkling in warm 3000K stage overhead spots, towering gilded pipe-organ facade and tiered crimson velvet balconies soaring into deep warm architectural shadow; 35mm anamorphic cinema lens."
+  },
+  {
+    "index": 67,
+    "id": "still_068",
+    "world": "14_concert_luthiery",
+    "prompt": "Intimate close-up of a concert grand piano interior in a sunlit conservatory hall; gleaming taut copper bass strings, crisp ivory-and-ebony hammer felts, polished cast-iron gold harp frame reflecting warm amber wood paneling and shafts of dust-lit daylight; razor-sharp 50mm lens."
+  },
+  {
+    "index": 68,
+    "id": "still_069",
+    "world": "14_concert_luthiery",
+    "prompt": "Backstage dressing and instrument tuning room before an orchestral gala; polished brass French horns, silver flutes on black velvet cases, handwritten pencil-annotated orchestral sheet music resting on wooden stands, warm 2900K vanity mirror bulbs glowing softly against dark oak paneling."
+  },
+  {
+    "index": 69,
+    "id": "still_070",
+    "world": "14_concert_luthiery",
+    "prompt": "Sun-dappled historic pipe-organ loft high above a gothic stone nave; an organist's weathered hands hovering over three tiered ivory-and-ebony manuals flanked by polished wooden draw-stops while towering burnished tin organ pipes rise toward stained-glass clerestory windows."
+  },
+  {
+    "index": 70,
+    "id": "still_071",
+    "world": "15_watercolor_ink",
+    "prompt": "Exquisite hand-painted traditional watercolor and sepia dip-pen ink illustration on heavily textured cold-press cotton paper; a whimsical Alpine hillside village of steep timber-framed cottages with terracotta roofs, flowering window boxes, and a stone arch bridge spanning a rushing turquoise glacial stream; visible translucent wet-on-wet pigment blooms, delicate ink cross-hatching, and unpainted paper white highlights."
+  },
+  {
+    "index": 71,
+    "id": "still_072",
+    "world": "15_watercolor_ink",
+    "prompt": "Delicate storybook watercolor and ink botanical illustration of a glass-walled hilltop conservatory overflowing with climbing roses, citrus trees, and fluttering swallowtail butterflies overlooking rolling golden-green Tuscan hills; visible granulation in cerulean sky wash, fine nib-pen architectural linework, warm sunlit paper tone."
+  },
+  {
+    "index": 72,
+    "id": "still_073",
+    "world": "15_watercolor_ink",
+    "prompt": "Evocative hand-painted watercolor and ink landscape of a sleepy coastal fishing harbor in Brittany at golden low tide; colorful wooden boats resting tilted on wet reflective sand flats beside weathered granite quays, swooping white seagulls painted with dry-brush gouache highlights, rich ultramarine and burnt-sienna washes."
+  },
+  {
+    "index": 73,
+    "id": "still_074",
+    "world": "15_watercolor_ink",
+    "prompt": "Charming traditional watercolor and fountain-pen illustration of a bustling autumn Parisian bookstall promenade along the Seine; emerald-green wooden bouquiniste boxes open to display yellowed prints, golden plane-tree leaves drifting across wet stone parapets, soft lavender mist rising around distant stone bridges."
+  },
+  {
+    "index": 74,
+    "id": "still_075",
+    "world": "15_watercolor_ink",
+    "prompt": "Luminous traditional watercolor and ink illustration of a timber-and-stone mountain teahouse perched beside a cascading waterfall in misty bamboo highlands; red wooden railings, warm ochre paper lanterns glowing softly inside, delicate washes of jade green and slate indigo on textured archival watercolor paper."
+  },
+  {
+    "index": 75,
+    "id": "still_076",
+    "world": "16_brutalist_skate",
+    "prompt": "Sun-drenched Los Angeles coastal concrete skatebowl at crisp bright afternoon sun; sweeping sculptural curved raw concrete transitions marked with colorful wax streaks, a skateboarder in a vivid mustard T-shirt and scuffed canvas sneakers frozen mid-carve near the metal coping against a cloudless deep-blue Pacific sky and tall silhouette palm trees; ultra-wide 20mm rectilinear cinema lens, hard crisp shadows."
+  },
+  {
+    "index": 76,
+    "id": "still_077",
+    "world": "16_brutalist_skate",
+    "prompt": "Monumental sunlit brutalist civic plaza with soaring ribbed raw-concrete cantilevers and geometric stepped amphitheaters casting razor-sharp diagonal black shadows across pale travertine pavers; two dancers in bold cobalt and crimson athletic wear rehearsing dynamic contemporary movement in the stark architectural light; crisp 24mm architectural framing."
+  },
+  {
+    "index": 77,
+    "id": "still_078",
+    "world": "16_brutalist_skate",
+    "prompt": "Vibrant sunlit rooftop basketball court in downtown Manhattan surrounded by red-brick water towers and gleaming glass skyscrapers; bold teal-and-coral painted asphalt key, chain-link fence casting crisp diamond shadows, an orange leather basketball bouncing mid-air beside scuffed high-top sneakers under blinding 5600K afternoon sun."
+  },
+  {
+    "index": 78,
+    "id": "still_079",
+    "world": "16_brutalist_skate",
+    "prompt": "Dynamic daylight street-level view of an open-air urban parkour concrete courtyard under stark geometric concrete colonnades; crisp midday sun slicing between colossal raw-concrete pillars, chalk-dusted hands gripping a weathered ledge, bright turquoise sky framing sharp architectural lines."
+  },
+  {
+    "index": 79,
+    "id": "still_080",
+    "world": "16_brutalist_skate",
+    "prompt": "Crisp afternoon documentary frame of a sunlit outdoor bicycle velodrome with steep banked pine-wood and white-painted track lines curving steeply upward; two track cyclists in sleek aerodynamic helmets and vivid team jerseys leaning hard into the turn, crisp sharp sunlight and graphic shadow stripes."
+  },
+  {
+    "index": 80,
+    "id": "still_081",
+    "world": "17_glass_culinary",
+    "prompt": "Dramatic artisan glassblowing hot-shop studio; a master glassblower in safety goggles and rolled-sleeve cotton shirt turning a long steel blowpipe tipped with a blinding 1100C incandescent molten amber-orange glass gather just pulled from a glowing brick glory-hole furnace; cool steel marver table, graphite paddles, and bright blue daylight streaming from high industrial skylights."
+  },
+  {
+    "index": 81,
+    "id": "still_082",
+    "world": "17_glass_culinary",
+    "prompt": "High-speed studio culinary action still inside an artisanal sourdough patisserie; a pastry chef's hands tossing a fine translucent cloud of white wheat flour into bright raking morning backlight above a laminated buttery croissant dough sheet on a cool veined Carrara marble slab; every suspended flour particle crisp and luminous."
+  },
+  {
+    "index": 82,
+    "id": "still_083",
+    "world": "17_glass_culinary",
+    "prompt": "Precision Japanese knife-forging smithy in daylight; a bearded bladesmith striking white-hot folded Damascus steel on a scarred iron anvil, a brilliant starburst shower of crisp orange forging sparks arcing cleanly through dusty sunbeams beside a wooden quenching trough and hanging forged tongs."
+  },
+  {
+    "index": 83,
+    "id": "still_084",
+    "world": "17_glass_culinary",
+    "prompt": "Crisp high-speed culinary macro frame in a bright modern chocolatier workshop; glossy molten dark-tempered Belgian chocolate cascading in a thick mirror-smooth ribbon from a copper ladle onto a chilled granite slab beside bowls of roasted emerald pistachios and candied orange peel; sparkling specular reflections."
+  },
+  {
+    "index": 84,
+    "id": "still_085",
+    "world": "17_glass_culinary",
+    "prompt": "Sunlit specialty coffee roastery floor; freshly roasted glistening mahogany espresso beans tumbling in a gleaming brass cooling tray releasing wispy pale aromatic blue-white steam into bright horizontal skylight sunbeams, burlap origin sacks stacked neatly along warm exposed brick walls."
+  },
+  {
+    "index": 85,
+    "id": "still_086",
+    "world": "18_bw_silver_gelatin",
+    "prompt": "Authentic 1940s black-and-white silver-gelatin photograph shot on Kodak Tri-X 400 inside Grand Central concourse at morning rush; colossal diagonal shafts of luminous sunlight slicing through towering arched clerestory windows down onto gleaming marble floor and silhouettes of commuters in tailored wool overcoats and fedoras; true monochrome, rich silver-halide contrast, deep ink blacks, delicate highlight glow."
+  },
+  {
+    "index": 86,
+    "id": "still_087",
+    "world": "18_bw_silver_gelatin",
+    "prompt": "Timeless 1948 black-and-white silver-gelatin documentary portrait inside an intimate subterranean Harlem jazz club; a trumpeter in a sharp pinstripe suit with closed eyes and puffed cheeks playing a gleaming brass horn under a single harsh overhead spotlight, upright bass neck and cymbal rim shimmering softly in dark velvety background; classic Leica 50mm monochrome grain."
+  },
+  {
+    "index": 87,
+    "id": "still_088",
+    "world": "18_bw_silver_gelatin",
+    "prompt": "Classic 1940s black-and-white silver-gelatin industrial maritime photograph of a sunlit coastal shipyard drydock; towering riveted steel freighter hull curving overhead, a lone shipyard welder in leather apron standing on timber scaffolding framed by dramatic geometric crane lattice shadows; crisp silver-gelatin tonal scale."
+  },
+  {
+    "index": 88,
+    "id": "still_089",
+    "world": "18_bw_silver_gelatin",
+    "prompt": "Evocative 1946 black-and-white silver-gelatin street photograph of a quiet rain-washed Parisian cobblestone square right after dawn; gleaming wet paving stones reflecting ornate wrought-iron streetlamps, a lone baker pushing a tall wooden wicker bread-cart past shuttered bistros, luminous misty horizon; pure monochrome film aesthetic."
+  },
+  {
+    "index": 89,
+    "id": "still_090",
+    "world": "18_bw_silver_gelatin",
+    "prompt": "Crisp 1940s black-and-white silver-gelatin architectural photograph inside an immense vaulted public library reading room; long rows of glowing brass banker lamps casting soft pools of light across polished oak tables, towering multi-tier iron bookstacks rising into dramatic luminous skylight mist."
+  },
+  {
+    "index": 90,
+    "id": "still_091",
+    "world": "19_patagonia_pastoral",
+    "prompt": "Sweeping late-afternoon Patagonian steppe landscape bathed in warm 4200K golden mountain sunlight; a gaucho in a weathered wool poncho and wide-brimmed felt hat riding a glossy bay horse through wind-bent golden coiron grass beside a rushing turquoise glacial river with jagged snow-capped granite Fitz Roy spires gleaming behind; 50mm cinema scope."
+  },
+  {
+    "index": 91,
+    "id": "still_092",
+    "world": "19_patagonia_pastoral",
+    "prompt": "Sun-dappled Scottish Highland glen in brisk autumn daylight; shaggy rust-orange Highland cattle grazing along emerald-and-heather moorland beside a dry-stone shepherd's wall and winding peat burn, billowing silver-white clouds racing across sunlit purple mountain ridges; authentic natural cinema color."
+  },
+  {
+    "index": 92,
+    "id": "still_093",
+    "world": "19_patagonia_pastoral",
+    "prompt": "Warm rustic timber ranch tack-room illuminated by late afternoon sunlight pouring through an open Dutch barn door; oiled chestnut leather saddles on wooden sawhorses, coiled rawhide lariats, weathered brass stirrups, and golden dust motes dancing above straw-flecked oak planks; rich warm organic textures."
+  },
+  {
+    "index": 93,
+    "id": "still_094",
+    "world": "19_patagonia_pastoral",
+    "prompt": "Crisp early-morning Swiss Alpine high-pasture meadow draped in sparkling dew and ribbons of valley mist; white-and-brown Simmental dairy cows with large hammered brass neckbells grazing amid bright yellow buttercups and purple gentians beside a weathered silver-larch wooden chalet; clear crisp 5400K mountain air."
+  },
+  {
+    "index": 94,
+    "id": "still_095",
+    "world": "19_patagonia_pastoral",
+    "prompt": "Expansive golden-hour prairie grassland in Montana; a herd of wild chestnut and palomino mustangs galloping in loose formation across sunlit tall fescue grass, kicking up luminous golden dust clouds backlit by low amber sun beneath a towering indigo-and-peach big-sky horizon."
+  },
+  {
+    "index": 95,
+    "id": "still_096",
+    "world": "20_retrofuturism_80s",
+    "prompt": "Sunlit 1980s retro-futurist daylight orbital spaceport launchpad under a crisp blazing azure sky; a chunky utilitarian white-and-orange ceramic-tiled reusable orbital shuttle standing vertical beside a colossal painted-steel umbilical gantry tower, venting crisp white liquid-oxygen condensation plumes in bright 5600K sunshine; authentic 35mm industrial sci-fi realism."
+  },
+  {
+    "index": 96,
+    "id": "still_097",
+    "world": "20_retrofuturism_80s",
+    "prompt": "Brightly lit 1980s analog mission-control telemetry room with cream-beige modular steel consoles, rows of chunky glowing amber and phosphor-green CRT waveform monitors, tactile colored toggle switches, reel-to-reel magnetic tape drives, and huge sunlit observation windows overlooking a concrete launch apron outside; crisp 35mm film grain."
+  },
+  {
+    "index": 97,
+    "id": "still_098",
+    "world": "20_retrofuturism_80s",
+    "prompt": "Clean sunlit 1980s retro-futurist lunar botany habitat dome interior with modular cream fiberglass wall ribs, ribbed aluminum grating floors, clunky orange pressure-suit helmets on steel racks, and lush green hydroponic tomato vines thriving under bright curved polycarbonate skylights showing stark sunlit gray craters outside."
+  },
+  {
+    "index": 98,
+    "id": "still_099",
+    "world": "20_retrofuturism_80s",
+    "prompt": "Daylight 1980s cassette-futurist monorail station elevated over a lush sun-drenched modernist garden city; sleek brushed-aluminum and cobalt-striped boxy maglev train gleaming at a curved terrazzo platform beside mechanical split-flap departure boards and geometric planters; vibrant clear-day industrial design."
+  },
+  {
+    "index": 99,
+    "id": "still_100",
+    "world": "20_retrofuturism_80s",
+    "prompt": "Close-up daylight view inside an analog 1980s orbital tug cockpit; scratched cream-enamel instrument bezels, chunky mechanical attitude-indicator gyro-ball, backlit amber status buttons, coiled handset cord, and gloved astronaut hand gripping a heavy brushed-aluminum joystick while blinding sunlit Earth clouds gleam brightly outside the thick multi-pane viewport."
+  }
+]

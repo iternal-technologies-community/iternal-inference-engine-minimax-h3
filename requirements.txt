@@ -1,0 +1,26 @@
+# Core Python dependencies for MiniMax-H3 Neon (HyperBridge-AV, opt_h3_gb10, server, packers)
+# Note: Install PyTorch with CUDA 12.8/13.0 support for your GPU architecture (e.g. NVIDIA GB10 sm_121) first.
+
+numpy>=1.26.0
+scipy>=1.11.0
+pillow>=10.0.0
+safetensors>=0.4.3
+transformers>=4.49.0
+diffusers>=0.32.0
+omegaconf>=2.3.0
+matplotlib>=3.8.0
+imageio>=2.34.0
+imageio-ffmpeg>=0.5.1
+av>=12.0.0
+opencv-python-headless>=4.9.0
+
+# Optional evaluation / audio transcription dependencies (used in specific audit scripts):
+# faster-whisper>=1.0.0
+# openai-whisper
+
+# External CUDA / inference runtime backends (install separately per upstream instructions):
+# - torch (CUDA 13.0 / sm_121 build)
+# - fastvideo (https://github.com/hao-ai-lab/FastVideo)
+# - nvidia-cutlass-dsl / flashinfer (for CUTLASS & CuTe SM120 AOT kernels)
+# - sol-attn / sol-h3-vae (optional NVlabs sparse-attention & fast VAE backends)
+# - vdn-minimax-h3 (optional OpenVDN long-take backend)

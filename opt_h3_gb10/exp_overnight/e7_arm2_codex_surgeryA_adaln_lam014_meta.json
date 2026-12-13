@@ -1,0 +1,29 @@
+{
+  "tag": "e7_arm2_codex_surgeryA_adaln_lam014",
+  "task": "codex_filmic_surgery",
+  "clip_id": "gold-04-boardroom-strategy-multicut-6s",
+  "resolution": "1280x704",
+  "frames": 90,
+  "quant_mode": "bf16_folded_adaln",
+  "sparse_backend": "sol_attn",
+  "dit_cuda_gib": 37.94,
+  "elapsed_s": 507.7,
+  "computed_steps": 24,
+  "decode_s": 13.87,
+  "grade_metrics": {
+    "laplacian_energy": 199.24,
+    "checkerboard_nyquist_energy": 4.67,
+    "shadow_clip_pct": 3.822,
+    "highlight_clip_pct": 0.547,
+    "luma_std": 64.52,
+    "psnr_vs_base_db": 21.17,
+    "ssim_vs_base": 0.8783,
+    "edge_halo_overshoot": 8.1624,
+    "base_edge_halo_overshoot": 8.2939,
+    "edge_halo_delta_pct": -1.59
+  },
+  "verdict": "pass",
+  "ref_mp4": "./opt_h3_gb10/exp_overnight/e4_arm1_base_bf16_720p.mp4",
+  "ref_desc": "E4 Arm 1 Pure BF16 Base-H3 Reference (720p)",
+  "note": "Codex Surgery A: Late-Block 44..49 Gen-Video AdaLN gate_mlp damping (lam=0.14, steps 35..49, stronger filmic shoulder) | 507.7s | Lap=199.24 HaloOvershoot=8.1624 (-1.6%) Clip=3.822%/0.547% | SSIM=0.8783."
+}

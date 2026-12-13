@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="385" viewBox="0 0 1040 385" style="background:#ffffff;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/></marker><marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/></marker></defs>
+<text x="520" y="22" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Single-Node Dell Pro Max GB10 (121.63 GiB Usable LPDDR5X, sm_121): Legacy Memory Wall vs. HyperBridge-AV + iie-gb10</text>
+<rect x="14" y="34" width="276" height="338" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.3"/>
+<rect x="14" y="34" width="276" height="26" rx="6" fill="#dc2626"/>
+<text x="152" y="51" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">(a) Legacy Native Stack: 120.12 GiB Wall</text>
+<rect x="28" y="72" width="248" height="42" rx="4" fill="#ffffff" stroke="#dc2626" stroke-width="1.1"/>
+<text x="152.0" y="88" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">Qwen3-VL-32B (L50 Truncated)</text>
+<text x="152.0" y="102" text-anchor="middle" font-size="9.2" fill="#334155">47.98 GiB BF16 · ΔW ≡ 0 (SHA-256 identical)</text>
+<text x="152" y="128" text-anchor="middle" font-size="9.5" font-weight="700" fill="#991b1b">+ (Fixed 151K BPE, Dense GQA)</text>
+<rect x="28" y="136" width="248" height="42" rx="4" fill="#ffffff" stroke="#dc2626" stroke-width="1.1"/>
+<text x="152.0" y="152" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">Base MiniMax-H3 DiT (33.12B BF16)</text>
+<text x="152.0" y="166" text-anchor="middle" font-size="9.2" fill="#334155">61.88 GiB CUDA · 50 blocks, d=5,376</text>
+<rect x="28" y="188" width="248" height="40" rx="4" fill="#ffffff" stroke="#dc2626" stroke-width="1.1"/>
+<text x="152.0" y="204" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">Full FP32 Video + 32 kHz Audio VAEs</text>
+<text x="152.0" y="218" text-anchor="middle" font-size="9.2" fill="#334155">10.26 GiB FP32 (Required for full fidelity)</text>
+<rect x="28" y="240" width="248" height="58" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.2" stroke-dasharray="4,2"/>
+<text x="152" y="257" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991b1b">Static Weights = 120.12 GiB</text>
+<text x="152" y="272" text-anchor="middle" font-size="9.2" fill="#7f1d1d">&lt;1.5 GiB left before activations &amp; OS!</text>
+<text x="152" y="286" text-anchor="middle" font-size="9.0" fill="#7f1d1d">vLLM FP8 Qwen4 (96 GiB) + H3 = 168 GiB OOM</text>
+<rect x="28" y="308" width="248" height="52" rx="4" fill="#fff7ed" stroke="#ea580c" stroke-width="1"/>
+<text x="152" y="324" text-anchor="middle" font-size="9.8" font-weight="700" fill="#9a3412">Why Weight Diffing Fails (7 Walls):</text>
+<text x="152" y="338" text-anchor="middle" font-size="8.7" fill="#7c2d12">ΔW ≡ 0 · 0.19% BPE overlap · GDN+MoE</text>
+<text x="152" y="351" text-anchor="middle" font-size="8.7" fill="#7c2d12">4-stream HC · 53.33× Token-0 Sink · Gauge</text>
+<rect x="304" y="34" width="722" height="338" rx="6" fill="#f8fafc" stroke="#0f766e" stroke-width="1.4"/>
+<rect x="304" y="34" width="722" height="26" rx="6" fill="#0f766e"/>
+<text x="665" y="51" text-anchor="middle" font-size="11.2" font-weight="700" fill="#ffffff">(b) HyperBridge-AV + Iternal Inference Engine (iie-gb10) on Dell Pro Max GB10 — 32.52 GiB Free Headroom</text>
+<rect x="318" y="72" width="194" height="122" rx="5" fill="#ecfeff" stroke="#0891b2" stroke-width="1.2"/>
+<text x="415" y="88" text-anchor="middle" font-size="9.5" font-weight="700" fill="#155e75">Iternal Inference Engine (iie-gb10)</text>
+<text x="415" y="102" text-anchor="middle" font-size="9.2" font-weight="600" fill="#0e7490">Qwen4-35B-A3B · 18.46 GiB RAM</text>
+<text x="415" y="117" text-anchor="middle" font-size="8.6" fill="#334155">• 3.38 GiB FP16 Dense (30 GDN+10 QSA)</text>
+<text x="415" y="130" text-anchor="middle" font-size="8.6" fill="#334155">• 15.08 GiB QuaRot-RHT INT4 MoE</text>
+<text x="415" y="143" text-anchor="middle" font-size="8.6" fill="#334155">• 8L 4-Stream HC [3,11,19,23,27,31,35,39]</text>
+<text x="415" y="156" text-anchor="middle" font-size="8.6" fill="#334155">• Uncollapsed 8,192-d · 692 tok/s ext</text>
+<rect x="328" y="164" width="174" height="22" rx="3" fill="#cffafe" stroke="#06b6d4"/>
+<text x="415" y="178" text-anchor="middle" font-size="8.4" font-weight="700" fill="#155e75">NVMe Engram (20B FP8): 0 MB RAM!</text>
+<rect x="318" y="206" width="194" height="68" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+<text x="415" y="222" text-anchor="middle" font-size="10.2" font-weight="700" fill="#1e40af">Exact-Symmetry 27L ViT</text>
+<text x="415" y="236" text-anchor="middle" font-size="8.8" fill="#1e3a8a">0.87 GiB BF16 · 880 tokens @ 720p</text>
+<text x="415" y="250" text-anchor="middle" font-size="8.5" fill="#334155">1:1 Identity Block in M_mm +</text>
+<text x="415" y="263" text-anchor="middle" font-size="8.5" font-weight="600" fill="#1d4ed8">DeepStack [8, 16, 24] Visual Taps</text>
+<rect x="318" y="286" width="194" height="74" rx="5" fill="#f1f5f9" stroke="#64748b" stroke-width="1"/>
+<text x="415" y="302" text-anchor="middle" font-size="9.6" font-weight="700" fill="#0f172a">Multimodal Cinema Inputs</text>
+<text x="415" y="317" text-anchor="middle" font-size="8.6" fill="#334155">• 4.5k–6.2k char scripts / terse prompts</text>
+<text x="415" y="330" text-anchor="middle" font-size="8.6" fill="#334155">• &lt;Picture 1&gt; keyframe (FL2VA / Ref2VA)</text>
+<text x="415" y="343" text-anchor="middle" font-size="8.6" fill="#334155">• &lt;Audio 1&gt; + 7 H3 tags (&lt;d&gt;...&lt;/d&gt;)</text>
+<text x="415" y="355" text-anchor="middle" font-size="8.3" fill="#475569">UTF-8 Byte-Clock Alignment (0% err)</text>
+<line x1="512" y1="133" x2="544" y2="152" stroke="#0f766e" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+<line x1="512" y1="240" x2="544" y2="215" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="548" y="72" width="222" height="214" rx="5" fill="#f0fdf4" stroke="#15803d" stroke-width="1.4"/>
+<text x="659" y="89" text-anchor="middle" font-size="10.8" font-weight="700" fill="#166534">HyperBridge-AV (255.9M)</text>
+<text x="659" y="103" text-anchor="middle" font-size="8.7" fill="#15803d">Zero-DiT-VRAM Trajectory Stitcher</text>
+<rect x="558" y="113" width="202" height="36" rx="3.5" fill="#ffffff" stroke="#86efac"/>
+<text x="659" y="127" text-anchor="middle" font-size="8.8" font-weight="700" fill="#14532d">1. Per-Layer/Stream LN + Procrustes</text>
+<text x="659" y="141" text-anchor="middle" font-size="8.0" fill="#334155">8×4 LN(2048) + 4-stream gate (0.7794 step-0)</text>
+<rect x="558" y="155" width="202" height="36" rx="3.5" fill="#ffffff" stroke="#86efac"/>
+<text x="659" y="169" text-anchor="middle" font-size="8.8" font-weight="700" fill="#14532d">2. HyperStream-MultiDepth Fusion</text>
+<text x="659" y="183" text-anchor="middle" font-size="8.0" fill="#334155">8× P_ℓ (8192→640) + DeepStack [8,16,24]</text>
+<rect x="558" y="197" width="202" height="36" rx="3.5" fill="#ffffff" stroke="#86efac"/>
+<text x="659" y="211" text-anchor="middle" font-size="8.8" font-weight="700" fill="#14532d">3. 4-Block SwiGLU ContextAdapter</text>
+<text x="659" y="225" text-anchor="middle" font-size="8.0" fill="#334155">Variable L_src (no Q-Former rank collapse!)</text>
+<rect x="558" y="239" width="202" height="36" rx="3.5" fill="#ffffff" stroke="#86efac"/>
+<text x="659" y="253" text-anchor="middle" font-size="8.8" font-weight="700" fill="#14532d">4. Exact Token-0 Sink Substitution</text>
+<text x="659" y="267" text-anchor="middle" font-size="8.0" fill="#334155">Pos-0 = s_0 + δ_0 (53.33× norm 15,982)</text>
+<rect x="548" y="294" width="222" height="66" rx="5" fill="#fefce8" stroke="#ca8a04" stroke-width="1.2"/>
+<text x="659" y="309" text-anchor="middle" font-size="9.4" font-weight="700" fill="#854d0e">Strict Dual-Checkpoint Separation</text>
+<text x="659" y="324" text-anchor="middle" font-size="8.3" fill="#713f12">• Faithful (K=0): 16.1× lower Gold-6 Frob</text>
+<text x="659" y="337" text-anchor="middle" font-size="8.3" fill="#713f12">• Subtext (K=64): Breaks Qwen3-VL ceiling</text>
+<text x="659" y="350" text-anchor="middle" font-size="8.2" font-weight="700" fill="#92400e">(+4.78 pp Vid / +13.79 pp Aud, 3/3 wins!)</text>
+<line x1="770" y1="178" x2="800" y2="178" stroke="#0f766e" stroke-width="2.0" marker-end="url(#arr-teal)"/>
+<text x="785" y="170" text-anchor="middle" font-size="8.0" font-weight="700" fill="#0f766e">Ĥ</text>
+<rect x="804" y="72" width="210" height="214" rx="5" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+<text x="909" y="89" text-anchor="middle" font-size="10.6" font-weight="700" fill="#0f172a">100% Frozen Base H3</text>
+<text x="909" y="102" text-anchor="middle" font-size="8.6" font-weight="600" fill="#475569">0.00000 Native Weight Drift</text>
+<rect x="814" y="112" width="190" height="44" rx="3.5" fill="#f1f5f9" stroke="#64748b"/>
+<text x="909" y="127" text-anchor="middle" font-size="9.0" font-weight="700" fill="#0f172a">Frozen TokenRefiner (2L)</text>
+<text x="909" y="140" text-anchor="middle" font-size="8.1" fill="#334155">798.3M · 1.487 GiB · 0.8610 Rdr Cos</text>
+<text x="909" y="151" text-anchor="middle" font-size="7.9" fill="#0f766e">Protected from Stage-2 overfit (+36%)</text>
+<rect x="814" y="164" width="190" height="58" rx="3.5" fill="#eff6ff" stroke="#1d4ed8"/>
+<text x="909" y="180" text-anchor="middle" font-size="9.2" font-weight="700" fill="#1e3a8a">50-Block AV DiT (33.12B BF16)</text>
+<text x="909" y="194" text-anchor="middle" font-size="8.2" fill="#334155">61.88 GiB CUDA (POSIX_FADV_DONTNEED)</text>
+<text x="909" y="206" text-anchor="middle" font-size="8.2" fill="#334155">FL2VA + Ref2VA (&lt;Pic 1&gt;+&lt;Aud 1&gt;)</text>
+<text x="909" y="217" text-anchor="middle" font-size="8.1" font-weight="700" fill="#1d4ed8">0.9938 vCos @ 1280×704 50-step</text>
+<rect x="814" y="230" width="190" height="46" rx="3.5" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="909" y="245" text-anchor="middle" font-size="9.0" font-weight="700" fill="#0f172a">Full FP32 Video + Audio VAEs</text>
+<text x="909" y="258" text-anchor="middle" font-size="8.1" fill="#334155">10.26 GiB · 32 kHz Stereo Audio</text>
+<text x="909" y="269" text-anchor="middle" font-size="8.0" fill="#475569">Co-resident w/ zero swap thrash</text>
+<rect x="804" y="294" width="210" height="66" rx="5" fill="#dcfce7" stroke="#15803d" stroke-width="1.3"/>
+<text x="909" y="311" text-anchor="middle" font-size="10.0" font-weight="700" fill="#14532d">Verified Live Co-Residency</text>
+<text x="909" y="326" text-anchor="middle" font-size="8.6" fill="#166534">87.4 GiB peak total · 0 swap growth</text>
+<text x="909" y="340" text-anchor="middle" font-size="9.5" font-weight="700" fill="#15803d">32.52 GiB Free Headroom</text>
+<text x="909" y="353" text-anchor="middle" font-size="8.0" fill="#166534">(26.91 tok/s LLM = 3.24× vLLM FP8)</text>
+</svg>

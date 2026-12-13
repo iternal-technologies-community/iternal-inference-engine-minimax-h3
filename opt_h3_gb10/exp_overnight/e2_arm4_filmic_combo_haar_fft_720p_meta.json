@@ -1,0 +1,28 @@
+{
+  "tag": "e2_arm4_filmic_combo_haar_fft_720p",
+  "task": "weight_filmic_surgery",
+  "clip_id": "gold-04-boardroom-strategy-multicut-6s",
+  "resolution": "1280x704",
+  "frames": 90,
+  "quant_mode": "nvlabs_fp8_no_fc2",
+  "sparse_backend": "sol_attn",
+  "dit_cuda_gib": 24.64,
+  "elapsed_s": 490.35,
+  "decode_s": 11.61,
+  "hv_scale": 0.96,
+  "diag_scale": 0.88,
+  "fft_alpha": 0.18,
+  "grade_metrics": {
+    "laplacian_energy": 188.29,
+    "checkerboard_nyquist_energy": 4.47,
+    "shadow_clip_pct": 3.307,
+    "highlight_clip_pct": 0.101,
+    "luma_std": 63.02,
+    "psnr_vs_base_db": 24.77,
+    "ssim_vs_base": 0.86796
+  },
+  "verdict": "pass",
+  "ref_mp4": "./opt_h3_gb10/exp_overnight/e2_arm1_base_unmodified_720p.mp4",
+  "ref_desc": "E2 Arm 1 Native Unmodified Base-H3 (720p)",
+  "note": "Filmic Combo: `proj_out` Haar (0.96/0.88) + Late-Step FFT Velocity Roll-off (alpha=0.18) | Laplacian=188.29 (Nyquist=4.47), Clip shadow/hi=3.307%/0.101%, SSIM vs base=0.86796."
+}

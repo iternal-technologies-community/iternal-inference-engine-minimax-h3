@@ -1,0 +1,33 @@
+{
+  "tag": "e7_arm6_turbo_v4_cinema_1080p_8step_nomusic_arri_grade",
+  "task": "arri_linear_finishing_1080p",
+  "clip_id": "gold-04-boardroom-strategy-multicut-6s",
+  "resolution": "1920x1088",
+  "frames": 90,
+  "quant_mode": "bf16_folded_adaln",
+  "sparse_backend": "sol_attn",
+  "dit_cuda_gib": 37.94,
+  "elapsed_s": 507.98,
+  "computed_steps": 8,
+  "decode_s": 26.98,
+  "grade_metrics": {
+    "laplacian_energy": 119.84,
+    "checkerboard_nyquist_energy": 3.72,
+    "shadow_clip_pct": 1.792,
+    "highlight_clip_pct": 0.017,
+    "luma_std": 54.88,
+    "edge_halo_overshoot": 5.9048
+  },
+  "audio_metrics": {
+    "rms_dbfs": -27.09,
+    "quiet_floor_dbfs": -56.41,
+    "dynamic_range_db": 35.59,
+    "tonal_sustain_ratio": 0.0915,
+    "sustained_energy_frac": 0.1477,
+    "music_score": 0.4409
+  },
+  "verdict": "champion",
+  "ref_mp4": "./opt_h3_gb10/exp_overnight/e7_arm6_turbo_v4_cinema_1080p_8step_nomusic.mp4",
+  "ref_desc": "Ungraded Native 1080p (e7_arm6_turbo_v4_cinema_1080p_8step_nomusic)",
+  "note": "ARRI Scene-Linear Finishing Master of 8.47-Minute Native 1080p (8-Step Turbo-v4 + Dream Cinema Duo + E1 -59.4dB / 0.0000 leak + ARRI linear finishing \u2014 12.2x faster than 50-step Dense BF16 1080p!)."
+}

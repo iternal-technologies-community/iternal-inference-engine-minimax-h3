@@ -1,0 +1,22 @@
+{
+  "tag": "s26d_720p_gold01_bf16_compiled_solattn_cute",
+  "task": "s23_720p_losa",
+  "clip_id": "gold-01-got-wall-single-5s",
+  "resolution": "1280x704",
+  "frames": 124,
+  "quant_mode": "bf16_folded_adaln",
+  "dit_cuda_gib": 37.91,
+  "decode_s": 52.07,
+  "mode": "geoshrink_post",
+  "elapsed_s": 742.17,
+  "steps": 50,
+  "computed_steps": 24,
+  "skipped_steps": 25,
+  "sec_per_computed_step": 30.924,
+  "sparse_backend": "sol_attn",
+  "losa_mean_density": -1.0,
+  "vCos_vs_bf16_50step": 0.99575,
+  "aCos_vs_bf16_50step": 0.97904,
+  "ssim_vs_bf16_50step": 0.92077,
+  "psnr_db": 32.22
+}

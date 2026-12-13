@@ -1,0 +1,41 @@
+[
+  {
+    "overall_rms_dbfs": -34.76,
+    "speech_peak_dbfs": -31.2,
+    "gap_floor_dbfs": -70.84,
+    "gap_p90_dbfs": -47.79,
+    "speech_to_gap_snr_db": 39.64,
+    "gap_spectral_flatness": 0.6799,
+    "gap_tonal_persistence": 0.0,
+    "max_sustained_harmonic_ridges": 0.0,
+    "gap_music_leakage_score": 0.0,
+    "verdict": "ZERO_MUSIC",
+    "clip": "e7_arm4_ultimate_1080p_cinema_nomusic"
+  },
+  {
+    "overall_rms_dbfs": -21.97,
+    "speech_peak_dbfs": -19.13,
+    "gap_floor_dbfs": -51.92,
+    "gap_p90_dbfs": -38.87,
+    "speech_to_gap_snr_db": 32.79,
+    "gap_spectral_flatness": 0.6057,
+    "gap_tonal_persistence": 0.0,
+    "max_sustained_harmonic_ridges": 0.0,
+    "gap_music_leakage_score": 0.0,
+    "verdict": "ZERO_MUSIC",
+    "clip": "e7_arm5_turbo_v4_1080p_12step_nomusic"
+  },
+  {
+    "overall_rms_dbfs": -27.13,
+    "speech_peak_dbfs": -24.38,
+    "gap_floor_dbfs": -59.41,
+    "gap_p90_dbfs": -42.73,
+    "speech_to_gap_snr_db": 35.04,
+    "gap_spectral_flatness": 0.6625,
+    "gap_tonal_persistence": 0.0,
+    "max_sustained_harmonic_ridges": 0.0,
+    "gap_music_leakage_score": 0.0,
+    "verdict": "ZERO_MUSIC",
+    "clip": "e7_arm6_turbo_v4_cinema_1080p_8step_nomusic"
+  }
+]

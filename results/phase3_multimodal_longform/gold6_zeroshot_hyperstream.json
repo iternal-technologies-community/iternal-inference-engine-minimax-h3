@@ -1,0 +1,105 @@
+{
+  "checkpoint": "./outputs/stage1_ablations/hyperstream_multidepth__full_hero/bridge_best.pt",
+  "baseline_gold6": {
+    "gold6_centered_cos": 0.5567495922247568,
+    "gold6_radius_err": 0.06877289526164532,
+    "gold6_special_centered_cos": 0.6356962273518244,
+    "gold6_reader_centered_cos": 0.4410642186800639,
+    "gold6_reader_rel_mse": 0.8896980881690979,
+    "gold6_block0_attn_frob": 0.9938876827557882,
+    "gold6_block0_attn_cos": 0.7252444153030714,
+    "gold6_effective_rank": 1056.4982164918117,
+    "gold6_visual_centered_cos": 0.3465174436569214,
+    "gold6_text_centered_cos": 0.6968382050593694,
+    "gold6_per_sample": [
+      {
+        "id": "gold-01-got-wall-single-5s",
+        "L_src": 2033,
+        "L_tgt": 2020,
+        "n_vis": 880,
+        "centered_cos": 0.5364,
+        "vis_cos": 0.3137,
+        "txt_cos": 0.7097,
+        "special_cos": 0.5735,
+        "reader_cos": 0.433,
+        "block0_attn_cos": 0.7506,
+        "block0_attn_frob": 0.8372
+      },
+      {
+        "id": "gold-02-scifi-engine-cathedral-single-7s",
+        "L_src": 2051,
+        "L_tgt": 2033,
+        "n_vis": 880,
+        "centered_cos": 0.5317,
+        "vis_cos": 0.3192,
+        "txt_cos": 0.6946,
+        "special_cos": 0.6461,
+        "reader_cos": 0.4201,
+        "block0_attn_cos": 0.7191,
+        "block0_attn_frob": 1.0117
+      },
+      {
+        "id": "gold-03-fire-tower-nocturne-single-9s",
+        "L_src": 2293,
+        "L_tgt": 2277,
+        "n_vis": 880,
+        "centered_cos": 0.5638,
+        "vis_cos": 0.3428,
+        "txt_cos": 0.7037,
+        "special_cos": 0.658,
+        "reader_cos": 0.4301,
+        "block0_attn_cos": 0.7254,
+        "block0_attn_frob": 1.001
+      },
+      {
+        "id": "gold-04-boardroom-strategy-multicut-6s",
+        "L_src": 2266,
+        "L_tgt": 2250,
+        "n_vis": 880,
+        "centered_cos": 0.5634,
+        "vis_cos": 0.3783,
+        "txt_cos": 0.6828,
+        "special_cos": 0.6387,
+        "reader_cos": 0.4492,
+        "block0_attn_cos": 0.706,
+        "block0_attn_frob": 1.0896
+      },
+      {
+        "id": "gold-05-police-intersection-night-multicut-8s",
+        "L_src": 2267,
+        "L_tgt": 2249,
+        "n_vis": 880,
+        "centered_cos": 0.5697,
+        "vis_cos": 0.3693,
+        "txt_cos": 0.6992,
+        "special_cos": 0.6437,
+        "reader_cos": 0.4612,
+        "block0_attn_cos": 0.7145,
+        "block0_attn_frob": 1.0558
+      },
+      {
+        "id": "gold-06-rain-bedroom-thriller-multicut-10s",
+        "L_src": 2576,
+        "L_tgt": 2560,
+        "n_vis": 880,
+        "centered_cos": 0.5755,
+        "vis_cos": 0.3558,
+        "txt_cos": 0.691,
+        "special_cos": 0.6541,
+        "reader_cos": 0.4528,
+        "block0_attn_cos": 0.7359,
+        "block0_attn_frob": 0.968
+      }
+    ]
+  },
+  "baseline_eval120": {
+    "eval120_centered_cos": 0.8073962145174544,
+    "eval120_radius_err": 0.023277387651614845,
+    "eval120_special_centered_cos": 0.9008252985775471,
+    "eval120_reader_centered_cos": 0.8540493671471874,
+    "eval120_reader_rel_mse": 0.1498300922413667,
+    "eval120_block0_attn_frob": 0.04951130104406427,
+    "eval120_block0_attn_cos": 0.9766310363542289,
+    "eval120_effective_rank": 982.9635814371334
+  }
+}

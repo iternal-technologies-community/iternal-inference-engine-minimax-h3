@@ -1,0 +1,28 @@
+{
+  "tag": "e2_arm3_fft_vel_damp_a20_720p",
+  "task": "weight_filmic_surgery",
+  "clip_id": "gold-04-boardroom-strategy-multicut-6s",
+  "resolution": "1280x704",
+  "frames": 90,
+  "quant_mode": "nvlabs_fp8_no_fc2",
+  "sparse_backend": "sol_attn",
+  "dit_cuda_gib": 24.64,
+  "elapsed_s": 490.71,
+  "decode_s": 11.83,
+  "hv_scale": 1.0,
+  "diag_scale": 1.0,
+  "fft_alpha": 0.2,
+  "grade_metrics": {
+    "laplacian_energy": 204.62,
+    "checkerboard_nyquist_energy": 4.83,
+    "shadow_clip_pct": 3.097,
+    "highlight_clip_pct": 0.122,
+    "luma_std": 63.25,
+    "psnr_vs_base_db": 34.71,
+    "ssim_vs_base": 0.9688
+  },
+  "verdict": "pass",
+  "ref_mp4": "./opt_h3_gb10/exp_overnight/e2_arm1_base_unmodified_720p.mp4",
+  "ref_desc": "E2 Arm 1 Native Unmodified Base-H3 (720p)",
+  "note": "Track #2 Late-Step Spatial 2D-FFT Velocity Damping (steps 35..49, alpha=0.20) | Laplacian=204.62 (Nyquist=4.83), Clip shadow/hi=3.097%/0.122%, SSIM vs base=0.9688."
+}

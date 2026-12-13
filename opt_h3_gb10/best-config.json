@@ -1,0 +1,116 @@
+{
+  "name": "sprint2_phase_b_nvlabs_fp8_no_fc2_folded24_solattn_cute_geoshrink24_solvae",
+  "version": "2.0.0",
+  "date": "2026-12-10",
+  "hardware": "NVIDIA GB10 (sm_121, CUDA 13.0, 121.63 GiB unified LPDDR5X, 228.0 GB/s D2D)",
+  "co_resident_llm": "iie-gb10.service (:8080, 19.41 GiB, shared via /v1/iie/extract_layers)",
+  "quant_mode": "nvlabs_fp8_no_fc2",
+  "alternate_quant_modes": {
+    "mxfp8_qkv_fcin": "26.67 GiB DiT, 1x32 FlashInfer cuDNN MXFP8 QKV+FC1 + BF16 to_out & fc2 (11.3 min 720p, 24.1 min 1080p, 35.83 dB 720p PSNR w/ LoSA)",
+    "bf16_folded_adaln": "37.94 GiB DiT, 100% pure BF16 compute + exact Rank-24 Folded AdaLN (12.4 min 720p, vCos=0.9958, aCos=0.9790)"
+  },
+  "adaln_folding": {
+    "method": "exact_rank24_svd_basis",
+    "ram_before_gb": 26.01,
+    "ram_after_mb": 232,
+    "rel_rms_over_4096_timesteps": 0.00014
+  },
+  "sparse_attention": {
+    "backend": "sol_attn_0.5.0_cute_sm120",
+    "sm121_patch": "_CUTE_BACKENDS[(12, 1)] = 'cute_sm120'",
+    "tau": 1.0,
+    "thresh_type": "diag",
+    "dense_steps": 10,
+    "dense_first_layers": 2,
+    "dense_last_layers": 2,
+    "min_seq_len": 10000,
+    "exact_prefix_sink": true,
+    "1080p_ms_per_layer": 158.5,
+    "1080p_speedup_vs_sdpa": 4.04,
+    "1080p_speedup_vs_nvlabs_triton": 1.69,
+    "cosine_vs_dense_sdpa": 0.999968,
+    "prefix_maxerr_bf16": 0.00195
+  },
+  "video_vae_decoder": {
+    "primary": "Efficient-Large-Model/Sol-H3-VAE (24L noncausal windowed, engine='ref' plain PyTorch, CPU-parked when idle)",
+    "1080p_decode_s": 25.07,
+    "speedup_vs_original_36L": 4.26,
+    "psnr_vs_official_36L_db": 40.02,
+    "ssim_vs_official_36L": 0.98946,
+    "fallback": "Official 36L Batched ViT VAE (tile_batch=12, 69.43s @ 1080p, 68.37 dB PSNR)"
+  },
+  "dit_cuda_gib": 24.64,
+  "cold_load_s": 49.5,
+  "fastvideo_fusions": "modulate,qknorm_rope,swiglu",
+  "torch_compile": {
+    "enabled": true,
+    "mode": "default",
+    "dynamic": true,
+    "cache_dir": "~/.cache/torch_inductor_h3"
+  },
+  "default_preset": {
+    "name": "fast_lt2pct",
+    "mode": "geoshrink_post",
+    "steps": 50,
+    "n_exact": 25,
+    "warmup": 8,
+    "tail": 6,
+    "computed_forwards": 24,
+    "skipped_steps": 25
+  },
+  "verified_metrics": {
+    "gold04_640x352_5s": {
+      "baseline_bf16_eager_s": 451.3,
+      "sprint1_live_s": 270.1,
+      "sprint2_nvlabs_fp8_compiled_geoshrink24_s": 148.6,
+      "speedup_vs_bf16_eager": 3.04,
+      "sec_per_fwd": 6.19
+    },
+    "gold01_720p_1280x704_5.1s_124f_exact_same_seed_gt": {
+      "sprint1_live_s": 1305.8,
+      "sprint2_mxfp8_solattn_s": 679.4,
+      "sprint2_bf16_solattn_s": 742.2,
+      "sprint2_nvlabsfp8_losa_s": 822.7,
+      "speedup_vs_50step_bf16": 3.12,
+      "vCos_bf16_solattn": 0.99575,
+      "aCos_bf16_solattn": 0.97904,
+      "vCos_mxfp8_losa": 0.99831,
+      "psnr_mxfp8_losa_db": 35.83
+    },
+    "gold04_1080p_1920x1088_3.75s_90f_actor_medium_shot": {
+      "sprint1_live_denoise_s": 2940.8,
+      "sprint1_decode_s": 106.7,
+      "sprint2_nvlabsfp8_solattn_denoise_s": 1404.0,
+      "sprint2_mxfp8_solattn_denoise_s": 1445.3,
+      "sprint2_sol_vae_decode_s": 25.1,
+      "speedup_vs_sprint1": 2.09,
+      "speedup_vs_50step_bf16": 3.21,
+      "visual_1to1_verdict": "PASS — ARRI-grade foreground & 5 distortion-free distant background faces"
+    },
+    "aerial_forest_1080p_1920x1088_3.75s_90f_extreme_motion": {
+      "denoise_s": 1194.0,
+      "sec_per_step": 49.75,
+      "sol_vae_plus_audio_decode_s": 30.8,
+      "total_e2e_min": 20.4,
+      "visual_1to1_verdict": "PASS — zero sparse block artifacts or tearing under 45-deg helicopter bank over conifer canopy"
+    }
+  },
+  "rejected_levers": [
+    {
+      "lever": "prores_540p_to_1080p_hard_fft_zeropad",
+      "reason": "16.4 min denoise, but hard rectangular 2D FFT zero-padding induced visible Gibbs edge ringing around foreground & background faces at 1:1 1080p (rejected under <2% gate)"
+    },
+    {
+      "lever": "modality_split_fp8_with_quantized_fc2",
+      "reason": "3-slice kernel overhead slower than BF16 (8.98 s/fwd) and quantizing post-SwiGLU mlp.fc2 collapsed SSIM to 0.7567"
+    },
+    {
+      "lever": "step_count_reduction_res2m_and_cab2",
+      "reason": "Strictly beaten by GeoShrink+PoSTCache on full 50-step shift=12.0 grid (23.79-25.07 dB vs 29.45 dB)"
+    },
+    {
+      "lever": "fp8_rowwise_scaled_mm",
+      "reason": "sm_121 cuBLASLt non-square fallback ran at 53.4 TFLOPS (0.54x BF16)"
+    }
+  ]
+}

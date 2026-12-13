@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="326" viewBox="0 0 1060 326" style="background:#ffffff;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/></marker><marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/></marker></defs>
+<text x="530" y="19" text-anchor="middle" font-size="13.0" font-weight="700" fill="#0f172a">iie-h3-c Unified-Memory Architecture: Zero-Page-Cache O_DIRECT Loader, 30.59 GiB Arena &amp; Zero-Sync 50L CUDA Graphs</text>
+<rect x="16" y="36" width="214" height="152" rx="5" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
+<rect x="16" y="36" width="214" height="24" rx="5" fill="#1e293b"/>
+<rect x="16" y="52" width="214" height="8" fill="#1e293b"/>
+<text x="123.0" y="52" text-anchor="middle" font-size="9.2" font-weight="700" fill="#ffffff">1. Packed .iie v1 Binary (24.515 GiB)</text>
+<rect x="23" y="65.0" width="200" height="15.5" rx="2" fill="#e2e8f0"/>
+<text x="27" y="76.0" font-size="7.3" font-weight="700" fill="#0f172a">4 KB Fixed Header</text>
+<text x="219" y="76.0" text-anchor="end" font-size="7.1" fill="#334155">CRC32 + SHA-256</text>
+<rect x="23" y="83.5" width="200" height="15.5" rx="2" fill="#e2e8f0"/>
+<text x="27" y="94.5" font-size="7.3" font-weight="700" fill="#0f172a">Globals + 2L Refiner</text>
+<text x="219" y="94.5" text-anchor="end" font-size="7.1" fill="#334155">FP32 / BF16 · V₂₄ basis</text>
+<rect x="23" y="102.0" width="200" height="15.5" rx="2" fill="#e2e8f0"/>
+<text x="27" y="113.0" font-size="7.3" font-weight="700" fill="#0f172a">4 Boundary Blks {0,1,48,49}</text>
+<text x="219" y="113.0" text-anchor="end" font-size="7.1" fill="#334155">Pure BF16</text>
+<rect x="23" y="120.5" width="200" height="15.5" rx="2" fill="#e2e8f0"/>
+<text x="27" y="131.5" font-size="7.3" font-weight="700" fill="#0f172a">46 Middle Blks {2..47}</text>
+<text x="219" y="131.5" text-anchor="end" font-size="7.1" fill="#334155">FP8 qkv/out/fc1 + BF16 fc2</text>
+<rect x="23" y="139.0" width="200" height="15.5" rx="2" fill="#e2e8f0"/>
+<text x="27" y="150.0" font-size="7.3" font-weight="700" fill="#0f172a">Rank-24 FoldedAdaLN</text>
+<text x="219" y="150.0" text-anchor="end" font-size="7.1" fill="#334155">26.01 → 0.23 GiB</text>
+<rect x="23" y="157.5" width="200" height="15.5" rx="2" fill="#e2e8f0"/>
+<text x="27" y="168.5" font-size="7.3" font-weight="700" fill="#0f172a">Pre-merged LoRAs + E1</text>
+<text x="219" y="168.5" text-anchor="end" font-size="7.1" fill="#334155">679/679 Bit-Exact</text>
+<line x1="230" y1="112" x2="260" y2="112" stroke="#0f766e" stroke-width="2" marker-end="url(#arr-teal)"/>
+<text x="245" y="103" text-anchor="middle" font-size="7.2" font-weight="700" fill="#0f766e">NVMe</text>
+<rect x="262" y="36" width="198" height="152" rx="5" fill="#ecfdf5" stroke="#0f766e" stroke-width="1.4"/>
+<rect x="262" y="36" width="198" height="24" rx="5" fill="#0f766e"/>
+<rect x="262" y="52" width="198" height="8" fill="#0f766e"/>
+<text x="361.0" y="52" text-anchor="middle" font-size="9.2" font-weight="700" fill="#ffffff">2. 6-Thread O_DIRECT Loader</text>
+<text x="272" y="77" font-size="7.9" font-weight="700" fill="#0f766e">Zero Linux Page-Cache Bloat</text>
+<text x="272" y="90" font-size="7.4" fill="#1e293b">• 6 POSIX pread(O_DIRECT) workers</text>
+<text x="272" y="102" font-size="7.4" fill="#1e293b">• 2×16 MiB 4K-aligned pinned ring</text>
+<text x="272" y="114" font-size="7.4" fill="#1e293b">• Overlapped cudaMemcpyAsync</text>
+<text x="272" y="126" font-size="7.4" fill="#1e293b">• Reuses identical 24.52 GiB arena</text>
+<rect x="270" y="136" width="182" height="44" rx="3" fill="#ffffff" stroke="#0f766e" stroke-width="0.9"/>
+<text x="361.0" y="150" text-anchor="middle" font-size="8.0" font-weight="700" fill="#0f766e">Cold: 5.54 s · Hot-Swap: 4.69 s</text>
+<text x="361.0" y="162" text-anchor="middle" font-size="7.4" fill="#334155">5.61 GB/s (6–9× faster than Python)</text>
+<text x="361.0" y="174" text-anchor="middle" font-size="7.1" fill="#475569">Avoids +24.5 GiB UMA double-count!</text>
+<line x1="460" y1="112" x2="488" y2="112" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<text x="474" y="103" text-anchor="middle" font-size="7.1" font-weight="700" fill="#334155">H2D</text>
+<rect x="490" y="36" width="262" height="152" rx="5" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.4"/>
+<rect x="490" y="36" width="262" height="24" rx="5" fill="#1d4ed8"/>
+<rect x="490" y="52" width="262" height="8" fill="#1d4ed8"/>
+<text x="621.0" y="52" text-anchor="middle" font-size="9.2" font-weight="700" fill="#ffffff">3. Fixed 30.59 GiB GPU Arena (max S=60k)</text>
+<rect x="498" y="67" width="246" height="24" rx="3" fill="#1e40af"/>
+<text x="621.0" y="82" text-anchor="middle" font-size="8.0" font-weight="700" fill="#ffffff">Contiguous WeightArena: 24.52 GiB (in-place reload)</text>
+<rect x="498" y="96" width="246" height="23" rx="3" fill="#0284c7"/>
+<text x="621.0" y="110" text-anchor="middle" font-size="7.5" font-weight="700" fill="#ffffff">Permanent: d_x, RoPE, d_exact_mask, 3-Slot Solver</text>
+<rect x="498" y="124" width="120.0" height="56" rx="3" fill="#ffffff" stroke="#1d4ed8" stroke-width="1"/>
+<text x="558.0" y="136" text-anchor="middle" font-size="7.6" font-weight="700" fill="#1d4ed8">Slab A (Aliased 2.58 GB)</text>
+<text x="558.0" y="148" text-anchor="middle" font-size="7.0" fill="#334155">d_qkv_out ↔ d_attn_out</text>
+<text x="558.0" y="159" text-anchor="middle" font-size="7.0" fill="#334155">↔ d_gate_bf16</text>
+<text x="558.0" y="170" text-anchor="middle" font-size="7.0" fill="#334155">↔ d_gather_f32</text>
+<rect x="624.0" y="124" width="120.0" height="56" rx="3" fill="#ffffff" stroke="#0f766e" stroke-width="1"/>
+<text x="684.0" y="136" text-anchor="middle" font-size="7.6" font-weight="700" fill="#0f766e">Slab B (Aliased 3.01 GB)</text>
+<text x="684.0" y="148" text-anchor="middle" font-size="7.0" fill="#334155">View 1: Q+K+V+SolWS</text>
+<text x="684.0" y="159" text-anchor="middle" font-size="7.0" fill="#334155">View 2: branch+x_norm</text>
+<text x="684.0" y="170" text-anchor="middle" font-size="7.0" fill="#0f766e">+ swiglu (in-place!)</text>
+<line x1="752" y1="112" x2="780" y2="112" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<text x="766" y="103" text-anchor="middle" font-size="7.0" font-weight="700" fill="#334155">Graph</text>
+<rect x="782" y="36" width="262" height="152" rx="5" fill="#f8fafc" stroke="#0f766e" stroke-width="1.4"/>
+<rect x="782" y="36" width="262" height="24" rx="5" fill="#0f766e"/>
+<rect x="782" y="52" width="262" height="8" fill="#0f766e"/>
+<text x="913.0" y="52" text-anchor="middle" font-size="9.2" font-weight="700" fill="#ffffff">4. Zero-Host-Sync 50L CUDA Graph</text>
+<text x="790" y="75.0" font-size="7.4" font-weight="700" fill="#0f172a">Fixed M_t=4 Timetable + d_e1_alpha</text>
+<text x="1036" y="75.0" text-anchor="end" font-size="7.0" fill="#0f766e">set_f32_{1,4} · 0 recapture</text>
+<text x="790" y="93.5" font-size="7.4" font-weight="700" fill="#0f172a">Blocks {0,1,48,49}: Pure BF16</text>
+<text x="1036" y="93.5" text-anchor="end" font-size="7.0" fill="#0f766e">cuDNN 9.20 SDPA (93.6 TF)</text>
+<text x="790" y="112.0" font-size="7.4" font-weight="700" fill="#0f172a">Blocks {2..47}: Fused Norm+DynFP8</text>
+<text x="1036" y="112.0" text-anchor="end" font-size="7.0" fill="#0f766e">atomicMax + auto-reset</text>
+<text x="790" y="130.5" font-size="7.4" font-weight="700" fill="#0f172a">1-Warp QKV+QKNorm+RoPE+SolPre</text>
+<text x="1036" y="130.5" text-anchor="end" font-size="7.0" fill="#0f766e">__shfl_sync(±12) · 0.0 err</text>
+<text x="790" y="149.0" font-size="7.4" font-weight="700" fill="#0f172a">CuTe AOT Sol-Attn sm_120</text>
+<text x="1036" y="149.0" text-anchor="end" font-size="7.0" fill="#0f766e">Exact-Prefix · −4.3 ms/call</text>
+<text x="790" y="167.5" font-size="7.4" font-weight="700" fill="#0f172a">Sm89 FC1+SwiGLU → BF16 FC2</text>
+<text x="1036" y="167.5" text-anchor="end" font-size="7.0" fill="#0f766e">223.4 TF · GPU Solver</text>
+<rect x="16" y="204" width="1028" height="110" rx="5" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/>
+<text x="28" y="221" font-size="9.4" font-weight="700" fill="#0f172a">Unified-Memory Pool Accounting on Co-Resident Dell Pro Max GB10 (121.63 GiB Usable LPDDR5X): −38.0 GiB Peak Reduction</text>
+<text x="190" y="246" text-anchor="end" font-size="8.2" font-weight="700" fill="#b91c1c">Before (1080p OOM Wall)</text>
+<rect x="198.0" y="232" width="152.6" height="22" fill="#64748b" stroke="#ffffff" stroke-width="0.8"/>
+<text x="274.3" y="246" text-anchor="middle" font-size="7.1" font-weight="700" fill="#ffffff">:8080 iie+OS 24.5G</text>
+<rect x="350.6" y="232" width="190.6" height="22" fill="#1d4ed8" stroke="#ffffff" stroke-width="0.8"/>
+<text x="445.9" y="246" text-anchor="middle" font-size="7.1" font-weight="700" fill="#ffffff">DiT Arena 30.6G</text>
+<rect x="541.2" y="232" width="56.3" height="22" fill="#ef4444" stroke="#ffffff" stroke-width="0.8"/>
+<text x="569.4" y="246" text-anchor="middle" font-size="7.1" font-weight="700" fill="#ffffff">36L 9.0</text>
+<rect x="597.5" y="232" width="37.6" height="22" fill="#f97316" stroke="#ffffff" stroke-width="0.8"/>
+<text x="616.3" y="246" text-anchor="middle" font-size="7.1" font-weight="700" fill="#ffffff">FP32 6.0</text>
+<rect x="635.1" y="232" width="168.3" height="22" fill="#dc2626" stroke="#ffffff" stroke-width="0.8"/>
+<text x="719.2" y="246" text-anchor="middle" font-size="7.1" font-weight="700" fill="#ffffff">Unchunked VAE 27.0G</text>
+<rect x="803.4" y="232" width="150.3" height="22" fill="#fca5a5" stroke="#ffffff" stroke-width="0.8"/>
+<text x="878.5" y="246" text-anchor="middle" font-size="7.1" font-weight="700" fill="#7f1d1d">PyTorch/Cache 24.1G</text>
+<text x="958.6" y="246" font-size="8.2" font-weight="700" fill="#b91c1c">121.30 GiB!</text>
+<text x="190" y="276" text-anchor="end" font-size="8.2" font-weight="700" fill="#0f766e">After Optimization (Native C)</text>
+<rect x="198.0" y="262" width="152.6" height="22" fill="#64748b" stroke="#ffffff" stroke-width="0.8"/>
+<text x="274.3" y="276" text-anchor="middle" font-size="7.1" font-weight="700" fill="#ffffff">:8080 iie-gb10 + OS 24.5G</text>
+<rect x="350.6" y="262" width="190.6" height="22" fill="#0f766e" stroke="#ffffff" stroke-width="0.8"/>
+<text x="445.9" y="276" text-anchor="middle" font-size="7.1" font-weight="700" fill="#ffffff">iie-h3-c Fixed Arena 30.59G</text>
+<rect x="541.2" y="262" width="44.2" height="22" fill="#0284c7" stroke="#ffffff" stroke-width="0.8"/>
+<text x="563.3" y="276" text-anchor="middle" font-size="7.1" font-weight="700" fill="#ffffff">7.1G</text>
+<rect x="585.4" y="262" width="101.2" height="22" fill="#10b981" stroke="#ffffff" stroke-width="0.8"/>
+<text x="636.0" y="276" text-anchor="middle" font-size="7.1" font-weight="700" fill="#ffffff">BF16 Sol-VAE c=10 (16.3G)</text>
+<rect x="686.6" y="262" width="30.6" height="22" fill="#93c5fd" stroke="#ffffff" stroke-width="0.8"/>
+<text x="701.9" y="276" text-anchor="middle" font-size="7.1" font-weight="700" fill="#1e3a8a">4.9</text>
+<rect x="717.2" y="262" width="238.5" height="22" fill="#ecfdf5" stroke="#0f766e" stroke-dasharray="3,2"/>
+<text x="836.5" y="276" text-anchor="middle" font-size="7.8" font-weight="700" fill="#0f766e">38.28 GiB Free Headroom!</text>
+<text x="960.7" y="276" font-size="8.2" font-weight="700" fill="#0f766e">83.35 GiB</text>
+<line x1="955.7" y1="228" x2="955.7" y2="288" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,2"/>
+<text x="530" y="303" text-anchor="middle" font-size="7.7" fill="#334155">Dropped unused 9.03 GiB 36L vae.decoder + cast Sol-VAE blocks to BF16 (6.03→3.06 GiB, +13.3% faster, 53.48 dB) + chunk=10 1080p decode (45.26 dB) → 0.0 GiB drift J2–J6.</text>
+</svg>

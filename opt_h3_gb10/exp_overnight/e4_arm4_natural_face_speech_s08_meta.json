@@ -1,0 +1,26 @@
+{
+  "tag": "e4_arm4_natural_face_speech_s08",
+  "task": "lora_opensource_eval",
+  "clip_id": "gold-04-boardroom-strategy-multicut-6s",
+  "resolution": "1280x704",
+  "frames": 90,
+  "quant_mode": "bf16_folded_adaln",
+  "sparse_backend": "sol_attn",
+  "dit_cuda_gib": 37.94,
+  "elapsed_s": 510.69,
+  "computed_steps": 24,
+  "decode_s": 31.09,
+  "grade_metrics": {
+    "laplacian_energy": 180.56,
+    "checkerboard_nyquist_energy": 4.09,
+    "shadow_clip_pct": 1.675,
+    "highlight_clip_pct": 0.139,
+    "luma_std": 64.32,
+    "psnr_vs_base_db": 15.64,
+    "ssim_vs_base": 0.60403
+  },
+  "verdict": "pass",
+  "ref_mp4": "./opt_h3_gb10/exp_overnight/e4_arm1_base_bf16_720p.mp4",
+  "ref_desc": "E4 Arm 1 Pure BF16 Base-H3 Reference (no LoRA, 720p)",
+  "note": "vpakarinen/natural-face-speech-h3-lora (r=32, s=0.8) | 510.69s (24 NFEs) | Lap=180.56 Nyq=4.09 Clip=1.675%/0.139% | SSIM=0.60403."
+}

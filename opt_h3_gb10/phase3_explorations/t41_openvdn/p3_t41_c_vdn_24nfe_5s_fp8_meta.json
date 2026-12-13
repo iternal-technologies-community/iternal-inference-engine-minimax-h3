@@ -1,0 +1,71 @@
+{
+  "tag": "p3_t41_c_vdn_24nfe_5s_fp8",
+  "track": "4.1_openvdn_hybrid_linear_attn",
+  "timestamp_utc": "2026-12-11T16:35:55.755843+00:00",
+  "resolution": "1344x768",
+  "frames": 124,
+  "duration_s": 5.17,
+  "raw_mp4": "./opt_h3_gb10/phase3_explorations/t41_openvdn/p3_t41_c_vdn_24nfe_5s_fp8.mp4",
+  "graded_mp4": "./opt_h3_gb10/phase3_explorations/t41_openvdn/p3_t41_c_vdn_24nfe_5s_fp8_arri.mp4",
+  "denoise_s": 846.79,
+  "s_per_nfe": 35.28,
+  "nfe_steps": 24,
+  "step_seconds": [
+    34.76,
+    35.13,
+    34.92,
+    34.94,
+    34.94,
+    34.98,
+    34.99,
+    35.41,
+    35.96,
+    35.54,
+    35.1,
+    35.09,
+    36.71,
+    36.66,
+    35.17,
+    35.14,
+    35.19,
+    35.16,
+    35.16,
+    35.16,
+    35.17,
+    35.16,
+    35.17,
+    35.14
+  ],
+  "arri_s": 14.84,
+  "fp8_linears": 363,
+  "softmax_backend": {
+    "resolved": "decomposed"
+  },
+  "flex_backend": {
+    "compiled_variants": [],
+    "flash_available": null
+  },
+  "grade_metrics": {
+    "laplacian_energy": 188.63,
+    "checkerboard_nyquist_energy": 5.63,
+    "shadow_clip_pct": 0.0,
+    "highlight_clip_pct": 0.0,
+    "luma_std": 58.2,
+    "edge_halo_overshoot": 7.6043
+  },
+  "audio_gap_audit": {
+    "overall_rms_dbfs": -25.93,
+    "speech_peak_dbfs": -22.04,
+    "gap_floor_dbfs": -67.27,
+    "gap_p90_dbfs": -46.08,
+    "speech_to_gap_snr_db": 45.23,
+    "gap_spectral_flatness": 0.6126,
+    "gap_tonal_persistence": 0.0,
+    "max_sustained_harmonic_ridges": 0.0,
+    "gap_music_leakage_score": 0.0,
+    "verdict": "ZERO_MUSIC"
+  },
+  "wall_total_s": 1382.84,
+  "desc": "OpenVDN 24-NFE Non-Distilled Hybrid Linear-Attention (FP8) @ 1344x768, 5.17s (124f)",
+  "status": "ok"
+}

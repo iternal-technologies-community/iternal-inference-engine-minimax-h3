@@ -1,0 +1,31 @@
+{
+  "tag": "e1_arm3_projout_weight_ablit_k8",
+  "task": "audio_music_abliteration",
+  "clip_id": "e1-boardroom-audio-abliteration",
+  "resolution": "640x352",
+  "frames": 124,
+  "quant_mode": "nvlabs_fp8_no_fc2",
+  "sparse_backend": "dense",
+  "dit_cuda_gib": 24.64,
+  "elapsed_s": 129.65,
+  "decode_s": 5.04,
+  "rank_k": 8,
+  "alpha": 1.0,
+  "multilayer": false,
+  "vCos_vs_arm1": 0.93213,
+  "aCos_vs_dry_ctrl": 0.66415,
+  "audio_metrics": {
+    "rms_dbfs": -23.35,
+    "quiet_floor_dbfs": -43.95,
+    "peak_dbfs": -16.1,
+    "dynamic_range_db": 27.84,
+    "tonal_sustain_ratio": 0.2029,
+    "sustained_energy_frac": 0.115,
+    "music_score": 0.549
+  },
+  "music_ratio": 0.549,
+  "verdict": "pass",
+  "ref_mp4": "./opt_h3_gb10/exp_overnight/e1_arm1_ctrl_asks_music.mp4",
+  "ref_desc": "E1 Arm 1 Control (unmodified weights on music-requesting prompt)",
+  "note": "Direct `audio_proj_out.weight` orthogonal projection (k=8, a=1.0, 0ms overhead) ON music-requesting prompt | music_score=0.549, sustain=0.115, quiet_floor=-44.0dB, vCos=0.9321."
+}

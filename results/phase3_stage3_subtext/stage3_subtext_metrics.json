@@ -1,0 +1,11 @@
+{
+  "epoch": 5,
+  "loss_total": 1.3099138016502063,
+  "loss_vid": 0.39074584919338423,
+  "loss_aud": 0.04092259285971522,
+  "loss_hungarian": 0.8222853889067968,
+  "slot_matched_cos": 0.24520856700837612,
+  "slot_effective_rank": 60.505417780070566,
+  "lambda_aud": 1.0,
+  "lambda_set": 1.0
+}

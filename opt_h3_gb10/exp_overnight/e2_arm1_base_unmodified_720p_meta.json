@@ -1,0 +1,26 @@
+{
+  "tag": "e2_arm1_base_unmodified_720p",
+  "task": "weight_filmic_surgery",
+  "clip_id": "gold-04-boardroom-strategy-multicut-6s",
+  "resolution": "1280x704",
+  "frames": 90,
+  "quant_mode": "nvlabs_fp8_no_fc2",
+  "sparse_backend": "sol_attn",
+  "dit_cuda_gib": 24.64,
+  "elapsed_s": 499.58,
+  "decode_s": 13.1,
+  "hv_scale": 1.0,
+  "diag_scale": 1.0,
+  "fft_alpha": 0.0,
+  "grade_metrics": {
+    "laplacian_energy": 198.56,
+    "checkerboard_nyquist_energy": 4.62,
+    "shadow_clip_pct": 2.805,
+    "highlight_clip_pct": 0.13,
+    "luma_std": 63.33
+  },
+  "verdict": "baseline",
+  "ref_mp4": "",
+  "ref_desc": "E2 Arm 1 Native Unmodified Base-H3 (720p)",
+  "note": "Unmodified Native H3 Baseline (720p) | Laplacian=198.56 (Nyquist=4.62), Clip shadow/hi=2.805%/0.13%, SSIM vs base=1.0."
+}

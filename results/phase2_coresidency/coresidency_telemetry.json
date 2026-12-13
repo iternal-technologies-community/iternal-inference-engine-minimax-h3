@@ -1,0 +1,72 @@
+{
+  "width": 512,
+  "height": 288,
+  "num_frames": 56,
+  "steps": 50,
+  "num_general": 24,
+  "num_subtext": 24,
+  "mem_before": {
+    "MemTotal_gib": 121.63,
+    "MemFree_gib": 116.29,
+    "MemAvailable_gib": 117.24,
+    "Cached_gib": 1.78,
+    "SwapTotal_gib": 16.0,
+    "SwapFree_gib": 11.07,
+    "cuda_allocated_gib": 0.0,
+    "cuda_reserved_gib": 0.0,
+    "cuda_max_allocated_gib": 0.0
+  },
+  "dit_load_s": 41.71,
+  "mem_after_dit": {
+    "MemTotal_gib": 121.63,
+    "MemFree_gib": 53.63,
+    "MemAvailable_gib": 53.25,
+    "Cached_gib": 1.63,
+    "SwapTotal_gib": 16.0,
+    "SwapFree_gib": 10.56,
+    "cuda_allocated_gib": 61.88,
+    "cuda_reserved_gib": 61.99,
+    "cuda_max_allocated_gib": 61.88
+  },
+  "iie_load_s": 17.3,
+  "mem_after_iie_coresident": {
+    "MemTotal_gib": 121.63,
+    "MemFree_gib": 34.82,
+    "MemAvailable_gib": 34.46,
+    "Cached_gib": 1.68,
+    "SwapTotal_gib": 16.0,
+    "SwapFree_gib": 10.56,
+    "cuda_allocated_gib": 61.88,
+    "cuda_reserved_gib": 61.99,
+    "cuda_max_allocated_gib": 61.88
+  },
+  "coresident_iie_extract_ms": 253.16,
+  "coresident_iie_shape": [
+    8,
+    16,
+    8192
+  ],
+  "mem_coresident_peak": {
+    "MemTotal_gib": 121.63,
+    "MemFree_gib": 34.49,
+    "MemAvailable_gib": 34.17,
+    "Cached_gib": 1.75,
+    "SwapTotal_gib": 16.0,
+    "SwapFree_gib": 10.56,
+    "cuda_allocated_gib": 61.88,
+    "cuda_reserved_gib": 61.99,
+    "cuda_max_allocated_gib": 61.88
+  },
+  "coresident_50step_denoise_s": 104.51,
+  "mem_after_coresident_50step_denoise": {
+    "MemTotal_gib": 121.63,
+    "MemFree_gib": 32.64,
+    "MemAvailable_gib": 32.52,
+    "Cached_gib": 2.16,
+    "SwapTotal_gib": 16.0,
+    "SwapFree_gib": 10.57,
+    "cuda_allocated_gib": 61.92,
+    "cuda_reserved_gib": 62.83,
+    "cuda_max_allocated_gib": 62.4
+  }
+}

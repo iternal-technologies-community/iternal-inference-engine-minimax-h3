@@ -1,0 +1,17 @@
+{
+  "tag": "aerial_1080p_fast_nvlabsfp8_solattn",
+  "task": "aerial_forest_1080p",
+  "clip_id": "aerial-helicopter-forest-1080p",
+  "resolution": "1920x1088",
+  "frames": 90,
+  "quant_mode": "nvlabs_fp8_no_fc2",
+  "dit_cuda_gib": 24.61,
+  "decode_s": 30.82,
+  "mode": "geoshrink_post",
+  "elapsed_s": 1194.02,
+  "steps": 50,
+  "computed_steps": 24,
+  "skipped_steps": 25,
+  "sec_per_computed_step": 49.751,
+  "losa_mean_density": -1.0
+}

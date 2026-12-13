@@ -1,0 +1,21 @@
+{
+  "tag": "s23a_720p_mxfp8_geoshrink24_losa99",
+  "task": "s23_720p_losa",
+  "clip_id": "gold-01-got-wall-single-5s",
+  "resolution": "1280x704",
+  "frames": 124,
+  "quant_mode": "mxfp8_qkv_fcin",
+  "dit_cuda_gib": 26.68,
+  "decode_s": 52.28,
+  "mode": "geoshrink_post",
+  "elapsed_s": 848.02,
+  "steps": 50,
+  "computed_steps": 24,
+  "skipped_steps": 25,
+  "sec_per_computed_step": 35.334,
+  "losa_mean_density": 0.52,
+  "vCos_vs_bf16_50step": 0.99831,
+  "aCos_vs_bf16_50step": 0.93353,
+  "ssim_vs_bf16_50step": 0.9564,
+  "psnr_db": 35.83
+}

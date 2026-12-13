@@ -1,0 +1,31 @@
+{
+  "tag": "e1_arm4_multilayer_ablit_k8_a100",
+  "task": "audio_music_abliteration",
+  "clip_id": "e1-boardroom-audio-abliteration",
+  "resolution": "640x352",
+  "frames": 124,
+  "quant_mode": "nvlabs_fp8_no_fc2",
+  "sparse_backend": "dense",
+  "dit_cuda_gib": 24.64,
+  "elapsed_s": 129.85,
+  "decode_s": 5.02,
+  "rank_k": 8,
+  "alpha": 1.0,
+  "multilayer": true,
+  "vCos_vs_arm1": 0.9153,
+  "aCos_vs_dry_ctrl": 0.90546,
+  "audio_metrics": {
+    "rms_dbfs": -32.77,
+    "quiet_floor_dbfs": -70.22,
+    "peak_dbfs": -24.78,
+    "dynamic_range_db": 45.44,
+    "tonal_sustain_ratio": 0.0757,
+    "sustained_energy_frac": 0.0663,
+    "music_score": 0.295
+  },
+  "music_ratio": 0.295,
+  "verdict": "pass",
+  "ref_mp4": "./opt_h3_gb10/exp_overnight/e1_arm1_ctrl_asks_music.mp4",
+  "ref_desc": "E1 Arm 1 Control (unmodified weights on music-requesting prompt)",
+  "note": "Multi-layer audio-stream abliteration (blocks 34..49 + audio_proj_out, k=8, a=1.0) ON music-requesting prompt | music_score=0.295, sustain=0.066, quiet_floor=-70.2dB, vCos=0.9153."
+}

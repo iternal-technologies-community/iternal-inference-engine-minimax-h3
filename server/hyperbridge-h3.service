@@ -1,0 +1,39 @@
+# Example systemd user/system unit for hyperbridge-h3.service.
+# Update /opt/minimax-h3-neon and /opt/FastVideo/.venv (or set H3_PHASE_B_DIR / IIE_URL)
+# to match your local installation paths.
+[Unit]
+Description=HyperBridge-AV Co-Resident Base MiniMax-H3 Server (FL2VA + Ref2VA + T2VA on :8092, sharing :8080 iie-gb10)
+After=network-online.target iie-gb10.service
+Wants=iie-gb10.service
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/minimax-h3-neon
+Environment=FASTVIDEO_FA4=0
+Environment=FASTVIDEO_ATTENTION_BACKEND=TORCH_SDPA
+Environment=FASTVIDEO_MINIMAX_H3_FUSIONS=all
+Environment=TORCHINDUCTOR_COMPILE_THREADS=1
+Environment=TORCHINDUCTOR_CACHE_DIR=%h/.cache/torch_inductor_h3
+Environment=TRITON_CACHE_DIR=%h/.cache/triton_h3
+Environment=PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+ExecStart=/opt/FastVideo/.venv/bin/python -u /opt/minimax-h3-neon/server/hyperbridge_h3_server.py \
+  --host 0.0.0.0 \
+  --port 8092 \
+  --iie-url http://127.0.0.1:8080 \
+  --quant-mode nvlabs_fp8_no_fc2 \
+  --sparse-backend sol_attn \
+  --sol-tau 1.0 \
+  --sol-dense-steps 10 \
+  --sol-min-seq-len 10000 \
+  --default-preset fast_lt2pct \
+  --compile \
+  --preload-subfolder transformer
+Restart=on-failure
+RestartSec=10
+TimeoutStartSec=300
+TimeoutStopSec=30
+KillMode=mixed
+KillSignal=SIGTERM
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,21 @@
+{
+  "tag": "s26a_720p_gold01_nvlabsfp8_compiled_losa45",
+  "task": "s23_720p_losa",
+  "clip_id": "gold-01-got-wall-single-5s",
+  "resolution": "1280x704",
+  "frames": 124,
+  "quant_mode": "nvlabs_fp8_no_fc2",
+  "dit_cuda_gib": 24.61,
+  "decode_s": 51.34,
+  "mode": "geoshrink_post",
+  "elapsed_s": 822.66,
+  "steps": 50,
+  "computed_steps": 24,
+  "skipped_steps": 25,
+  "sec_per_computed_step": 34.277,
+  "losa_mean_density": 0.52,
+  "vCos_vs_bf16_50step": 0.99208,
+  "aCos_vs_bf16_50step": 0.98765,
+  "ssim_vs_bf16_50step": 0.85027,
+  "psnr_db": 30.44
+}

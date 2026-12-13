@@ -1,0 +1,158 @@
+[
+  {
+    "arm": "frozen_refiner",
+    "step0_val_total": 0.017358498628406476,
+    "best_val_total": 0.017358498628406476,
+    "improvement_pct": 0.0,
+    "history": [
+      {
+        "epoch": 0,
+        "val_vel_vid_mse": 0.0016280359704978764,
+        "val_vel_aud_mse": 0.0157304626579086,
+        "val_vel_total_mse": 0.017358498628406476
+      },
+      {
+        "epoch": 1,
+        "train_vel_vid": 0.021224226298121113,
+        "train_vel_aud": 0.00785891234409064,
+        "val_vel_vid_mse": 0.001412206484625737,
+        "val_vel_aud_mse": 0.020398578916986782,
+        "val_vel_total_mse": 0.02181078540161252,
+        "epoch_s": 196.3
+      },
+      {
+        "epoch": 2,
+        "train_vel_vid": 0.016410298296250403,
+        "train_vel_aud": 0.005849550342342506,
+        "val_vel_vid_mse": 0.0015566239211087425,
+        "val_vel_aud_mse": 0.017785141865412395,
+        "val_vel_total_mse": 0.019341765786521137,
+        "epoch_s": 195.9
+      },
+      {
+        "epoch": 3,
+        "train_vel_vid": 0.012173002430548271,
+        "train_vel_aud": 0.004073388214843969,
+        "val_vel_vid_mse": 0.0013848917636399467,
+        "val_vel_aud_mse": 0.017714927283426125,
+        "val_vel_total_mse": 0.019099819047066074,
+        "epoch_s": 196.0
+      },
+      {
+        "epoch": 4,
+        "train_vel_vid": 0.010544756272186836,
+        "train_vel_aud": 0.003121916340508809,
+        "val_vel_vid_mse": 0.0014426036699054141,
+        "val_vel_aud_mse": 0.018639355587462585,
+        "val_vel_total_mse": 0.020081959257368,
+        "epoch_s": 195.8
+      }
+    ],
+    "checkpoint": "./outputs/stage2_faithful_ab/frozen_refiner/bridge_stage2_best.pt",
+    "refiner_path": null
+  },
+  {
+    "arm": "lora_r16_refiner",
+    "step0_val_total": 0.017358498628406476,
+    "best_val_total": 0.017358498628406476,
+    "improvement_pct": 0.0,
+    "history": [
+      {
+        "epoch": 0,
+        "val_vel_vid_mse": 0.0016280359704978764,
+        "val_vel_aud_mse": 0.0157304626579086,
+        "val_vel_total_mse": 0.017358498628406476
+      },
+      {
+        "epoch": 1,
+        "train_vel_vid": 0.021738158732963104,
+        "train_vel_aud": 0.008238521870225668,
+        "val_vel_vid_mse": 0.001525316775466005,
+        "val_vel_aud_mse": 0.020548159256577492,
+        "val_vel_total_mse": 0.022073476032043498,
+        "epoch_s": 196.1
+      },
+      {
+        "epoch": 2,
+        "train_vel_vid": 0.016179683540637296,
+        "train_vel_aud": 0.005736184946727008,
+        "val_vel_vid_mse": 0.0014505501021631062,
+        "val_vel_aud_mse": 0.019894729368388653,
+        "val_vel_total_mse": 0.02134527947055176,
+        "epoch_s": 195.9
+      },
+      {
+        "epoch": 3,
+        "train_vel_vid": 0.009953516069799662,
+        "train_vel_aud": 0.005297685449477285,
+        "val_vel_vid_mse": 0.0012688475738589962,
+        "val_vel_aud_mse": 0.019293897474805515,
+        "val_vel_total_mse": 0.02056274504866451,
+        "epoch_s": 195.9
+      },
+      {
+        "epoch": 4,
+        "train_vel_vid": 0.008868846382635335,
+        "train_vel_aud": 0.003592552112725874,
+        "val_vel_vid_mse": 0.0013925960520282388,
+        "val_vel_aud_mse": 0.021108469925820827,
+        "val_vel_total_mse": 0.022501065977849066,
+        "epoch_s": 196.2
+      }
+    ],
+    "checkpoint": "./outputs/stage2_faithful_ab/lora_r16_refiner/bridge_stage2_best.pt",
+    "refiner_path": "./outputs/stage2_faithful_ab/lora_r16_refiner/token_refiner_best.safetensors"
+  },
+  {
+    "arm": "unfrozen_lowlr",
+    "step0_val_total": 0.017358498628406476,
+    "best_val_total": 0.017358498628406476,
+    "improvement_pct": 0.0,
+    "history": [
+      {
+        "epoch": 0,
+        "val_vel_vid_mse": 0.0016280359704978764,
+        "val_vel_aud_mse": 0.0157304626579086,
+        "val_vel_total_mse": 0.017358498628406476
+      },
+      {
+        "epoch": 1,
+        "train_vel_vid": 0.021676697108584147,
+        "train_vel_aud": 0.008188074027809003,
+        "val_vel_vid_mse": 0.001567916964025547,
+        "val_vel_aud_mse": 0.021429793288310368,
+        "val_vel_total_mse": 0.022997710252335917,
+        "epoch_s": 197.1
+      },
+      {
+        "epoch": 2,
+        "train_vel_vid": 0.017554334985713165,
+        "train_vel_aud": 0.0061624736796754105,
+        "val_vel_vid_mse": 0.0015361739012102287,
+        "val_vel_aud_mse": 0.02113136276602745,
+        "val_vel_total_mse": 0.02266753666723768,
+        "epoch_s": 197.1
+      },
+      {
+        "epoch": 3,
+        "train_vel_vid": 0.01145668599444131,
+        "train_vel_aud": 0.005604563552575807,
+        "val_vel_vid_mse": 0.001829720373886327,
+        "val_vel_aud_mse": 0.02029106051971515,
+        "val_vel_total_mse": 0.022120780893601477,
+        "epoch_s": 197.5
+      },
+      {
+        "epoch": 4,
+        "train_vel_vid": 0.009782394006227454,
+        "train_vel_aud": 0.00451803676939259,
+        "val_vel_vid_mse": 0.0017676236651216943,
+        "val_vel_aud_mse": 0.01926862293233474,
+        "val_vel_total_mse": 0.021036246597456437,
+        "epoch_s": 196.9
+      }
+    ],
+    "checkpoint": "./outputs/stage2_faithful_ab/unfrozen_lowlr/bridge_stage2_best.pt",
+    "refiner_path": "./outputs/stage2_faithful_ab/unfrozen_lowlr/token_refiner_best.safetensors"
+  }
+]

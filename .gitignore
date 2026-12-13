@@ -1,0 +1,78 @@
+# ==============================================================================
+# Model Weights, Checkpoints & Derived Tensors (NEVER COMMIT!)
+# ==============================================================================
+*.safetensors
+*.iie
+*.iie_engram
+*.iie_tok
+*.gguf
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npy
+*.npz
+*.parquet
+models/
+artifacts/
+outputs/
+h3_phase_b/
+
+# ==============================================================================
+# Generated Media & Local Dataset Stills
+# ==============================================================================
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.flac
+*.mp3
+data/higgsfield_stills_100/*.png
+data/higgsfield_stills_100/manifest.json
+data/higgsfield_stills_100/last_submit_debug.json
+data/gold_stills/
+data/audio_refs/
+data/shards_300/
+opt_h3_gb10/**/*.png
+
+# ==============================================================================
+# Build Outputs, Compiled Binaries & Caches
+# ==============================================================================
+iie-gb10/build/
+iie-h3-c/build/
+iie-h3-c/aot/build/
+*.o
+*.so
+*.so.*
+*.a
+*.out
+*.dylib
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==============================================================================
+# Paper Draft/QA Scratch Artifacts
+# ==============================================================================
+research-paper/**/qa_pages/
+research-paper/**/redline/
+**/.rl-ledger.json
+
+# ==============================================================================
+# Secrets, Environment & OS Files
+# ==============================================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+.DS_Store
+Thumbs.db

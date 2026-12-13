@@ -1,0 +1,91 @@
+{
+  "timestamp_utc": "2026-12-11T18:12:01.238028+00:00",
+  "vdn_fixed_ar": {
+    "tag": "diag_vdn_8nfe_5s_fixed_ar",
+    "mp4": "./opt_h3_gb10/phase3_explorations/t45_diagnostics/diag_vdn_8nfe_5s_fixed_ar_arri.mp4",
+    "denoise_s": 279.66,
+    "audio_audit": {
+      "overall_rms_dbfs": -23.15,
+      "speech_peak_dbfs": -19.23,
+      "gap_floor_dbfs": -64.27,
+      "gap_p90_dbfs": -48.94,
+      "speech_to_gap_snr_db": 45.05,
+      "gap_spectral_flatness": 0.4855,
+      "gap_tonal_persistence": 0.0,
+      "max_sustained_harmonic_ridges": 0.0,
+      "gap_music_leakage_score": 0.0,
+      "verdict": "ZERO_MUSIC"
+    }
+  },
+  "horse_motion_diag": [
+    {
+      "tag": "diag_horse_720p_turbo12_duo055",
+      "desc": "Previs Fast: 12-NFE Turbo-v4@1.0 + Full Duo@0.55/0.55 + E1(1.25) + ARRI v2",
+      "elapsed_s": 194.38,
+      "steps_computed": 12,
+      "motion_metrics": {
+        "nonrigid_p90_flow_px": 22.94,
+        "nonrigid_flow_std_px": 7.94
+      },
+      "audio_audit": {
+        "overall_rms_dbfs": -50.62,
+        "speech_peak_dbfs": -50.46,
+        "gap_floor_dbfs": -57.39,
+        "gap_p90_dbfs": -51.97,
+        "speech_to_gap_snr_db": 6.92,
+        "gap_spectral_flatness": 0.6287,
+        "gap_tonal_persistence": 0.0,
+        "max_sustained_harmonic_ridges": 0.0,
+        "gap_music_leakage_score": 0.0,
+        "verdict": "ZERO_MUSIC"
+      },
+      "mp4": "./opt_h3_gb10/phase3_explorations/t45_diagnostics/diag_horse_720p_turbo12_duo055.mp4"
+    },
+    {
+      "tag": "diag_horse_720p_clip01_24nfe_duo055",
+      "desc": "Final Render: 24-NFE CLIP-01 + Full Duo@0.55/0.55 + E1(1.25) + ARRI v2",
+      "elapsed_s": 380.82,
+      "steps_computed": 23,
+      "motion_metrics": {
+        "nonrigid_p90_flow_px": 17.12,
+        "nonrigid_flow_std_px": 5.84
+      },
+      "audio_audit": {
+        "overall_rms_dbfs": -53.41,
+        "speech_peak_dbfs": -54.26,
+        "gap_floor_dbfs": -58.44,
+        "gap_p90_dbfs": -54.79,
+        "speech_to_gap_snr_db": 4.18,
+        "gap_spectral_flatness": 0.6435,
+        "gap_tonal_persistence": 0.0,
+        "max_sustained_harmonic_ridges": 0.0,
+        "gap_music_leakage_score": 0.0,
+        "verdict": "ZERO_MUSIC"
+      },
+      "mp4": "./opt_h3_gb10/phase3_explorations/t45_diagnostics/diag_horse_720p_clip01_24nfe_duo055.mp4"
+    },
+    {
+      "tag": "diag_horse_720p_base_24nfe_nolora",
+      "desc": "Pure Base H3 Control: 24-NFE (0.0 LoRAs) + E1(1.25) + ARRI v2",
+      "elapsed_s": 379.42,
+      "steps_computed": 23,
+      "motion_metrics": {
+        "nonrigid_p90_flow_px": 57.61,
+        "nonrigid_flow_std_px": 21.66
+      },
+      "audio_audit": {
+        "overall_rms_dbfs": -58.66,
+        "speech_peak_dbfs": -59.15,
+        "gap_floor_dbfs": -63.52,
+        "gap_p90_dbfs": -60.51,
+        "speech_to_gap_snr_db": 4.36,
+        "gap_spectral_flatness": 0.7355,
+        "gap_tonal_persistence": 0.0,
+        "max_sustained_harmonic_ridges": 0.0,
+        "gap_music_leakage_score": 0.0,
+        "verdict": "ZERO_MUSIC"
+      },
+      "mp4": "./opt_h3_gb10/phase3_explorations/t45_diagnostics/diag_horse_720p_base_24nfe_nolora.mp4"
+    }
+  ]
+}

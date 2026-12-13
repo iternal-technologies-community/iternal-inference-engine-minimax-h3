@@ -1,0 +1,30 @@
+# Example systemd user/system unit for iie-gb10-server.
+# Update /opt/minimax-h3-neon below to match your local installation directory.
+[Unit]
+Description=Iternal Inference Engine (iie-gb10) — Bare-Metal CUDA 13.0 Qwen4-35B-A3B + 20B Native-FP8 PLE OpenAI API (:8080)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/minimax-h3-neon/iie-gb10
+Environment=LD_LIBRARY_PATH=/opt/minimax-h3-neon/iie-gb10/build:/usr/local/cuda-13.0/lib64:/usr/local/cuda-13.0/targets/sbsa-linux/lib
+ExecStart=/opt/minimax-h3-neon/iie-gb10/build/iie-gb10-server \
+  --host 0.0.0.0 \
+  --port 8080 \
+  --model /opt/minimax-h3-neon/models/iie-gb10/qwen4-35b-a3b.iie \
+  --engram /opt/minimax-h3-neon/models/iie-gb10/qwen4-35b-a3b.iie_engram \
+  --tokenizer /opt/minimax-h3-neon/models/iie-gb10/qwen4-35b-a3b.iie_tok \
+  --ctx 32768 \
+  --io-threads 16
+Restart=on-failure
+RestartSec=5
+TimeoutStartSec=120
+TimeoutStopSec=30
+KillMode=mixed
+KillSignal=SIGTERM
+LimitNOFILE=1048576
+LimitMEMLOCK=infinity
+
+[Install]
+WantedBy=default.target

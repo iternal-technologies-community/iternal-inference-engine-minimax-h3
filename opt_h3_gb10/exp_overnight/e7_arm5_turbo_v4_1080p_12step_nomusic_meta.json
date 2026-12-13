@@ -1,0 +1,33 @@
+{
+  "tag": "e7_arm5_turbo_v4_1080p_12step_nomusic",
+  "task": "turbo_1080p_fast",
+  "clip_id": "gold-04-boardroom-strategy-multicut-6s",
+  "resolution": "1920x1088",
+  "frames": 90,
+  "quant_mode": "bf16_folded_adaln",
+  "sparse_backend": "sol_attn",
+  "dit_cuda_gib": 37.94,
+  "elapsed_s": 712.97,
+  "computed_steps": 12,
+  "decode_s": 26.5,
+  "grade_metrics": {
+    "laplacian_energy": 166.39,
+    "checkerboard_nyquist_energy": 5.34,
+    "shadow_clip_pct": 1.99,
+    "highlight_clip_pct": 0.037,
+    "luma_std": 57.07,
+    "edge_halo_overshoot": 6.8133
+  },
+  "audio_metrics": {
+    "rms_dbfs": -21.93,
+    "quiet_floor_dbfs": -50.5,
+    "dynamic_range_db": 34.95,
+    "tonal_sustain_ratio": 0.0946,
+    "sustained_energy_frac": 0.0949,
+    "music_score": 0.406
+  },
+  "verdict": "pass",
+  "ref_mp4": "./opt_h3_gb10/exp_overnight/e3f_gold04_1080p_h3native_320tok_nomusic.mp4",
+  "ref_desc": "E3f Live 1080p 50-step GeoShrink Baseline (22.7m)",
+  "note": "12-Step Turbo-v4 Native 1080p + E1 Music Abliteration + E3 320-tok | 712.97s (12f) + 26.5s dec | Lap=166.39 Halo=6.8133 | floor=-50.5dBFS music_score=0.406."
+}

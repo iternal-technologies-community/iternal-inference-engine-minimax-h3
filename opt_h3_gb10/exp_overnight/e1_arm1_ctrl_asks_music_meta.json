@@ -1,0 +1,31 @@
+{
+  "tag": "e1_arm1_ctrl_asks_music",
+  "task": "audio_music_abliteration",
+  "clip_id": "e1-boardroom-audio-abliteration",
+  "resolution": "640x352",
+  "frames": 124,
+  "quant_mode": "nvlabs_fp8_no_fc2",
+  "sparse_backend": "dense",
+  "dit_cuda_gib": 24.64,
+  "elapsed_s": 128.64,
+  "decode_s": 5.97,
+  "rank_k": 0,
+  "alpha": 0.0,
+  "multilayer": false,
+  "vCos_vs_arm1": 1.00003,
+  "aCos_vs_dry_ctrl": 0.0,
+  "audio_metrics": {
+    "rms_dbfs": -19.43,
+    "quiet_floor_dbfs": -37.97,
+    "peak_dbfs": -12.64,
+    "dynamic_range_db": 25.33,
+    "tonal_sustain_ratio": 0.2056,
+    "sustained_energy_frac": 0.122,
+    "music_score": 0.5877
+  },
+  "music_ratio": 0.5877,
+  "verdict": "baseline",
+  "ref_mp4": "",
+  "ref_desc": "E1 Arm 1 Control (unmodified weights on music-requesting prompt)",
+  "note": "Control: Prompt explicitly requests dramatic orchestral score (unmodified weights) | music_score=0.588, sustain=0.122, quiet_floor=-38.0dB, vCos=1.0000."
+}

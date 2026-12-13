@@ -1,0 +1,71 @@
+{
+  "ablation_active": [],
+  "checkpoint": "h3_phase_b/weights/vdn-h3/stage-dmd-step-250",
+  "checkpoint_head_sha256": "355b4a26ebb0539cb71cfc06e684e6f53f03cfc4b364432eb610ecb0b5d14e14",
+  "external_loras": [],
+  "flex_backend": {
+    "compiled_variants": [],
+    "flash_available": null
+  },
+  "fp8_linears": 363,
+  "git_commit": "e262cb5770b3dc992d4f44f251cd17bbfe0c4d8b",
+  "merged_lora_pairs": 571,
+  "model_spec_base_hash": "fa5c3b3b3bc9f2e604f7a790d5a67369b975daeea3f0db7a6ceadbd5315cd3d0",
+  "overlay": {
+    "ablation": {
+      "enabled": false,
+      "overrides": {}
+    },
+    "base_source": "~/.cache/huggingface/hub/models--MiniMaxAI--MiniMax-H3/snapshots/42ed227ee7df40d41602854ae760620d6eb651fe",
+    "behavior": {
+      "teacher_mode": false
+    },
+    "checkpoint": "h3_phase_b/weights/vdn-h3/stage-dmd-step-250",
+    "external_loras": [],
+    "kernels": {
+      "inference_kernels": true,
+      "softmax_backend": "auto"
+    },
+    "parallel": {
+      "profile": false,
+      "softmax_ranks": 6
+    },
+    "precision": {
+      "dtype": "bfloat16",
+      "fp8": {
+        "enabled": true,
+        "skip_end_blocks": 0
+      }
+    },
+    "render": {
+      "audio_shift": 3.0,
+      "device": "cuda:0",
+      "latents_root": "artifacts/latents",
+      "num_frames": 124,
+      "num_steps": 8,
+      "out": "./opt_h3_gb10/phase3_explorations/t45_diagnostics/diag_vdn_8nfe_5s_fixed_ar.mp4",
+      "prompt_file": "./opt_h3_gb10/phase3_explorations/t45_diagnostics/gold04_vdn_cache_fixed_ar.pt",
+      "record": true,
+      "save_latents": false,
+      "seed": 42004,
+      "video_shift": 12.0,
+      "warmup_steps": 1
+    },
+    "vae_source": "~/.cache/huggingface/hub/models--MiniMaxAI--MiniMax-H3/snapshots/42ed227ee7df40d41602854ae760620d6eb651fe"
+  },
+  "softmax_backend": {
+    "resolved": "decomposed"
+  },
+  "timings": {
+    "step_seconds": [
+      34.69785087800119,
+      35.102447193989065,
+      34.938208204024704,
+      34.933660918992246,
+      34.973241833999055,
+      34.9835249959724,
+      35.01213993798592,
+      35.02014072900056
+    ]
+  }
+}

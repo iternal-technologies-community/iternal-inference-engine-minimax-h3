@@ -1,0 +1,87 @@
+{
+  "ablation_active": [],
+  "checkpoint": "h3_phase_b/weights/vdn-h3/stage-b-step-2000",
+  "checkpoint_head_sha256": "0a25bcc11e3055882275d89f1961acca247a28ec7a33e71f6768e46a3374ad70",
+  "external_loras": [],
+  "flex_backend": {
+    "compiled_variants": [],
+    "flash_available": null
+  },
+  "fp8_linears": 363,
+  "git_commit": "e262cb5770b3dc992d4f44f251cd17bbfe0c4d8b",
+  "merged_lora_pairs": 208,
+  "model_spec_base_hash": "fa5c3b3b3bc9f2e604f7a790d5a67369b975daeea3f0db7a6ceadbd5315cd3d0",
+  "overlay": {
+    "ablation": {
+      "enabled": false,
+      "overrides": {}
+    },
+    "base_source": "~/.cache/huggingface/hub/models--MiniMaxAI--MiniMax-H3/snapshots/42ed227ee7df40d41602854ae760620d6eb651fe",
+    "behavior": {
+      "teacher_mode": false
+    },
+    "checkpoint": "h3_phase_b/weights/vdn-h3/stage-b-step-2000",
+    "external_loras": [],
+    "kernels": {
+      "inference_kernels": true,
+      "softmax_backend": "auto"
+    },
+    "parallel": {
+      "profile": false,
+      "softmax_ranks": 6
+    },
+    "precision": {
+      "dtype": "bfloat16",
+      "fp8": {
+        "enabled": true,
+        "skip_end_blocks": 0
+      }
+    },
+    "render": {
+      "audio_shift": 3.0,
+      "device": "cuda:0",
+      "latents_root": "artifacts/latents",
+      "num_frames": 124,
+      "num_steps": 24,
+      "out": "./opt_h3_gb10/phase3_explorations/t41_openvdn/p3_t41_c_vdn_24nfe_5s_fp8.mp4",
+      "prompt_file": "./opt_h3_gb10/phase3_explorations/t41_openvdn/gold04_qwen4_hyperbridge_vdn_cache.pt",
+      "record": true,
+      "save_latents": false,
+      "seed": 42004,
+      "video_shift": 12.0,
+      "warmup_steps": 1
+    },
+    "vae_source": "~/.cache/huggingface/hub/models--MiniMaxAI--MiniMax-H3/snapshots/42ed227ee7df40d41602854ae760620d6eb651fe"
+  },
+  "softmax_backend": {
+    "resolved": "decomposed"
+  },
+  "timings": {
+    "step_seconds": [
+      34.76183361699805,
+      35.134425495023606,
+      34.92140427799313,
+      34.93959646698204,
+      34.939958925009705,
+      34.98243235499831,
+      34.992202823021216,
+      35.40524545000517,
+      35.95614904499962,
+      35.54015283001354,
+      35.10368803801248,
+      35.09090102498885,
+      36.71339176100446,
+      36.65794536401518,
+      35.17214589798823,
+      35.14354327600449,
+      35.192859003000194,
+      35.15901401700103,
+      35.161662049998995,
+      35.16497553299996,
+      35.17309453099733,
+      35.16455175098963,
+      35.17467670197948,
+      35.144918022997444
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="325" viewBox="0 0 1040 325" style="background:#ffffff;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/></marker></defs>
+<text x="520" y="20" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">End-to-End Zero-Retraining Surgical Audio-Visual Control &amp; Cinematic Finishing Pipeline on Dell Pro Max GB10</text>
+<rect x="18" y="38" width="236" height="218" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.4"/>
+<rect x="18" y="38" width="236" height="38" rx="6" fill="#1d4ed8"/>
+<text x="136.0" y="52" text-anchor="middle" font-size="8.6" font-weight="700" fill="#e2e8f0">STAGE 1 · Exp E3</text>
+<text x="136.0" y="68" text-anchor="middle" font-size="10.6" font-weight="700" fill="#ffffff">Official 320-Tok Grammar</text>
+<text x="27" y="94.0" font-size="8.5" font-weight="500" fill="#1e293b">• Compact H3-native JSON/YAML spec</text>
+<text x="27" y="116.5" font-size="8.5" font-weight="500" fill="#1e293b">• 3.8× fewer tokens (1,344 → 353 tok)</text>
+<text x="27" y="139.0" font-size="8.5" font-weight="500" fill="#1e293b">• 1.86× faster Qwen4 encode (2.08 s)</text>
+<text x="27" y="161.5" font-size="8.5" font-weight="500" fill="#1e293b">• Explicit non_diegetic_music: N/A</text>
+<text x="27" y="184.0" font-size="8.5" font-weight="500" fill="#1e293b">• Fixes Q2 STRATEGY REVIEW text</text>
+<text x="27" y="206.5" font-size="8.5" font-weight="500" fill="#1e293b">Limitation: Fantasy (0.526) &amp; Sci-Fi</text>
+<text x="27" y="229.0" font-size="8.5" font-weight="700" fill="#1e3a8a">(0.216) genre priors still leak drones!</text>
+<line x1="256" y1="147.0" x2="271" y2="147.0" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="274" y="38" width="236" height="218" rx="6" fill="#f0fdf4" stroke="#15803d" stroke-width="1.4"/>
+<rect x="274" y="38" width="236" height="38" rx="6" fill="#15803d"/>
+<text x="392.0" y="52" text-anchor="middle" font-size="8.6" font-weight="700" fill="#e2e8f0">STAGE 2 · Exp E4</text>
+<text x="392.0" y="68" text-anchor="middle" font-size="10.6" font-weight="700" fill="#ffffff">Exact Pre-Quant FP32 LoRA</text>
+<text x="283" y="94.0" font-size="8.5" font-weight="500" fill="#1e293b">• 4 ComfyUI→FastVideo layout fixes:</text>
+<text x="283" y="116.5" font-size="8.5" font-weight="500" fill="#1e293b">  1) mlp.fc1 [gate,val]↔[val,gate]</text>
+<text x="283" y="139.0" font-size="8.5" font-weight="500" fill="#1e293b">  2) token_refiner.blocks routing</text>
+<text x="283" y="161.5" font-size="8.5" font-weight="500" fill="#1e293b">  3) FoldedAdaLN B@(A@V_24^T)</text>
+<text x="283" y="184.0" font-size="8.5" font-weight="500" fill="#1e293b">  4) norm_out + 0-RAM unmerge</text>
+<text x="283" y="206.5" font-size="8.5" font-weight="500" fill="#1e293b">• Merged in FP32 BEFORE FP8 pack</text>
+<text x="283" y="229.0" font-size="8.5" font-weight="700" fill="#14532d">• Dream Duo (0.35–0.55) + 12s Turbo</text>
+<line x1="512" y1="147.0" x2="527" y2="147.0" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="530" y="38" width="236" height="218" rx="6" fill="#ecfeff" stroke="#0f766e" stroke-width="1.4"/>
+<rect x="530" y="38" width="236" height="38" rx="6" fill="#0f766e"/>
+<text x="648.0" y="52" text-anchor="middle" font-size="8.6" font-weight="700" fill="#e2e8f0">STAGE 3 · Exp E1</text>
+<text x="648.0" y="68" text-anchor="middle" font-size="10.6" font-weight="700" fill="#ffffff">8-D Audio Abliteration</text>
+<text x="539" y="94.0" font-size="8.5" font-weight="500" fill="#1e293b">• 8-D music subspace (80.3–85.2% var)</text>
+<text x="539" y="116.5" font-size="8.5" font-weight="500" fill="#1e293b">• Gram-Schmidt orthogonalized vs.</text>
+<text x="539" y="139.0" font-size="8.5" font-weight="500" fill="#1e293b">  speech &amp; Foley protection basis</text>
+<text x="539" y="161.5" font-size="8.5" font-weight="500" fill="#1e293b">• torch.compile-safe residual hook on</text>
+<text x="539" y="184.0" font-size="8.5" font-weight="500" fill="#1e293b">  gen audio rows {34,38,42,46,49}</text>
+<text x="539" y="206.5" font-size="8.5" font-weight="500" fill="#1e293b">• Head bake W_o' = W_o − (W_oU_o)U_o^T</text>
+<text x="539" y="229.0" font-size="8.5" font-weight="700" fill="#134e4a">• 0 ms overhead · 9/9 clips = 0.0000!</text>
+<line x1="768" y1="147.0" x2="783" y2="147.0" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="786" y="38" width="236" height="218" rx="6" fill="#fefce8" stroke="#b45309" stroke-width="1.4"/>
+<rect x="786" y="38" width="236" height="38" rx="6" fill="#b45309"/>
+<text x="904.0" y="52" text-anchor="middle" font-size="8.6" font-weight="700" fill="#e2e8f0">STAGE 4 · Finishing &amp; Post-VAE</text>
+<text x="904.0" y="68" text-anchor="middle" font-size="10.6" font-weight="700" fill="#ffffff">Scene-Linear v2 &amp; CPU Lab</text>
+<text x="795" y="94.0" font-size="8.5" font-weight="500" fill="#1e293b">• Inverse sRGB → scene-linear RGB</text>
+<text x="795" y="116.5" font-size="8.5" font-weight="500" fill="#1e293b">• Halation (&gt;0.88) + −14% amber de-sat</text>
+<text x="795" y="139.0" font-size="8.5" font-weight="500" fill="#1e293b">• C1 tanh shoulder (0.72) + toe (+0.003)</text>
+<text x="795" y="161.5" font-size="8.5" font-weight="500" fill="#1e293b">• Tone-weighted 35mm midtone grain</text>
+<text x="795" y="184.0" font-size="8.5" font-weight="500" fill="#1e293b">• Lifts blind DP 6.5 → 8.0/10 (+1.5)</text>
+<text x="795" y="206.5" font-size="8.5" font-weight="500" fill="#1e293b">• Optional CPU post-VAE (53.7 s):</text>
+<text x="795" y="229.0" font-size="8.5" font-weight="700" fill="#78350f">  planar text lock &amp; DOF face refine</text>
+<rect x="18" y="268" width="1004" height="46" rx="5" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.1"/>
+<text x="520" y="286" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">Verified Live on a Single Dell Pro Max GB10 (:8092 Production Service): 0.0000 Music Leakage Across 11/11 Native E1-Protected Clips</text>
+<text x="520" y="303" text-anchor="middle" font-size="8.8" fill="#334155">Presets: Cinema Master 1080p (24.98m BF16 · −70.8 dBFS · 8.0/10)  |  Fast Cinema 1080p (11.59m FP8 12s Duo 0.35 · −62.5 dBFS · 0% Clip)  |  Talking-Head 8s (8.47m, 12.2×)</text>
+</svg>

@@ -1,0 +1,18 @@
+{
+  "tag": "s26b_1080p_gold04_nvlabsfp8_compiled_solattn_cute",
+  "task": "s23_1080p_losa",
+  "clip_id": "gold-04-boardroom-strategy-multicut-6s",
+  "resolution": "1920x1088",
+  "frames": 90,
+  "quant_mode": "nvlabs_fp8_no_fc2",
+  "dit_cuda_gib": 24.61,
+  "decode_s": 70.69,
+  "mode": "geoshrink_post",
+  "elapsed_s": 1404.02,
+  "steps": 50,
+  "computed_steps": 24,
+  "skipped_steps": 25,
+  "sec_per_computed_step": 58.501,
+  "sparse_backend": "sol_attn",
+  "losa_mean_density": -1.0
+}

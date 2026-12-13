@@ -1,0 +1,371 @@
+{
+  "gold6": {
+    "gold-01-got-wall-single-5s": {
+      "id": "gold-01-got-wall-single-5s",
+      "genre": "Medieval Fantasy Epic (GOT)",
+      "duration_seconds": 5,
+      "rendered_resolution": "1280x704",
+      "rendered_seconds": 5,
+      "conditioning_mode": "fl2va",
+      "picture_1_temporal_role": "frame_0_start_lock",
+      "prompt_chars": 4532,
+      "arms": {
+        "native_qwen3vl": {
+          "video_latent_cos_vs_native": 1.0007,
+          "audio_latent_cos_vs_native": 1.0,
+          "sharpness_laplacian": 75.04,
+          "audio_rms": 0.02872,
+          "speech_band_ratio": 0.5679,
+          "av_sync_corr": -0.317,
+          "mp4": "media/gold-01-got-wall-single-5s__native_qwen3vl.mp4",
+          "wav": "media/gold-01-got-wall-single-5s__native_qwen3vl.wav",
+          "strip": "strips/gold-01-got-wall-single-5s__native_qwen3vl.png"
+        },
+        "hyperbridge_faithful": {
+          "video_latent_cos_vs_native": 0.9938,
+          "audio_latent_cos_vs_native": 0.8402,
+          "sharpness_laplacian": 91.3,
+          "audio_rms": 0.04539,
+          "speech_band_ratio": 0.3358,
+          "av_sync_corr": -0.0713,
+          "mp4": "media/gold-01-got-wall-single-5s__hyperbridge_faithful.mp4",
+          "wav": "media/gold-01-got-wall-single-5s__hyperbridge_faithful.wav",
+          "strip": "strips/gold-01-got-wall-single-5s__hyperbridge_faithful.png"
+        }
+      }
+    },
+    "gold-02-scifi-engine-cathedral-single-7s": {
+      "id": "gold-02-scifi-engine-cathedral-single-7s",
+      "genre": "Hard Sci-Fi / Speculative Architecture",
+      "duration_seconds": 7,
+      "rendered_resolution": "640x352",
+      "rendered_seconds": 5,
+      "conditioning_mode": "ref2va",
+      "picture_1_temporal_role": "non_frame_0_mid_take_arrival",
+      "prompt_chars": 4839,
+      "arms": {
+        "native_qwen3vl": {
+          "video_latent_cos_vs_native": 1.0,
+          "audio_latent_cos_vs_native": 1.0,
+          "sharpness_laplacian": 243.24,
+          "audio_rms": 0.10682,
+          "speech_band_ratio": 0.9126,
+          "av_sync_corr": 0.3324,
+          "mp4": "media/gold-02-scifi-engine-cathedral-single-7s__native_qwen3vl.mp4",
+          "wav": "media/gold-02-scifi-engine-cathedral-single-7s__native_qwen3vl.wav",
+          "strip": "strips/gold-02-scifi-engine-cathedral-single-7s__native_qwen3vl.png"
+        },
+        "hyperbridge_faithful": {
+          "video_latent_cos_vs_native": 0.8484,
+          "audio_latent_cos_vs_native": 0.7734,
+          "sharpness_laplacian": 315.63,
+          "audio_rms": 0.10662,
+          "speech_band_ratio": 0.9257,
+          "av_sync_corr": 0.1442,
+          "mp4": "media/gold-02-scifi-engine-cathedral-single-7s__hyperbridge_faithful.mp4",
+          "wav": "media/gold-02-scifi-engine-cathedral-single-7s__hyperbridge_faithful.wav",
+          "strip": "strips/gold-02-scifi-engine-cathedral-single-7s__hyperbridge_faithful.png"
+        },
+        "collapsed_2048": {
+          "video_latent_cos_vs_native": 0.8554,
+          "audio_latent_cos_vs_native": 0.8516,
+          "sharpness_laplacian": 307.15,
+          "audio_rms": 0.10705,
+          "speech_band_ratio": 0.9047,
+          "av_sync_corr": 0.1078,
+          "mp4": "media/gold-02-scifi-engine-cathedral-single-7s__collapsed_2048.mp4",
+          "wav": "media/gold-02-scifi-engine-cathedral-single-7s__collapsed_2048.wav",
+          "strip": "strips/gold-02-scifi-engine-cathedral-single-7s__collapsed_2048.png"
+        }
+      }
+    },
+    "gold-03-fire-tower-nocturne-single-9s": {
+      "id": "gold-03-fire-tower-nocturne-single-9s",
+      "genre": "Wilderness Suspense / Fire-Tower Nocturne",
+      "duration_seconds": 9,
+      "rendered_resolution": "640x352",
+      "rendered_seconds": 5,
+      "conditioning_mode": "ref2va",
+      "picture_1_temporal_role": "non_frame_0_end_beat_lock",
+      "prompt_chars": 5724,
+      "arms": {
+        "native_qwen3vl": {
+          "video_latent_cos_vs_native": 1.0,
+          "audio_latent_cos_vs_native": 1.0,
+          "sharpness_laplacian": 108.3,
+          "audio_rms": 0.10195,
+          "speech_band_ratio": 0.9624,
+          "av_sync_corr": 0.106,
+          "mp4": "media/gold-03-fire-tower-nocturne-single-9s__native_qwen3vl.mp4",
+          "wav": "media/gold-03-fire-tower-nocturne-single-9s__native_qwen3vl.wav",
+          "strip": "strips/gold-03-fire-tower-nocturne-single-9s__native_qwen3vl.png"
+        },
+        "hyperbridge_faithful": {
+          "video_latent_cos_vs_native": 0.8841,
+          "audio_latent_cos_vs_native": 0.5685,
+          "sharpness_laplacian": 99.54,
+          "audio_rms": 0.12239,
+          "speech_band_ratio": 0.9708,
+          "av_sync_corr": -0.0932,
+          "mp4": "media/gold-03-fire-tower-nocturne-single-9s__hyperbridge_faithful.mp4",
+          "wav": "media/gold-03-fire-tower-nocturne-single-9s__hyperbridge_faithful.wav",
+          "strip": "strips/gold-03-fire-tower-nocturne-single-9s__hyperbridge_faithful.png"
+        }
+      }
+    },
+    "gold-04-boardroom-strategy-multicut-6s": {
+      "id": "gold-04-boardroom-strategy-multicut-6s",
+      "genre": "Prestige Corporate Boardroom Drama",
+      "duration_seconds": 6,
+      "rendered_resolution": "640x352",
+      "rendered_seconds": 5,
+      "conditioning_mode": "fl2va",
+      "picture_1_temporal_role": "frame_0_start_lock_shot_1",
+      "prompt_chars": 5375,
+      "arms": {
+        "native_qwen3vl": {
+          "video_latent_cos_vs_native": 1.0,
+          "audio_latent_cos_vs_native": 1.0,
+          "sharpness_laplacian": 276.11,
+          "audio_rms": 0.21412,
+          "speech_band_ratio": 0.962,
+          "av_sync_corr": -0.1051,
+          "mp4": "media/gold-04-boardroom-strategy-multicut-6s__native_qwen3vl.mp4",
+          "wav": "media/gold-04-boardroom-strategy-multicut-6s__native_qwen3vl.wav",
+          "strip": "strips/gold-04-boardroom-strategy-multicut-6s__native_qwen3vl.png"
+        },
+        "hyperbridge_faithful": {
+          "video_latent_cos_vs_native": 0.793,
+          "audio_latent_cos_vs_native": 0.7072,
+          "sharpness_laplacian": 339.51,
+          "audio_rms": 0.22591,
+          "speech_band_ratio": 0.9536,
+          "av_sync_corr": -0.2093,
+          "mp4": "media/gold-04-boardroom-strategy-multicut-6s__hyperbridge_faithful.mp4",
+          "wav": "media/gold-04-boardroom-strategy-multicut-6s__hyperbridge_faithful.wav",
+          "strip": "strips/gold-04-boardroom-strategy-multicut-6s__hyperbridge_faithful.png"
+        },
+        "collapsed_2048": {
+          "video_latent_cos_vs_native": 0.8459,
+          "audio_latent_cos_vs_native": 0.7486,
+          "sharpness_laplacian": 307.42,
+          "audio_rms": 0.21891,
+          "speech_band_ratio": 0.95,
+          "av_sync_corr": -0.1549,
+          "mp4": "media/gold-04-boardroom-strategy-multicut-6s__collapsed_2048.mp4",
+          "wav": "media/gold-04-boardroom-strategy-multicut-6s__collapsed_2048.wav",
+          "strip": "strips/gold-04-boardroom-strategy-multicut-6s__collapsed_2048.png"
+        }
+      }
+    },
+    "gold-05-police-intersection-night-multicut-8s": {
+      "id": "gold-05-police-intersection-night-multicut-8s",
+      "genre": "Police Drama / Urban Night Crime Scene",
+      "duration_seconds": 8,
+      "rendered_resolution": "640x352",
+      "rendered_seconds": 5,
+      "conditioning_mode": "ref2va",
+      "picture_1_temporal_role": "non_frame_0_shot_2_reveal",
+      "prompt_chars": 5423,
+      "arms": {
+        "native_qwen3vl": {
+          "video_latent_cos_vs_native": 1.0,
+          "audio_latent_cos_vs_native": 1.0,
+          "sharpness_laplacian": 343.68,
+          "audio_rms": 0.06153,
+          "speech_band_ratio": 0.7806,
+          "av_sync_corr": 0.2019,
+          "mp4": "media/gold-05-police-intersection-night-multicut-8s__native_qwen3vl.mp4",
+          "wav": "media/gold-05-police-intersection-night-multicut-8s__native_qwen3vl.wav",
+          "strip": "strips/gold-05-police-intersection-night-multicut-8s__native_qwen3vl.png"
+        },
+        "hyperbridge_faithful": {
+          "video_latent_cos_vs_native": 0.8778,
+          "audio_latent_cos_vs_native": 0.6661,
+          "sharpness_laplacian": 295.12,
+          "audio_rms": 0.05851,
+          "speech_band_ratio": 0.7885,
+          "av_sync_corr": 0.1706,
+          "mp4": "media/gold-05-police-intersection-night-multicut-8s__hyperbridge_faithful.mp4",
+          "wav": "media/gold-05-police-intersection-night-multicut-8s__hyperbridge_faithful.wav",
+          "strip": "strips/gold-05-police-intersection-night-multicut-8s__hyperbridge_faithful.png"
+        }
+      }
+    },
+    "gold-06-rain-bedroom-thriller-multicut-10s": {
+      "id": "gold-06-rain-bedroom-thriller-multicut-10s",
+      "genre": "Psychological Domestic Thriller",
+      "duration_seconds": 10,
+      "rendered_resolution": "640x352",
+      "rendered_seconds": 5,
+      "conditioning_mode": "ref2va",
+      "picture_1_temporal_role": "non_frame_0_shot_2_centerpiece",
+      "prompt_chars": 6245,
+      "arms": {
+        "native_qwen3vl": {
+          "video_latent_cos_vs_native": 1.0001,
+          "audio_latent_cos_vs_native": 1.0,
+          "sharpness_laplacian": 80.39,
+          "audio_rms": 0.05186,
+          "speech_band_ratio": 0.8715,
+          "av_sync_corr": 0.0279,
+          "mp4": "media/gold-06-rain-bedroom-thriller-multicut-10s__native_qwen3vl.mp4",
+          "wav": "media/gold-06-rain-bedroom-thriller-multicut-10s__native_qwen3vl.wav",
+          "strip": "strips/gold-06-rain-bedroom-thriller-multicut-10s__native_qwen3vl.png"
+        },
+        "hyperbridge_faithful": {
+          "video_latent_cos_vs_native": 0.8574,
+          "audio_latent_cos_vs_native": 0.7314,
+          "sharpness_laplacian": 71.78,
+          "audio_rms": 0.05507,
+          "speech_band_ratio": 0.9096,
+          "av_sync_corr": -0.1426,
+          "mp4": "media/gold-06-rain-bedroom-thriller-multicut-10s__hyperbridge_faithful.mp4",
+          "wav": "media/gold-06-rain-bedroom-thriller-multicut-10s__hyperbridge_faithful.wav",
+          "strip": "strips/gold-06-rain-bedroom-thriller-multicut-10s__hyperbridge_faithful.png"
+        }
+      }
+    }
+  },
+  "paper_subtext": {
+    "eval_0005": {
+      "id": "eval_0005",
+      "prompt_raw": "Dip a glowing red-hot forged horseshoe into a wooden barrel of cold water.",
+      "arms": {
+        "native_qwen3vl_raw": {
+          "video_cos_vs_oracle_xstar": 0.4196,
+          "audio_cos_vs_oracle_xstar": 0.5943,
+          "sharpness_laplacian": 93.38,
+          "audio_rms": 0.00483,
+          "speech_band_ratio": 0.5492,
+          "av_sync_corr": -0.484,
+          "mp4": "media/eval_0005__native_qwen3vl_raw.mp4",
+          "strip": "strips/eval_0005__native_qwen3vl_raw.png"
+        },
+        "stage1_faithful_raw": {
+          "video_cos_vs_oracle_xstar": 0.4706,
+          "audio_cos_vs_oracle_xstar": 0.7219,
+          "sharpness_laplacian": 96.84,
+          "audio_rms": 0.00411,
+          "speech_band_ratio": 0.5187,
+          "av_sync_corr": -0.5775,
+          "mp4": "media/eval_0005__stage1_faithful_raw.mp4",
+          "strip": "strips/eval_0005__stage1_faithful_raw.png"
+        },
+        "stage3_subtext_raw": {
+          "video_cos_vs_oracle_xstar": 0.459,
+          "audio_cos_vs_oracle_xstar": 0.6968,
+          "sharpness_laplacian": 119.27,
+          "audio_rms": 0.00626,
+          "speech_band_ratio": 0.6047,
+          "av_sync_corr": -0.2845,
+          "mp4": "media/eval_0005__stage3_subtext_raw.mp4",
+          "strip": "strips/eval_0005__stage3_subtext_raw.png"
+        },
+        "qwen3vl_structured_oracle": {
+          "video_cos_vs_oracle_xstar": 1.0,
+          "audio_cos_vs_oracle_xstar": 1.0,
+          "sharpness_laplacian": 207.3,
+          "audio_rms": 0.01641,
+          "speech_band_ratio": 0.2985,
+          "av_sync_corr": 0.5461,
+          "mp4": "media/eval_0005__qwen3vl_structured_oracle.mp4",
+          "strip": "strips/eval_0005__qwen3vl_structured_oracle.png"
+        }
+      }
+    },
+    "eval_0014": {
+      "id": "eval_0014",
+      "prompt_raw": "Cut the single taut anchor rope of a straining hot-air balloon at dawn.",
+      "arms": {
+        "native_qwen3vl_raw": {
+          "video_cos_vs_oracle_xstar": 0.5741,
+          "audio_cos_vs_oracle_xstar": 0.6282,
+          "sharpness_laplacian": 172.48,
+          "audio_rms": 0.00398,
+          "speech_band_ratio": 0.6557,
+          "av_sync_corr": 0.3729,
+          "mp4": "media/eval_0014__native_qwen3vl_raw.mp4",
+          "strip": "strips/eval_0014__native_qwen3vl_raw.png"
+        },
+        "stage1_faithful_raw": {
+          "video_cos_vs_oracle_xstar": 0.6669,
+          "audio_cos_vs_oracle_xstar": 0.3033,
+          "sharpness_laplacian": 290.37,
+          "audio_rms": 0.00656,
+          "speech_band_ratio": 0.3476,
+          "av_sync_corr": -0.0162,
+          "mp4": "media/eval_0014__stage1_faithful_raw.mp4",
+          "strip": "strips/eval_0014__stage1_faithful_raw.png"
+        },
+        "stage3_subtext_raw": {
+          "video_cos_vs_oracle_xstar": 0.6591,
+          "audio_cos_vs_oracle_xstar": 0.7473,
+          "sharpness_laplacian": 94.57,
+          "audio_rms": 0.00644,
+          "speech_band_ratio": 0.3705,
+          "av_sync_corr": 0.0605,
+          "mp4": "media/eval_0014__stage3_subtext_raw.mp4",
+          "strip": "strips/eval_0014__stage3_subtext_raw.png"
+        },
+        "qwen3vl_structured_oracle": {
+          "video_cos_vs_oracle_xstar": 1.0,
+          "audio_cos_vs_oracle_xstar": 1.0,
+          "sharpness_laplacian": 182.99,
+          "audio_rms": 0.05069,
+          "speech_band_ratio": 0.4179,
+          "av_sync_corr": 0.8254,
+          "mp4": "media/eval_0014__qwen3vl_structured_oracle.mp4",
+          "strip": "strips/eval_0014__qwen3vl_structured_oracle.png"
+        }
+      }
+    },
+    "eval_0015": {
+      "id": "eval_0015",
+      "prompt_raw": "Pour cold heavy cream slowly into a clear glass mug of dark iced coffee.",
+      "arms": {
+        "native_qwen3vl_raw": {
+          "video_cos_vs_oracle_xstar": 0.7561,
+          "audio_cos_vs_oracle_xstar": 0.1783,
+          "sharpness_laplacian": 303.33,
+          "audio_rms": 0.19297,
+          "speech_band_ratio": 0.9932,
+          "av_sync_corr": 0.1234,
+          "mp4": "media/eval_0015__native_qwen3vl_raw.mp4",
+          "strip": "strips/eval_0015__native_qwen3vl_raw.png"
+        },
+        "stage1_faithful_raw": {
+          "video_cos_vs_oracle_xstar": 0.7616,
+          "audio_cos_vs_oracle_xstar": 0.1783,
+          "sharpness_laplacian": 245.26,
+          "audio_rms": 0.18855,
+          "speech_band_ratio": 0.9979,
+          "av_sync_corr": 0.3408,
+          "mp4": "media/eval_0015__stage1_faithful_raw.mp4",
+          "strip": "strips/eval_0015__stage1_faithful_raw.png"
+        },
+        "stage3_subtext_raw": {
+          "video_cos_vs_oracle_xstar": 0.7751,
+          "audio_cos_vs_oracle_xstar": 0.3704,
+          "sharpness_laplacian": 155.63,
+          "audio_rms": 0.07311,
+          "speech_band_ratio": 0.9938,
+          "av_sync_corr": 0.048,
+          "mp4": "media/eval_0015__stage3_subtext_raw.mp4",
+          "strip": "strips/eval_0015__stage3_subtext_raw.png"
+        },
+        "qwen3vl_structured_oracle": {
+          "video_cos_vs_oracle_xstar": 1.0,
+          "audio_cos_vs_oracle_xstar": 1.0,
+          "sharpness_laplacian": 175.42,
+          "audio_rms": 0.00273,
+          "speech_band_ratio": 0.8904,
+          "av_sync_corr": 0.2041,
+          "mp4": "media/eval_0015__qwen3vl_structured_oracle.mp4",
+          "strip": "strips/eval_0015__qwen3vl_structured_oracle.png"
+        }
+      }
+    }
+  },
+  "elapsed_s": 2191.1
+}

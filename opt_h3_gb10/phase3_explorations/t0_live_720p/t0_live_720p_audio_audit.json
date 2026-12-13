@@ -1,0 +1,26 @@
+{
+  "live_clip01_720p_gold04_fl2va": {
+    "overall_rms_dbfs": -36.8,
+    "speech_peak_dbfs": -32.3,
+    "gap_floor_dbfs": -83.13,
+    "gap_p90_dbfs": -55.1,
+    "speech_to_gap_snr_db": 50.82,
+    "gap_spectral_flatness": 0.5989,
+    "gap_tonal_persistence": 0.0,
+    "max_sustained_harmonic_ridges": 0.0,
+    "gap_music_leakage_score": 0.0,
+    "verdict": "ZERO_MUSIC"
+  },
+  "live_clip01_720p_gold06_ref2va": {
+    "overall_rms_dbfs": -41.5,
+    "speech_peak_dbfs": -38.5,
+    "gap_floor_dbfs": -61.95,
+    "gap_p90_dbfs": -55.82,
+    "speech_to_gap_snr_db": 23.45,
+    "gap_spectral_flatness": 0.5781,
+    "gap_tonal_persistence": 0.0,
+    "max_sustained_harmonic_ridges": 0.0,
+    "gap_music_leakage_score": 0.0,
+    "verdict": "ZERO_MUSIC"
+  }
+}

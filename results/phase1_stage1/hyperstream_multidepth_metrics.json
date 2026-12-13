@@ -1,0 +1,26 @@
+{
+  "bridge": "hyperstream_multidepth",
+  "loss_mode": "full_hero",
+  "trainable_params": 238230796,
+  "warm_start_scale": 4.1655449867248535,
+  "warm_start_centered_cos": 0.7793650031089783,
+  "val_raw_cos": 0.9099069759249687,
+  "val_centered_cos": 0.8073962145174544,
+  "val_radius_err": 0.023277387651614845,
+  "val_special_centered_cos": 0.9008252985775471,
+  "val_reader_centered_cos": 0.8540493671471874,
+  "val_reader_rel_mse": 0.1498300922413667,
+  "val_block0_attn_frob": 0.049812290375120936,
+  "val_block0_attn_cos": 0.9765094631661971,
+  "val_effective_rank": 982.9635814371334,
+  "learned_layer_weights": [
+    0.1126,
+    0.1416,
+    0.1401,
+    0.1356,
+    0.1367,
+    0.1131,
+    0.1102,
+    0.11
+  ]
+}

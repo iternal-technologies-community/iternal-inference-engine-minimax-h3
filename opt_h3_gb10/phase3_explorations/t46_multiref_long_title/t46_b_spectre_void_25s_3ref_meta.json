@@ -1,0 +1,42 @@
+{
+  "tag": "t46_b_spectre_void_25s_3ref",
+  "desc": "25.00s (600f) 7-Shot Extended Multi-Ref Title Sequence (3 Novel Plates)",
+  "status": "ok",
+  "timestamp_utc": "2026-12-11T19:56:22.538487+00:00",
+  "resolution": "1344x768",
+  "frames": 600,
+  "duration_s": 25.0,
+  "num_refs": 3,
+  "nfe_steps": 8,
+  "denoise_s": 2800.78,
+  "s_per_nfe": 350.1,
+  "step_seconds": [
+    346.37,
+    355.0,
+    345.72,
+    354.83,
+    346.24,
+    353.55,
+    345.66,
+    353.43
+  ],
+  "decode_s": 420.99,
+  "arri_s": 69.77,
+  "wall_total_s": 4040.66,
+  "min_per_video_sec": 1.87,
+  "peak_dit_cuda_gib": 98.12,
+  "peak_total_cuda_gib": 98.12,
+  "audio_gap_audit": {
+    "overall_rms_dbfs": -10.94,
+    "speech_peak_dbfs": -8.97,
+    "gap_floor_dbfs": -32.27,
+    "gap_p90_dbfs": -24.78,
+    "speech_to_gap_snr_db": 23.31,
+    "gap_spectral_flatness": 0.3027,
+    "gap_tonal_persistence": 0.08154,
+    "max_sustained_harmonic_ridges": 28.0,
+    "gap_music_leakage_score": 0.9092,
+    "verdict": "MUSIC_PRESENT"
+  },
+  "graded_mp4": "./opt_h3_gb10/phase3_explorations/t46_multiref_long_title/t46_b_spectre_void_25s_3ref_arri.mp4"
+}

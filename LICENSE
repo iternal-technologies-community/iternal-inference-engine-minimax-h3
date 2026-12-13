@@ -1,0 +1,351 @@
+Iternal Community & Academic License Agreement — Version 1.0
+
+Copyright (c) 2026 Iternal Technologies, Inc. All rights reserved.
+
+Effective Date: December 13, 2026
+
+This Iternal Community & Academic License Agreement ("License") governs Your
+use of the Licensed Materials (defined below). By downloading, installing,
+cloning, compiling, copying, or using the Licensed Materials, You ("You,"
+"Your," or "Licensee") agree to be bound by this License. If You do not agree,
+or if You are a Commercial Entity without a separate commercial license
+agreement from Iternal Technologies, Inc., do not download, install, or use the
+Licensed Materials.
+
+
+1. DEFINITIONS
+
+1.1. "Licensed Materials" means the following software, research artifacts,
+and documentation made available by Iternal Technologies, Inc. ("Iternal")
+in this repository under this License:
+
+  (a) The bare-metal C++/CUDA MiniMax-H3 DiT & Native OpenVDN inference engine
+      source code, headers, build scripts, and tooling (currently: the
+      iie-h3-c/ directory);
+
+  (b) The bare-metal C/CUDA Iternal Inference Engine for Qwen4-35B-A3B and
+      0-RAM NVMe Engram streaming source code, headers, packers, and tooling
+      (currently: the iie-gb10/ directory);
+
+  (c) The co-resident HyperBridge-AV & MiniMax-H3 production server and client
+      tooling (currently: the server/ directory);
+
+  (d) The HyperBridge-AV cross-model conditioning alignment, training,
+      ablation, and evaluation code (currently: the experiments/ directory);
+
+  (e) The Blackwell sm_121 optimization, surgical audio-visual control, zero-
+      music abliteration, LoRA parity, and filmic finishing scripts and
+      telemetry (currently: the opt_h3_gb10/ directory);
+
+  (f) The four research manuscripts, figure generators, benchmark manifests,
+      prompt corpora, metrics, diagrams, and technical documentation published
+      in this repository (currently: the research-paper/, data/, results/,
+      docs/, research/, scripts/, and assets/ directories, and ROADMAP.md); and
+
+  (g) Any other materials Iternal expressly designates as covered by this
+      License.
+
+1.2. "Derivative Work" means any modification, enhancement, kernel adaptation,
+compiled binary, port, fine-tune, bridge checkpoint, or work based upon or
+incorporating any portion of the Licensed Materials.
+
+1.3. "Individual Use" means personal, private, non-commercial use, learning,
+and experimentation by a natural person solely in their personal capacity and
+not on behalf of, for the benefit of, or in connection with any Commercial
+Entity.
+
+1.4. "Non-Commercial Academic Use" means non-commercial scientific research,
+scholarly benchmarking, peer review, or classroom educational instruction
+conducted solely by an accredited degree-granting university, college, or
+recognized non-profit academic research institution, provided that such use is
+not funded by, directed toward, or used to develop, evaluate, or deploy any
+commercial product, commercial service, or proprietary internal workflow of a
+Commercial Entity.
+
+1.5. "Commercial Entity" means any corporation, company, limited liability
+company, partnership, joint venture, sole proprietorship operating for profit,
+commercial enterprise, commercial research laboratory, for-profit startup,
+government commercial contractor, or business organization of ANY size,
+regardless of annual revenue, headcount, or funding stage.
+
+1.6. "Competing Product" means any product, engine, kernel library, software
+package, or hosted service whose primary or substantial purpose is high-
+throughput inference acceleration, bare-metal CUDA/Blackwell engine execution,
+cross-model conditioning alignment, or audio-visual diffusion serving that
+substantially replicates the core functionality of the Licensed Materials or
+the Iternal Inference Engine platform.
+
+1.7. "Affiliate" means any entity that directly or indirectly controls, is
+controlled by, or is under common control with an entity, where "control"
+means ownership of more than fifty percent (50%) of the voting securities or
+equivalent ownership interest.
+
+1.8. "Enterprise Materials" means commercial offerings of Iternal Technologies,
+Inc. NOT included in the Licensed Materials, including commercial deployment
+rights, enterprise-hardened containers and binaries, custom multi-node
+Blackwell/Hopper/GB10 kernel engineering, custom NVFP4/FP8 quantization and
+DiT optimization services, air-gapped enterprise deployments, and SLA-backed
+support.
+
+
+2. LICENSE GRANT
+
+2.1. Individual and Non-Commercial Academic License. Subject strictly to the
+terms and conditions of this License, and ONLY if You are acting strictly
+within Individual Use (Section 1.3) or Non-Commercial Academic Use (Section
+1.4), Iternal grants You a worldwide, non-exclusive, royalty-free, revocable,
+non-transferable (except as set forth in Section 2.5) license to:
+
+  (a) Download, compile, copy, and run the Licensed Materials solely for
+      Individual Use or Non-Commercial Academic Use;
+
+  (b) Create Derivative Works based on the Licensed Materials solely for
+      Individual Use or Non-Commercial Academic Use; and
+
+  (c) Distribute and make available the Licensed Materials and Derivative
+      Works solely for Individual Use or Non-Commercial Academic Use, subject
+      to all conditions in Section 3.
+
+2.2. Strict Commercial Licensing Requirement (Zero Revenue Threshold for
+Companies). NO LICENSE IS GRANTED UNDER THIS AGREEMENT TO ANY COMMERCIAL
+ENTITY OR FOR ANY COMMERCIAL PURPOSE. Any Commercial Entity — regardless of
+annual revenue, company size, or funding stage — that wishes to download for
+organizational use, evaluate, benchmark internally, deploy in development or
+production, integrate, or incorporate any portion of the Licensed Materials or
+Derivative Works MUST first execute a separate commercial or enterprise license
+agreement with Iternal Technologies, Inc.
+
+  Commercial & Enterprise Licensing Contact: launch@iternal.ai
+
+2.3. No License to Enterprise Materials. This License does NOT grant any rights
+to Enterprise Materials. Access to Enterprise Materials requires a separate
+written commercial agreement with Iternal Technologies, Inc. via
+launch@iternal.ai.
+
+2.4. Contribution License. By submitting a pull request, patch, issue,
+benchmark, or any other contribution ("Contribution") to any Iternal repository
+containing Licensed Materials, You:
+
+  (a) Grant Iternal a perpetual, worldwide, non-exclusive, royalty-free,
+      irrevocable license to use, reproduce, modify, distribute, sublicense,
+      and otherwise exploit Your Contribution in any form, including
+      incorporation into proprietary and commercial products;
+
+  (b) Represent that You are the original author of Your Contribution or have
+      sufficient rights to grant this license;
+
+  (c) Represent that Your Contribution does not infringe any third-party
+      intellectual property rights; and
+
+  (d) Understand that Iternal is under no obligation to accept or incorporate
+      Your Contribution.
+
+2.5. Transferability. You may redistribute the Licensed Materials or Your
+Derivative Works solely to recipients who qualify for Individual Use or
+Non-Commercial Academic Use and who agree to be bound by this License.
+
+
+3. CONDITIONS OF USE AND DISTRIBUTION
+
+3.1. Attribution. Any distribution, academic publication, benchmark report, or
+public demonstration of the Licensed Materials or Derivative Works must:
+
+  (a) Include a complete copy of, or prominent link to, this License;
+
+  (b) Include the following attribution notice in a prominent location (e.g.,
+      README, paper acknowledgments, documentation, about page):
+
+      "Built with Iternal Inference Engine: MiniMax H3 by Iternal Technologies — https://iternal.ai"
+
+  (c) Clearly identify any modifications You made to the Licensed Materials;
+      and
+
+  (d) Preserve all copyright notices, trademark notices, and third-party
+      notices (including THIRD_PARTY_NOTICES.md).
+
+3.2. No Competing Product. You shall not use the Licensed Materials,
+Derivative Works, or proprietary engineering techniques obtained from the
+Licensed Materials to build, train, improve, benchmark for commercial release,
+or operate a Competing Product (as defined in Section 1.6).
+
+3.3. No Misrepresentation. You shall not represent or imply that Your
+Derivative Work is an official Iternal product, or that Iternal endorses Your
+Derivative Work, without Iternal's prior written consent.
+
+3.4. Output Rights. Subject to Your strict compliance with this License (in
+particular Sections 2.1, 2.2, and 3.2) and all applicable upstream third-party
+model licenses (Section 6.5), Iternal claims no ownership over audio, video,
+or text outputs You generate during permitted Individual Use or Non-Commercial
+Academic Use.
+
+3.5. No Hosting as a Managed Service. You may not offer the Licensed Materials
+or any Derivative Work as a hosted API, cloud endpoint, inference wrapper,
+commercial demo, or managed "as-a-service" offering to third parties without a
+separate written commercial agreement from Iternal Technologies, Inc.
+(launch@iternal.ai).
+
+
+4. COMMERCIAL ENTITIES AND ENTERPRISE LICENSING
+
+4.1. Mandatory Commercial License for All Companies. If You are a Commercial
+Entity (or an employee, contractor, or agent acting on behalf of a Commercial
+Entity or any Affiliate thereof), You have NO rights under Section 2.1 and must
+contact Iternal Technologies, Inc. at launch@iternal.ai to obtain a commercial
+or enterprise license agreement prior to any use, deployment, integration, or
+internal production evaluation.
+
+4.2. Evaluation Agreements. Commercial Entities wishing to run an internal
+technical evaluation or proof-of-concept of the Licensed Materials must contact
+launch@iternal.ai to request a written evaluation license prior to deployment.
+
+4.3. Compliance Verification. Iternal reserves the right to request reasonable
+written certification of non-commercial Individual or Academic status where
+commercial use is reasonably suspected.
+
+4.4. Commercial & Enterprise Terms. Commercial license scope, pricing,
+deployment rights, multi-node kernel licensing, support levels, and SLAs are
+negotiated directly between the Customer and Iternal Technologies, Inc. and are
+treated as confidential between the parties. See ENTERPRISE.md for details.
+
+
+5. INTELLECTUAL PROPERTY
+
+5.1. Ownership. Iternal Technologies, Inc. retains all right, title, and
+interest in and to the Licensed Materials, including all patents, copyrights,
+trade secrets, trademarks, and other intellectual property rights.
+
+5.2. Patent Notice. The Licensed Materials may be covered by one or more
+pending or issued patents held by Iternal Technologies, Inc. This License
+grants a limited patent license solely to the extent necessary to exercise the
+rights expressly granted in Section 2.1 for permitted Individual Use or
+Non-Commercial Academic Use. All other patent rights are reserved. This limited
+patent license terminates automatically upon any breach of this License or if
+You initiate patent litigation alleging that any Licensed Materials infringe a
+patent.
+
+5.3. Your Derivative Works. Subject to Iternal's rights in the underlying
+Licensed Materials, You own Your original modifications in Derivative Works,
+except as provided in the Contribution License (Section 2.4).
+
+5.4. Trademark Use. "Iternal," "Iternal Technologies," "Iternal Inference
+Engine," "IIE," and "HyperBridge-AV" are trademarks of Iternal Technologies,
+Inc. You may use Iternal's name solely for accurate attribution as required by
+Section 3.1. Any other use of Iternal's trademarks requires prior written
+consent. Third-party names (including MiniMax-H3, NVIDIA, CUDA, Qwen, ARRI,
+and others) remain the property of their respective owners.
+
+
+6. DISCLAIMERS AND LIMITATIONS
+
+6.1. AS-IS. THE LICENSED MATERIALS ARE PROVIDED "AS IS" AND "AS AVAILABLE,"
+WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+NONINFRINGEMENT, OR ACCURACY OF OUTPUTS. ITERNAL DOES NOT WARRANT THAT THE
+LICENSED MATERIALS WILL BE ERROR-FREE, UNINTERRUPTED, SECURE, OR FREE OF
+HARMFUL COMPONENTS.
+
+6.2. AI and Generative Media Output Disclaimer. The Licensed Materials execute
+or interface with large language models and generative audio-video diffusion
+models that may produce inaccurate, biased, synthetic, or hallucinated outputs.
+You are solely responsible for validating all outputs and complying with all
+applicable laws (including publicity, copyright, deepfake disclosure, and
+content-safety regulations) before using or publishing any generated output.
+Iternal assumes no liability for outputs generated using the Licensed Materials.
+
+6.3. Limitation of Liability. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE
+LAW, IN NO EVENT SHALL ITERNAL, ITS AFFILIATES, OFFICERS, DIRECTORS,
+EMPLOYEES, OR AGENTS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL,
+CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS, REVENUE, DATA,
+GOODWILL, OR USE, ARISING OUT OF OR RELATED TO THIS LICENSE OR THE LICENSED
+MATERIALS, REGARDLESS OF THE THEORY OF LIABILITY (WHETHER IN CONTRACT, TORT,
+STRICT LIABILITY, OR OTHERWISE). ITERNAL'S TOTAL AGGREGATE LIABILITY SHALL NOT
+EXCEED FIFTY UNITED STATES DOLLARS ($50 USD).
+
+6.4. Third-Party Open-Source Components. The Licensed Materials interface with
+third-party open-source frameworks and toolchains (including FastVideo,
+Diffusers, PyTorch, NVIDIA CUTLASS, CUDA, cuDNN, OpenCV, and others; see
+THIRD_PARTY_NOTICES.md). Such components are governed by their respective
+licenses, and Iternal makes no warranty regarding them.
+
+6.5. Upstream Third-Party Model Weights & Territorial Compliance. THIS
+REPOSITORY DISTRIBUTES ZERO THIRD-PARTY MODEL WEIGHTS, CHECKPOINTS, LORA
+ADAPTERS, ONNX MODELS, OR DERIVED MODEL TENSORS. Specifically, Iternal
+Technologies, Inc. does NOT distribute any MiniMax-H3, OpenVDN, Sol-H3-VAE,
+Qwen3-VL, Qwen4, or community LoRA weights or derived weight subspaces in this
+repository. All scripts, packers, and runtime engines in the Licensed Materials
+operate solely on model weights independently acquired by Licensee directly
+from their respective upstream publishers. Licensee is solely responsible for
+reviewing, accepting, and complying with every applicable upstream model
+license, acceptable-use policy, export-control law, and territorial restriction
+(including any geographic or commercial restrictions published by MiniMax or
+other upstream model licensors). Neither this License nor any commercial
+license from Iternal grants rights to any third-party model weights.
+
+
+7. TERMINATION
+
+7.1. Termination for Breach. This License terminates automatically if You
+materially breach any of its terms (including any unauthorized commercial use
+under Section 2.2 or Section 4.1) and fail to cure such breach within thirty
+(30) days of becoming aware of it or receiving written notice from Iternal,
+whichever is earlier. Unauthorized commercial deployment by a Commercial Entity
+is subject to immediate termination upon written notice.
+
+7.2. Termination by Iternal. Iternal may terminate this License upon sixty
+(60) days' written notice if it determines, in good faith, that Your use poses
+a material risk to Iternal's intellectual property, business, or reputation.
+
+7.3. Voluntary Termination. You may terminate this License at any time by
+ceasing all use of the Licensed Materials and destroying all copies in Your
+possession or control.
+
+7.4. Effect of Termination. Upon termination:
+
+  (a) You must cease all use of the Licensed Materials and destroy all copies
+      within thirty (30) days;
+
+  (b) Derivative Works lawfully distributed to qualifying Individual or
+      Non-Commercial Academic recipients prior to termination may continue to
+      be used by those recipients strictly under the terms of this License; and
+
+  (c) Permitted non-commercial research data and outputs You lawfully generated
+      prior to termination remain Yours.
+
+7.5. Survival. Sections 1 (Definitions), 2.4 (Contribution License), 5
+(Intellectual Property), 6 (Disclaimers and Limitations), 7.4-7.5 (Effect of
+Termination, Survival), and 8 (General) survive any termination of this License.
+
+
+8. GENERAL
+
+8.1. Governing Law. This License shall be governed by and construed in
+accordance with the laws of the State of Delaware, United States, without
+regard to conflict of law principles.
+
+8.2. Dispute Resolution. Any dispute arising from this License shall be
+resolved by binding arbitration under the rules of the American Arbitration
+Association, conducted in Wilmington, Delaware. The prevailing party shall be
+entitled to recover reasonable attorneys' fees.
+
+8.3. Severability. If any provision of this License is held to be invalid,
+illegal, or unenforceable, the remaining provisions shall remain in full force
+and effect. The invalid provision shall be modified to the minimum extent
+necessary to make it valid and enforceable.
+
+8.4. Entire Agreement. This License constitutes the entire agreement between
+You and Iternal with respect to the Licensed Materials and supersedes all prior
+or contemporaneous agreements, communications, and proposals on this subject.
+
+8.5. Amendments. Iternal may publish revised versions of this License. Revised
+terms apply only to Licensed Materials released after the revision date.
+Licensed Materials You obtained under a prior version of this License remain
+governed by that version, provided You remain in compliance with it.
+
+8.6. No Agency. Nothing in this License creates a partnership, joint venture,
+employment, or agency relationship between You and Iternal.
+
+8.7. Contact.
+
+  Commercial & Enterprise Licensing:  launch@iternal.ai
+  Security & Technical Inquiries:     launch@iternal.ai
+  Website:                            https://iternal.ai

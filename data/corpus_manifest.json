@@ -1,0 +1,153 @@
+{
+  "train": {
+    "path": "./data/train_prompts.jsonl",
+    "bytes": 3350652,
+    "count": 2048,
+    "buckets": {
+      "cinematic_h3": 615,
+      "compositional": 307,
+      "dialogue_multilingual": 512,
+      "ocr_and_short": 204,
+      "subtext_reasoning": 410
+    },
+    "subbuckets": {
+      "cinematic_h3/cinematic_t2va": 615,
+      "compositional/attribute_binding": 77,
+      "compositional/counting": 77,
+      "compositional/spatial": 77,
+      "compositional/temporal_negation": 76,
+      "dialogue_multilingual/caption_and_speech": 83,
+      "dialogue_multilingual/dialogue_cutoff": 77,
+      "dialogue_multilingual/dialogue_single_or_dual": 275,
+      "dialogue_multilingual/sung_lyrics": 77,
+      "ocr_and_short/quoted_ocr": 102,
+      "ocr_and_short/ultra_short": 102,
+      "subtext_reasoning/implicit_physics": 410
+    },
+    "dialogue_languages": {
+      "ar": 46,
+      "de": 47,
+      "en": 47,
+      "es": 47,
+      "fr": 47,
+      "it": 47,
+      "ja": 46,
+      "ko": 46,
+      "pt": 46,
+      "ru": 46,
+      "zh": 47
+    },
+    "control_token_hits": {
+      "</d>": 435,
+      "<d>": 435,
+      "<|caption_end|>": 83,
+      "<|caption_start|>": 83,
+      "<|cutoff|>": 77,
+      "<|lyrics_end|>": 77,
+      "<|lyrics_start|>": 77
+    },
+    "subtext_paired_count": 410
+  },
+  "probe": {
+    "path": "./data/probe_256.jsonl",
+    "bytes": 382021,
+    "count": 256,
+    "buckets": {
+      "cinematic_h3": 52,
+      "compositional": 46,
+      "dialogue_multilingual": 66,
+      "ocr_and_short": 46,
+      "subtext_reasoning": 46
+    },
+    "subbuckets": {
+      "cinematic_h3/probe_cinematic": 52,
+      "compositional/attribute_binding": 11,
+      "compositional/counting": 12,
+      "compositional/spatial": 12,
+      "compositional/temporal_negation": 11,
+      "dialogue_multilingual/caption_and_speech": 11,
+      "dialogue_multilingual/dialogue_cutoff": 11,
+      "dialogue_multilingual/dialogue_single_or_dual": 33,
+      "dialogue_multilingual/sung_lyrics": 11,
+      "ocr_and_short/quoted_ocr": 23,
+      "ocr_and_short/ultra_short": 23,
+      "subtext_reasoning/implicit_physics": 46
+    },
+    "dialogue_languages": {
+      "ar": 6,
+      "de": 6,
+      "en": 6,
+      "es": 6,
+      "fr": 6,
+      "it": 6,
+      "ja": 6,
+      "ko": 6,
+      "pt": 6,
+      "ru": 6,
+      "zh": 6
+    },
+    "control_token_hits": {
+      "</d>": 55,
+      "<d>": 55,
+      "<|caption_end|>": 11,
+      "<|caption_start|>": 11,
+      "<|cutoff|>": 11,
+      "<|lyrics_end|>": 11,
+      "<|lyrics_start|>": 11
+    },
+    "subtext_paired_count": 46
+  },
+  "eval": {
+    "path": "./data/eval_120.jsonl",
+    "bytes": 174006,
+    "count": 120,
+    "buckets": {
+      "cinematic_h3": 30,
+      "compositional": 20,
+      "dialogue_multilingual": 20,
+      "quoted_ocr": 15,
+      "short_edge_case": 15,
+      "subtext_reasoning": 20
+    },
+    "subbuckets": {
+      "cinematic_h3/vbench_cinematic": 30,
+      "compositional/attribute_binding": 5,
+      "compositional/counting": 5,
+      "compositional/spatial": 5,
+      "compositional/temporal_negation": 5,
+      "dialogue_multilingual/caption_and_speech": 3,
+      "dialogue_multilingual/dialogue_cutoff": 3,
+      "dialogue_multilingual/dialogue_single_or_dual": 11,
+      "dialogue_multilingual/sung_lyrics": 3,
+      "quoted_ocr/quoted_ocr": 15,
+      "short_edge_case/edge_case": 5,
+      "short_edge_case/ultra_short": 10,
+      "subtext_reasoning/implicit_physics": 20
+    },
+    "dialogue_languages": {
+      "ar": 2,
+      "de": 2,
+      "en": 2,
+      "es": 2,
+      "fr": 2,
+      "it": 1,
+      "ja": 2,
+      "ko": 2,
+      "pt": 1,
+      "ru": 2,
+      "zh": 2
+    },
+    "control_token_hits": {
+      "</d>": 17,
+      "<d>": 17,
+      "<|caption_end|>": 3,
+      "<|caption_start|>": 3,
+      "<|cutoff|>": 3,
+      "<|lyrics_end|>": 3,
+      "<|lyrics_start|>": 3
+    },
+    "subtext_paired_count": 20
+  },
+  "total_unique_prompts": 2424,
+  "global_duplicates": 0
+}

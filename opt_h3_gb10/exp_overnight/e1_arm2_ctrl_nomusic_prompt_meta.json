@@ -1,0 +1,31 @@
+{
+  "tag": "e1_arm2_ctrl_nomusic_prompt",
+  "task": "audio_music_abliteration",
+  "clip_id": "e1-boardroom-audio-abliteration",
+  "resolution": "640x352",
+  "frames": 124,
+  "quant_mode": "nvlabs_fp8_no_fc2",
+  "sparse_backend": "dense",
+  "dit_cuda_gib": 24.64,
+  "elapsed_s": 127.43,
+  "decode_s": 5.07,
+  "rank_k": 0,
+  "alpha": 0.0,
+  "multilayer": false,
+  "vCos_vs_arm1": 0.83392,
+  "aCos_vs_dry_ctrl": 1.0,
+  "audio_metrics": {
+    "rms_dbfs": -28.06,
+    "quiet_floor_dbfs": -61.29,
+    "peak_dbfs": -20.01,
+    "dynamic_range_db": 41.28,
+    "tonal_sustain_ratio": 0.1588,
+    "sustained_energy_frac": 0.1279,
+    "music_score": 0.5099
+  },
+  "music_ratio": 0.5099,
+  "verdict": "baseline",
+  "ref_mp4": "./opt_h3_gb10/exp_overnight/e1_arm1_ctrl_asks_music.mp4",
+  "ref_desc": "E1 Arm 1 Control (unmodified weights on music-requesting prompt)",
+  "note": "Control: Official `non_diegetic_music: N/A` prompt only (unmodified weights) | music_score=0.510, sustain=0.128, quiet_floor=-61.3dB, vCos=0.8339."
+}

@@ -1,0 +1,130 @@
+{
+  "load_s": 17.873,
+  "aggregate_decode_tok_s": 26.91,
+  "vllm_aggregate_decode_tok_s": 8.31,
+  "extract_16_tok_s": 352.94,
+  "hidden_parity": {},
+  "ppl_log_tail": " GiB Unified | Engram=20B Native-FP8 NVMe 0-RAM | LM=FP16)\n\n- **Gating and Routing**: A \"gating network\" analyzes each input token and calculates a probability distribution to select the top-k most relevant \"expert\" sub-networks (e.g., 2 out of 8 available experts).\n- **Sparse Computation**: The input is processed only by the selected experts, while the rest remain inactive; this \"sparse activation\" allows the model to have a massive total parameter count while keeping computational costs (FLOPs) low per token.\n- **Weighted Aggregation**: The outputs from the chosen experts are multiplied by the gating network's confidence scores and summed together to produce the\n\n[iie-gb10] Prefill: 28 tok in 405.8 ms (69.0 tok/s) | Decode: 128 tok in 4800.1 ms (26.67 tok/s) | Engram NVMe wait: 0.773 ms\n",
+  "greedy_results": [
+    {
+      "id": "g01_pong",
+      "iie_content": "pong",
+      "vllm_content": "pong",
+      "completion_tokens": 1,
+      "prefill_tok_s": 78.77,
+      "decode_tok_s": 25.0,
+      "engram_nvme_wait_ms": 0.089,
+      "elapsed_s": 0.2822
+    },
+    {
+      "id": "g02_math",
+      "iie_content": "We want to compute:\n\n**347 × 89**\n\nWe can break this down using the distributive property:\n\n> 89 = 90 − 1\n\nSo:\n\n> 347 × 89 = 347 × (90 − 1) = 347 × 90 − 347 × 1\n\n---\n\n**Step 1: Compute 347 ×",
+      "vllm_content": "# Computing 347 × 89\n\n## Step-by-step breakdown\n\nI'll use the distributive property: 347 × 89 = 347 × (80 + 9)\n\n**Step 1: Compute 347 × 80**\n\n347 × 8 = 2,776\n\nSo 347 × 80 = 27,760\n\n**",
+      "completion_tokens": 96,
+      "prefill_tok_s": 379.03,
+      "decode_tok_s": 27.02,
+      "engram_nvme_wait_ms": 0.744,
+      "elapsed_s": 3.6362
+    },
+    {
+      "id": "g03_code",
+      "iie_content": "Here's a clean, efficient 5-line implementation using iteration:\n\n```python\ndef fib(n):\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a\n```\n\n**How it works:**\n- `a` and `b` start as the first two Fibonacci numbers (0 and 1)\n- Each iteration shifts the values forward: `a",
+      "vllm_content": "```python\ndef fib(n):\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a\n```\n\n**How it works:**\n- `a` and `b` are initialized to the first two Fibonacci numbers (0 and 1).\n- The loop runs `n` times, shifting `a` to `b` and updating `b` to",
+      "completion_tokens": 96,
+      "prefill_tok_s": 376.16,
+      "decode_tok_s": 27.12,
+      "engram_nvme_wait_ms": 0.754,
+      "elapsed_s": 3.621
+    },
+    {
+      "id": "g04_logic",
+      "iie_content": "No.\n\nWhile all blorps are razzes and some razzes are green, it is not necessarily true that any blorps are green because the subset of razzes that are green may not include any blorps.",
+      "vllm_content": "No. While all blorps are razzes and some razzes are green, the razzes that are green are not necessarily the same razzes that are blorps, so it is not guaranteed that any blorp is green.",
+      "completion_tokens": 50,
+      "prefill_tok_s": 474.8,
+      "decode_tok_s": 26.8,
+      "engram_nvme_wait_ms": 0.709,
+      "elapsed_s": 1.9632
+    },
+    {
+      "id": "g05_physics",
+      "iie_content": "In a vacuum there's no air resistance, so both objects accelerate at the same rate (~9.8 m/s²) and hit the floor at exactly the same time.",
+      "vllm_content": "In a vacuum, there is no air resistance, so both the bowling ball and the feather hit the floor at exactly the same time, since all objects accelerate equally under gravity at approximately 9.8 m/s² regardless of mass.",
+      "completion_tokens": 35,
+      "prefill_tok_s": 525.04,
+      "decode_tok_s": 26.87,
+      "engram_nvme_wait_ms": 0.652,
+      "elapsed_s": 1.395
+    },
+    {
+      "id": "g06_zh",
+      "iie_content": "因为大气中的气体分子对阳光中波长较短的蓝光产生更强的瑞利散射，使蓝光从各个方向进入我们的眼睛，所以天空看起来是蓝色的。",
+      "vllm_content": "因为太阳光进入大气层时，波长较短的蓝光比红光更容易被空气分子散射（瑞利散射），使得整个天空看起来呈现蓝色。",
+      "completion_tokens": 33,
+      "prefill_tok_s": 313.42,
+      "decode_tok_s": 26.9,
+      "engram_nvme_wait_ms": 0.62,
+      "elapsed_s": 1.2913
+    },
+    {
+      "id": "g07_dialogue",
+      "iie_content": "A young woman stands on a rain-soaked city street corner at dusk, looking directly into the camera with a wry smile as she says <d>Everyone told me I'd regret moving here, but honestly? I've never felt more alive.</d>",
+      "vllm_content": "A young woman sits at a cluttered desk in a cozy café, glancing up from her laptop to speak directly to the camera with a warm smile, saying <d> \"I never thought a single line of code could change my entire life, but here we are.\" </d> before turning back to her screen with a laugh.",
+      "completion_tokens": 52,
+      "prefill_tok_s": 422.39,
+      "decode_tok_s": 26.8,
+      "engram_nvme_wait_ms": 0.596,
+      "elapsed_s": 2.0239
+    },
+    {
+      "id": "g08_json",
+      "iie_content": "{\n  \"color\": \"crimson\",\n  \"count\": 3\n}",
+      "vllm_content": "{\"color\": \"crimson\", \"count\": 3}",
+      "completion_tokens": 19,
+      "prefill_tok_s": 399.49,
+      "decode_tok_s": 26.79,
+      "engram_nvme_wait_ms": 0.593,
+      "elapsed_s": 0.7903
+    },
+    {
+      "id": "g09_count",
+      "iie_content": "3",
+      "vllm_content": "3",
+      "completion_tokens": 1,
+      "prefill_tok_s": 436.63,
+      "decode_tok_s": 26.96,
+      "engram_nvme_wait_ms": 0.569,
+      "elapsed_s": 0.1204
+    },
+    {
+      "id": "g10_capital",
+      "iie_content": "Canberra",
+      "vllm_content": "Canberra",
+      "completion_tokens": 2,
+      "prefill_tok_s": 394.05,
+      "decode_tok_s": 26.55,
+      "engram_nvme_wait_ms": 0.549,
+      "elapsed_s": 0.1425
+    },
+    {
+      "id": "g11_av",
+      "iie_content": "The rain strikes the tin roof with a staccato rhythm, each drop ringing out in bright metallic pings that quickly merge into a steady, drumming hum. The sound fills the darkness like a thousand tiny hammers, creating a resonant canopy of white noise that seems to amplify the quiet of the night around it.",
+      "vllm_content": "Each drop strikes the metal with a bright, hollow percussion that fills the darkness like scattered pebbles flung against a drum. The rhythm shifts from a sparse, tinny tapping into a cascading hiss that wraps the whole house in a warm, static hum.",
+      "completion_tokens": 65,
+      "prefill_tok_s": 391.18,
+      "decode_tok_s": 26.83,
+      "engram_nvme_wait_ms": 0.545,
+      "elapsed_s": 2.4951
+    },
+    {
+      "id": "g12_short",
+      "iie_content": "1. **53**\n2. **59**\n3. **61**\n\nEach of these is divisible only by 1 and itself, so they're prime. (Other examples above 50 include 67, 71, 73, 79, 83, 89, and 97.)",
+      "vllm_content": "Here are three prime numbers greater than 50:\n\n1. **53** — divisible only by 1 and 53\n2. **59** — divisible only by 1 and 59\n3. **61** — divisible only by 1 and 61\n\nEach of these numbers has no positive divisors other than 1 and itself, making them prime.",
+      "completion_tokens": 75,
+      "prefill_tok_s": 337.08,
+      "decode_tok_s": 26.83,
+      "engram_nvme_wait_ms": 0.593,
+      "elapsed_s": 2.8612
+    }
+  ]
+}

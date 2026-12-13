@@ -1,0 +1,47 @@
+{
+  "num_prompts": 2424,
+  "num_non_token0_tokens": 231670,
+  "h50_mean_norm": 299.6590563834186,
+  "token0_sink_norm_mean": 15981.794921875,
+  "token0_sink_ratio": 53.333261856855195,
+  "token0_sink_cosine_consistency": 0.9999849200248718,
+  "ref_mean_norm": 163.58175609581403,
+  "special_tokens": {
+    "<d>": {
+      "token_id": 151669,
+      "count": 556,
+      "mean_norm": 268.6235696512459
+    },
+    "</d>": {
+      "token_id": 151670,
+      "count": 556,
+      "mean_norm": 273.3449399784382
+    },
+    "<|cutoff|>": {
+      "token_id": 151671,
+      "count": 92,
+      "mean_norm": 273.5632418870897
+    },
+    "<|lyrics_start|>": {
+      "token_id": 151672,
+      "count": 91,
+      "mean_norm": 287.2368167916421
+    },
+    "<|lyrics_end|>": {
+      "token_id": 151673,
+      "count": 91,
+      "mean_norm": 268.9083146298869
+    },
+    "<|caption_start|>": {
+      "token_id": 151674,
+      "count": 97,
+      "mean_norm": 268.4571690183932
+    },
+    "<|caption_end|>": {
+      "token_id": 151675,
+      "count": 97,
+      "mean_norm": 252.97314577064978
+    }
+  },
+  "elapsed_sec": 1207.11
+}

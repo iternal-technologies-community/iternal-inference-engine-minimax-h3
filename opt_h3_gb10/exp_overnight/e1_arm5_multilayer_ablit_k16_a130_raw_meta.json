@@ -1,0 +1,31 @@
+{
+  "tag": "e1_arm5_multilayer_ablit_k16_a130_raw",
+  "task": "audio_music_abliteration",
+  "clip_id": "e1-boardroom-audio-abliteration",
+  "resolution": "640x352",
+  "frames": 124,
+  "quant_mode": "nvlabs_fp8_no_fc2",
+  "sparse_backend": "dense",
+  "dit_cuda_gib": 24.64,
+  "elapsed_s": 128.12,
+  "decode_s": 5.04,
+  "rank_k": 16,
+  "alpha": 1.3,
+  "multilayer": true,
+  "vCos_vs_arm1": 0.68643,
+  "aCos_vs_dry_ctrl": 0.71022,
+  "audio_metrics": {
+    "rms_dbfs": -36.04,
+    "quiet_floor_dbfs": -70.54,
+    "peak_dbfs": -28.4,
+    "dynamic_range_db": 42.13,
+    "tonal_sustain_ratio": 0.1118,
+    "sustained_energy_frac": 0.1052,
+    "music_score": 0.4445
+  },
+  "music_ratio": 0.4445,
+  "verdict": "pass",
+  "ref_mp4": "./opt_h3_gb10/exp_overnight/e1_arm1_ctrl_asks_music.mp4",
+  "ref_desc": "E1 Arm 1 Control (unmodified weights on music-requesting prompt)",
+  "note": "Multi-layer audio-stream abliteration (k=16, a=1.3) on raw prompt with NO `non_diegetic_music` tag | music_score=0.445, sustain=0.105, quiet_floor=-70.5dB, vCos=0.6864."
+}

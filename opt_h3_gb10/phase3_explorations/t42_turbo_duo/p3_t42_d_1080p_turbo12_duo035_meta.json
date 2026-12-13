@@ -1,0 +1,39 @@
+{
+  "tag": "p3_t42_d_1080p_turbo12_duo035",
+  "track": "4.2_turbo_duo_sweep",
+  "timestamp_utc": "2026-12-11T15:18:18.285567+00:00",
+  "clip_id": "gold-04-boardroom-strategy-multicut-6s",
+  "resolution": "1920x1088",
+  "frames": 90,
+  "steps": 13,
+  "quant_mode": "nvlabs_fp8_no_fc2",
+  "sparse_backend": "sol_attn",
+  "dit_cuda_gib": 24.82,
+  "load_s": 30.12,
+  "duo_strength": 0.35,
+  "loras": "minimax_h3_turbo_v4_step600_ema.safetensors@1.0 + h3-realism-people-t2v-i2v-r2v.safetensors@0.35 + cinemagrade_style_h3_ep50.safetensors@0.35",
+  "e1_abliteration": "k=8,a=1.0",
+  "arri_grade_v2": true,
+  "elapsed_s": 695.61,
+  "computed_steps": 12,
+  "decode_s": 27.24,
+  "arri_s": 21.77,
+  "total_s": 744.62,
+  "grade_metrics": {
+    "laplacian_energy": 148.54,
+    "checkerboard_nyquist_energy": 4.87,
+    "shadow_clip_pct": 0.0,
+    "highlight_clip_pct": 0.0,
+    "luma_std": 55.71,
+    "edge_halo_overshoot": 6.1507
+  },
+  "audio_metrics": {
+    "rms_dbfs": -25.55,
+    "quiet_floor_dbfs": -60.72,
+    "dynamic_range_db": 41.69,
+    "tonal_sustain_ratio": 0.1033,
+    "sustained_energy_frac": 0.1273,
+    "music_score": 0.4484
+  },
+  "note": "12-step Turbo-v4@1.0 + Duo@0.35/0.35 (pre-quant FP8) + E1 + ARRI v2 @ 1920x1088 (90f) | denoise=695.61s (11.59m) + dec=27.24s + arri=21.77s | Lap=148.54 Halo=6.1507 | music_score=0.4484 floor=-60.72dBFS"
+}

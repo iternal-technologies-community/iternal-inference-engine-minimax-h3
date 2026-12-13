@@ -1,0 +1,26 @@
+{
+  "tag": "e4_arm8_turbo_v4_12step_exact",
+  "task": "lora_opensource_eval",
+  "clip_id": "gold-04-boardroom-strategy-multicut-6s",
+  "resolution": "1280x704",
+  "frames": 90,
+  "quant_mode": "bf16_folded_adaln",
+  "sparse_backend": "sol_attn",
+  "dit_cuda_gib": 37.94,
+  "elapsed_s": 247.25,
+  "computed_steps": 12,
+  "decode_s": 11.78,
+  "grade_metrics": {
+    "laplacian_energy": 221.83,
+    "checkerboard_nyquist_energy": 5.74,
+    "shadow_clip_pct": 2.806,
+    "highlight_clip_pct": 0.1,
+    "luma_std": 62.08,
+    "psnr_vs_base_db": 20.6,
+    "ssim_vs_base": 0.79141
+  },
+  "verdict": "pass",
+  "ref_mp4": "./opt_h3_gb10/exp_overnight/e4_arm1_base_bf16_720p.mp4",
+  "ref_desc": "E4 Arm 1 Pure BF16 Base-H3 Reference (no LoRA, 720p)",
+  "note": "larryvrh/MiniMax-H3-Turbo-v4 (12 steps exact, 100% AdaLN+SwiGLU parity!) | 247.25s (12 NFEs) | Lap=221.83 Nyq=5.74 Clip=2.806%/0.1% | SSIM=0.79141."
+}

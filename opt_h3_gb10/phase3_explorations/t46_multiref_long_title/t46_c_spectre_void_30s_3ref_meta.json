@@ -1,0 +1,46 @@
+{
+  "tag": "t46_c_spectre_void_30s_3ref",
+  "desc": "30.00s (720f) 8-Shot Full 30-Second Single-GB10 Stress Test + E1(1.25) Zero-Music OpenVDN",
+  "status": "ok",
+  "timestamp_utc": "2026-12-11T21:05:40.008090+00:00",
+  "resolution": "1344x768",
+  "frames": 736,
+  "duration_s": 30.67,
+  "num_refs": 3,
+  "nfe_steps": 8,
+  "e1_abliteration": {
+    "k": 8,
+    "alpha": 1.25
+  },
+  "denoise_s": 2498.27,
+  "s_per_nfe": 312.28,
+  "step_seconds": [
+    323.67,
+    316.97,
+    309.59,
+    309.55,
+    309.65,
+    309.64,
+    309.64,
+    309.54
+  ],
+  "decode_s": 497.51,
+  "arri_s": 85.53,
+  "wall_total_s": 3498.92,
+  "min_per_video_sec": 1.36,
+  "peak_dit_cuda_gib": 110.07,
+  "peak_total_cuda_gib": 110.07,
+  "audio_gap_audit": {
+    "overall_rms_dbfs": -29.98,
+    "speech_peak_dbfs": -27.19,
+    "gap_floor_dbfs": -53.83,
+    "gap_p90_dbfs": -43.31,
+    "speech_to_gap_snr_db": 26.64,
+    "gap_spectral_flatness": 0.6305,
+    "gap_tonal_persistence": 0.00256,
+    "max_sustained_harmonic_ridges": 7.0,
+    "gap_music_leakage_score": 0.0989,
+    "verdict": "TRACE_TONAL"
+  },
+  "graded_mp4": "./opt_h3_gb10/phase3_explorations/t46_multiref_long_title/t46_c_spectre_void_30s_3ref_arri.mp4"
+}

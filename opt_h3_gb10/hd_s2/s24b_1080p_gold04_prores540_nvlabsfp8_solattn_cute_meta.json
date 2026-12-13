@@ -1,0 +1,22 @@
+{
+  "tag": "s24b_1080p_gold04_prores540_nvlabsfp8_solattn_cute",
+  "task": "s24_1080p_prores",
+  "clip_id": "gold-04-boardroom-strategy-multicut-6s",
+  "resolution": "1920x1088",
+  "frames": 90,
+  "quant_mode": "nvlabs_fp8_no_fc2",
+  "dit_cuda_gib": 24.61,
+  "decode_s": 70.53,
+  "mode": "prores_540p_to_1080p",
+  "switch_step": 30,
+  "sigma_lr_switch": 0.7917,
+  "sigma_hr_switch": 0.8837,
+  "s1_540p_s": 185.16,
+  "s1_computed": 15,
+  "s1_skipped": 15,
+  "s2_1080p_s": 797.5,
+  "s2_computed": 14,
+  "s2_skipped": 5,
+  "losa_mean_density": 1.0,
+  "elapsed_s": 982.83
+}

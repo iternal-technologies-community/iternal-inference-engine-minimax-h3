@@ -1,0 +1,17 @@
+{
+  "tag": "s23b_1080p_gold04_mxfp8_geoshrink24_losa35",
+  "task": "s23_1080p_losa",
+  "clip_id": "gold-04-boardroom-strategy-multicut-6s",
+  "resolution": "1920x1088",
+  "frames": 90,
+  "quant_mode": "mxfp8_qkv_fcin",
+  "dit_cuda_gib": 26.67,
+  "decode_s": 71.37,
+  "mode": "geoshrink_post",
+  "elapsed_s": 1781.9,
+  "steps": 50,
+  "computed_steps": 24,
+  "skipped_steps": 25,
+  "sec_per_computed_step": 74.246,
+  "losa_mean_density": 0.412
+}

@@ -1,0 +1,108 @@
+{
+  "track": "4.4_distant_face_and_hero_text",
+  "timestamp_utc": "2026-12-11T16:27:19.378663+00:00",
+  "source_video": "./opt_h3_gb10/exp_overnight/e7_arm4_ultimate_1080p_cinema_nomusic_arri_grade.mp4",
+  "reference_still": "./data/gold_stills/gold-04-boardroom-strategy-multicut-6s.png",
+  "output_video": "./opt_h3_gb10/phase3_explorations/t44_face_text_lab/p3_t44_clip01_text_and_face_refined_1080p.mp4",
+  "resolution": "1920x1088",
+  "frames": 90,
+  "detected_shot_cuts": [
+    48,
+    84
+  ],
+  "shot2_cut_frame": 48,
+  "shot3_cut_frame": 84,
+  "shot1_text_locked_frames": 48,
+  "shot2_text_locked_frames": 36,
+  "shot3_bleed_mae": 0.0,
+  "elapsed_cpu_s": 53.7,
+  "hero_text_metrics": {
+    "shot1_raw_lap_var": 444.8,
+    "shot1_locked_lap_var": 279.0,
+    "shot1_ref_lap_var": 502.2,
+    "shot1_raw_l1_vs_ref": 56.14,
+    "shot1_locked_l1_vs_ref": 56.03
+  },
+  "distant_face_metrics": [
+    {
+      "actor": "Bg-1 Dark-Haired Exec (78px)",
+      "bbox_px": [
+        816,
+        255,
+        950,
+        408
+      ],
+      "face_width_px": 134,
+      "raw_l1_vs_anchor": 3.68,
+      "dof_refined_l1_vs_anchor": 3.47,
+      "identity_error_reduction_pct": 5.8,
+      "naive_sharpen_lap_var": 122.0,
+      "dof_refined_lap_var": 16.8
+    },
+    {
+      "actor": "Bg-2 Center Bearded Exec (72px)",
+      "bbox_px": [
+        969,
+        293,
+        1094,
+        429
+      ],
+      "face_width_px": 125,
+      "raw_l1_vs_anchor": 3.29,
+      "dof_refined_l1_vs_anchor": 2.93,
+      "identity_error_reduction_pct": 10.8,
+      "naive_sharpen_lap_var": 138.8,
+      "dof_refined_lap_var": 18.9
+    },
+    {
+      "actor": "Bg-3 Right Bearded Exec (86px)",
+      "bbox_px": [
+        1449,
+        233,
+        1593,
+        397
+      ],
+      "face_width_px": 144,
+      "raw_l1_vs_anchor": 5.99,
+      "dof_refined_l1_vs_anchor": 5.83,
+      "identity_error_reduction_pct": 2.6,
+      "naive_sharpen_lap_var": 95.4,
+      "dof_refined_lap_var": 13.4
+    },
+    {
+      "actor": "Bg-4 Silver-Haired Exec (92px)",
+      "bbox_px": [
+        1635,
+        190,
+        1795,
+        375
+      ],
+      "face_width_px": 160,
+      "raw_l1_vs_anchor": 9.15,
+      "dof_refined_l1_vs_anchor": 8.25,
+      "identity_error_reduction_pct": 9.8,
+      "naive_sharpen_lap_var": 113.0,
+      "dof_refined_lap_var": 15.3
+    },
+    {
+      "actor": "Bg-5 Blonde Exec (104px)",
+      "bbox_px": [
+        1776,
+        152,
+        1916,
+        364
+      ],
+      "face_width_px": 140,
+      "raw_l1_vs_anchor": 5.45,
+      "dof_refined_l1_vs_anchor": 5.18,
+      "identity_error_reduction_pct": 4.9,
+      "naive_sharpen_lap_var": 110.9,
+      "dof_refined_lap_var": 15.0
+    }
+  ],
+  "visual_strips": {
+    "binder_shot1": "./opt_h3_gb10/phase3_explorations/t44_face_text_lab/p3_t44_binder_shot1_zoom_compare.png",
+    "binder_shot2": "./opt_h3_gb10/phase3_explorations/t44_face_text_lab/p3_t44_binder_shot2_zoom_compare.png",
+    "distant_faces": "./opt_h3_gb10/phase3_explorations/t44_face_text_lab/p3_t44_distant_faces_zoom_compare.png"
+  }
+}

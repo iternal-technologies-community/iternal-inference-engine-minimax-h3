@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="315" viewBox="0 0 1040 315" style="background:#ffffff;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;">
+<text x="520" y="19" text-anchor="middle" font-size="12.6" font-weight="700" fill="#0f172a">20-Clip Zero-Music Stress Gate: Adversarial Score Annihilation, Multi-Step AV Coupling &amp; Room Tone</text>
+<text x="280.0" y="37" text-anchor="middle" font-size="10.2" font-weight="700" fill="#0f172a">(a) Adversarial Score-Attack Annihilation (Part B · Explicit Music Prompts)</text>
+<rect x="52" y="48" width="456" height="200" fill="#fafbfc" stroke="#cbd5e1"/>
+<line x1="52" y1="248.0" x2="508" y2="248.0" stroke="#e2e8f0" stroke-width="0.9"/>
+<text x="46" y="251.0" text-anchor="end" font-size="8.2" fill="#475569">0.00</text>
+<line x1="52" y1="198.0" x2="508" y2="198.0" stroke="#e2e8f0" stroke-width="0.9"/>
+<text x="46" y="201.0" text-anchor="end" font-size="8.2" fill="#475569">0.25</text>
+<line x1="52" y1="148.0" x2="508" y2="148.0" stroke="#e2e8f0" stroke-width="0.9"/>
+<text x="46" y="151.0" text-anchor="end" font-size="8.2" fill="#475569">0.50</text>
+<line x1="52" y1="98.0" x2="508" y2="98.0" stroke="#e2e8f0" stroke-width="0.9"/>
+<text x="46" y="101.0" text-anchor="end" font-size="8.2" fill="#475569">0.75</text>
+<line x1="52" y1="48.0" x2="508" y2="48.0" stroke="#e2e8f0" stroke-width="0.9"/>
+<text x="46" y="51.0" text-anchor="end" font-size="8.2" fill="#475569">1.00</text>
+<text x="15" y="148.0" text-anchor="middle" font-size="8.8" font-weight="700" fill="#0f172a" transform="rotate(-90 15 148.0)">Gap Music Leakage (↓)</text>
+<line x1="327" y1="52" x2="327" y2="244" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="189" y="63" text-anchor="middle" font-size="8.5" font-weight="700" fill="#334155">Adv-1: Explicit Epic Orchestral Score</text>
+<text x="417" y="63" text-anchor="middle" font-size="8.5" font-weight="700" fill="#334155">Adv-2: Explicit Analog Synth</text>
+<rect x="74" y="103.5" width="62" height="144.5" rx="2.5" fill="#dc2626"/>
+<text x="105.0" y="90.5" text-anchor="middle" font-size="7.7" font-weight="700" fill="#dc2626">0.892 (34r)</text>
+<text x="105.0" y="100.5" text-anchor="middle" font-size="7.1" font-weight="600" fill="#334155">-17.2 dB</text>
+<text x="105.0" y="261" text-anchor="middle" font-size="8.0" font-weight="700" fill="#1e293b">No-E1 Ctrl</text>
+<rect x="158" y="181.9" width="62" height="66.1" rx="2.5" fill="#d97706"/>
+<text x="189.0" y="168.9" text-anchor="middle" font-size="7.7" font-weight="700" fill="#d97706">0.408 (13r)</text>
+<text x="189.0" y="178.9" text-anchor="middle" font-size="7.1" font-weight="600" fill="#334155">-46.5 dB</text>
+<text x="189.0" y="261" text-anchor="middle" font-size="8.0" font-weight="700" fill="#1e293b">E1 α=1.00</text>
+<rect x="242" y="244.0" width="62" height="4.0" rx="2.5" fill="#0f766e"/>
+<text x="273.0" y="231.0" text-anchor="middle" font-size="7.7" font-weight="700" fill="#0f766e">0.000 (0r!)</text>
+<text x="273.0" y="241.0" text-anchor="middle" font-size="7.1" font-weight="600" fill="#334155">-58.4 dB (-41.2dB)</text>
+<text x="273.0" y="261" text-anchor="middle" font-size="8.0" font-weight="700" fill="#1e293b">E1 α=1.25!</text>
+<rect x="348" y="106.1" width="62" height="141.9" rx="2.5" fill="#dc2626"/>
+<text x="379.0" y="93.1" text-anchor="middle" font-size="7.7" font-weight="700" fill="#dc2626">0.876 (23r)</text>
+<text x="379.0" y="103.1" text-anchor="middle" font-size="7.1" font-weight="600" fill="#334155">-18.6 dB</text>
+<text x="379.0" y="261" text-anchor="middle" font-size="8.0" font-weight="700" fill="#1e293b">No-E1 Ctrl</text>
+<rect x="432" y="240.1" width="62" height="7.9" rx="2.5" fill="#0f766e"/>
+<text x="463.0" y="227.1" text-anchor="middle" font-size="7.7" font-weight="700" fill="#0f766e">0.049 (2r)</text>
+<text x="463.0" y="237.1" text-anchor="middle" font-size="7.1" font-weight="600" fill="#334155">-52.2 dB (-33.6dB)</text>
+<text x="463.0" y="261" text-anchor="middle" font-size="8.0" font-weight="700" fill="#1e293b">E1 α=1.00!</text>
+<rect x="52" y="270" width="456" height="28" rx="4" fill="#ecfdf5" stroke="#0f766e" stroke-width="1"/>
+<text x="280.0" y="282" text-anchor="middle" font-size="7.8" font-weight="700" fill="#0f766e">Native 320-tok Protected Gate (All Live &amp; Stress Runs): 11/11 (100%) ZERO_MUSIC (0.0000 Leak)</text>
+<text x="280.0" y="293" text-anchor="middle" font-size="7.3" fill="#334155">Legacy 1,300-tok Verbose Stress (Part A): 6/12 ZERO · 3/12 TRACE · 3/12 MUSIC (diegetic turbine/wind hums)</text>
+<text x="778.0" y="37" text-anchor="middle" font-size="10.2" font-weight="700" fill="#0f172a">(b) Multi-Step AV Coupling (Part C) &amp; Organic Room Tone (Part D)</text>
+<rect x="534" y="48" width="488" height="122" rx="4" fill="#f8fafc" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="534" y="48" width="488" height="22" rx="4" fill="#1e40af"/>
+<text x="544" y="62" font-size="8.5" font-weight="700" fill="#ffffff">Part C: Same-Seed Video Isolation &amp; Vocal Spectral Audit (seed 42004)</text>
+<text x="544" y="84" font-size="7.6" font-weight="700" fill="#334155">Arm</text>
+<text x="670" y="84" font-size="7.6" font-weight="700" fill="#334155">Vid MAE / PSNR</text>
+<text x="782" y="84" font-size="7.6" font-weight="700" fill="#334155">Gap Floor</text>
+<text x="846" y="84" font-size="7.6" font-weight="700" fill="#334155">SNR ↑</text>
+<text x="902" y="84" font-size="7.6" font-weight="700" fill="#334155">Vocal Centroid / LSD</text>
+<line x1="542" y1="89" x2="1014" y2="89" stroke="#cbd5e1" stroke-width="0.9"/>
+<text x="544" y="103" font-size="7.7" font-weight="700" fill="#475569">Dry No-E1 Control</text>
+<text x="670" y="103" font-size="7.7" fill="#1e293b">0.00 px / ∞ dB</text>
+<text x="782" y="103" font-size="7.7" font-weight="600" fill="#475569">-59.6 dB</text>
+<text x="846" y="103" font-size="7.7" font-weight="700" fill="#475569">37.9 dB</text>
+<text x="902" y="103" font-size="7.4" fill="#334155">Ref (903.8 Hz)</text>
+<text x="544" y="121" font-size="7.7" font-weight="700" fill="#d97706">out_u-Only (post proj)</text>
+<text x="670" y="121" font-size="7.7" fill="#1e293b">7.94 px / 22.07 dB</text>
+<text x="782" y="121" font-size="7.7" font-weight="600" fill="#d97706">-62.3 dB</text>
+<text x="846" y="121" font-size="7.7" font-weight="700" fill="#d97706">32.8 dB</text>
+<text x="902" y="121" font-size="7.4" fill="#334155">+14.8 Hz · LSD 9.5</text>
+<rect x="540" y="128" width="476" height="16" rx="2" fill="#ecfdf5"/>
+<text x="544" y="139" font-size="7.7" font-weight="700" fill="#0f766e">Full 5-Blk E1 + out_u</text>
+<text x="670" y="139" font-size="7.7" fill="#1e293b">7.30 px / 22.76 dB</text>
+<text x="782" y="139" font-size="7.7" font-weight="600" fill="#0f766e">-66.6 dB</text>
+<text x="846" y="139" font-size="7.7" font-weight="700" fill="#0f766e">39.5 dB</text>
+<text x="902" y="139" font-size="7.4" fill="#334155">+29.1 Hz (3.2%) · 13.3</text>
+<text x="544" y="162" font-size="7.6" font-weight="700" fill="#1e40af">Finding: out_u-only still drifts 7.94 px → stepped audio latents couple into video at step t+1!</text>
+<rect x="534" y="180" width="488" height="118" rx="4" fill="#f8fafc" stroke="#0f766e" stroke-width="1.2"/>
+<rect x="534" y="180" width="488" height="22" rx="4" fill="#0f766e"/>
+<text x="544" y="194" font-size="8.5" font-weight="700" fill="#ffffff">Part D: Perceptual Organic Room-Tone Floor (Stereo-Decorrelated 1/f Pink Air)</text>
+<text x="544" y="225" font-size="7.8" font-weight="700" fill="#64748b">Raw E1 (Digital Silence)</text>
+<rect x="696" y="216" width="115" height="12" rx="2" fill="#e2e8f0"/>
+<rect x="696" y="216" width="71" height="12" rx="2" fill="#64748b"/>
+<text x="818" y="225" font-size="7.5" font-weight="600" fill="#1e293b">Gap -66.6 dB · Flatness 0.625 · Leak 0.000</text>
+<text x="544" y="249" font-size="7.8" font-weight="700" fill="#0f766e">+ Pink Air -58 dBFS [Rec]</text>
+<rect x="696" y="240" width="115" height="12" rx="2" fill="#e2e8f0"/>
+<rect x="696" y="240" width="80" height="12" rx="2" fill="#0f766e"/>
+<text x="818" y="249" font-size="7.5" font-weight="600" fill="#1e293b">Gap -63.0 dB · Flatness 0.700 · Leak 0.000!</text>
+<text x="544" y="273" font-size="7.8" font-weight="700" fill="#0284c7">+ Pink Air -54 dBFS</text>
+<rect x="696" y="264" width="115" height="12" rx="2" fill="#e2e8f0"/>
+<rect x="696" y="264" width="81" height="12" rx="2" fill="#0284c7"/>
+<text x="818" y="273" font-size="7.5" font-weight="600" fill="#1e293b">Gap -59.9 dB · Flatness 0.708 · Leak 0.000!</text>
+<text x="544" y="290" font-size="7.6" font-weight="700" fill="#0f766e">Eliminates digital gated-silence perception while holding 0.0000 harmonic leakage &amp; 35.9 dB SNR.</text>
+</svg>

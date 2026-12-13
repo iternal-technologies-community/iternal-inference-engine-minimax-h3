@@ -1,0 +1,27 @@
+{
+  "tag": "e3f_gold04_1080p_h3native_320tok_nomusic",
+  "task": "prompt_direct_h3_native",
+  "clip_id": "gold-04-boardroom-strategy-multicut-6s",
+  "resolution": "1920x1088",
+  "frames": 90,
+  "quant_mode": "nvlabs_fp8_no_fc2",
+  "sparse_backend": "sol_attn",
+  "dit_cuda_gib": 24.64,
+  "elapsed_s": 1364.19,
+  "encode_s": 2.053,
+  "decode_s": 63.03,
+  "prompt_chars": 1413,
+  "prompt_words": 218,
+  "audio_metrics": {
+    "rms_dbfs": -18.15,
+    "quiet_floor_dbfs": -55.75,
+    "dynamic_range_db": 44.12,
+    "spectral_flatness": 0.4659,
+    "tonal_sustain_ratio": 0.0925,
+    "sustained_energy_frac": 0.0278,
+    "music_score": 0.2937
+  },
+  "music_ratio": 0.2937,
+  "verdict": "pass",
+  "note": "Direct H3-Native Prompt E3: 1413 chars (~353 tok), encode=2.053s, denoise=1364.19s | Audio music_score=0.294, sustained_frac=0.028, quiet_floor=-55.8 dBFS."
+}

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="308" viewBox="0 0 1040 308" style="background:#ffffff;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;">
+<text x="520" y="18" text-anchor="middle" font-size="12.6" font-weight="700" fill="#0f172a">Iternal Inference Engine Bare-Metal sm_121 Prototype (iie-h3-c): Per-Operator Profile &amp; Warm 1080p Audit</text>
+<text x="279.0" y="39" text-anchor="middle" font-size="10.4" font-weight="700" fill="#0f172a">(a) Measured Non-Attention Block Breakdown (ms / layer)</text>
+<rect x="62" y="54" width="434" height="198" fill="#fafbfc" stroke="#cbd5e1"/>
+<line x1="62" y1="252.0" x2="496" y2="252.0" stroke="#e2e8f0" stroke-width="0.9"/>
+<text x="56" y="255.0" text-anchor="end" font-size="8.4" fill="#475569">0</text>
+<line x1="62" y1="220.1" x2="496" y2="220.1" stroke="#e2e8f0" stroke-width="0.9"/>
+<text x="56" y="223.1" text-anchor="end" font-size="8.4" fill="#475569">50</text>
+<line x1="62" y1="188.1" x2="496" y2="188.1" stroke="#e2e8f0" stroke-width="0.9"/>
+<text x="56" y="191.1" text-anchor="end" font-size="8.4" fill="#475569">100</text>
+<line x1="62" y1="156.2" x2="496" y2="156.2" stroke="#e2e8f0" stroke-width="0.9"/>
+<text x="56" y="159.2" text-anchor="end" font-size="8.4" fill="#475569">150</text>
+<line x1="62" y1="124.3" x2="496" y2="124.3" stroke="#e2e8f0" stroke-width="0.9"/>
+<text x="56" y="127.3" text-anchor="end" font-size="8.4" fill="#475569">200</text>
+<line x1="62" y1="92.3" x2="496" y2="92.3" stroke="#e2e8f0" stroke-width="0.9"/>
+<text x="56" y="95.3" text-anchor="end" font-size="8.4" fill="#475569">250</text>
+<line x1="62" y1="60.4" x2="496" y2="60.4" stroke="#e2e8f0" stroke-width="0.9"/>
+<text x="56" y="63.4" text-anchor="end" font-size="8.4" fill="#475569">300</text>
+<text x="24" y="153.0" text-anchor="middle" font-size="9.2" font-weight="600" fill="#0f172a" transform="rotate(-90 24 153.0)">Latency (ms / layer)</text>
+<rect x="110.5" y="244.1" width="80" height="7.9" fill="#1d4ed8" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="110.5" y="237.0" width="80" height="7.1" fill="#0f766e" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="110.5" y="231.7" width="80" height="5.2" fill="#0284c7" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="110.5" y="229.9" width="80" height="1.8" fill="#f59e0b" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="110.5" y="228.1" width="80" height="1.8" fill="#6366f1" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="110.5" y="225.5" width="80" height="2.6" fill="#94a3b8" stroke="#ffffff" stroke-width="0.6"/>
+<text x="150.5" y="221.5" text-anchor="middle" font-size="8.4" font-weight="700" fill="#0f172a">41.49 ms</text>
+<text x="150.5" y="264.0" text-anchor="middle" font-size="8.0" font-weight="600" fill="#1e293b">640×352 5s</text>
+<text x="150.5" y="273.5" text-anchor="middle" font-size="8.0" font-weight="600" fill="#1e293b">(S=7,680)</text>
+<rect x="239.0" y="223.6" width="80" height="28.4" fill="#1d4ed8" stroke="#ffffff" stroke-width="0.6"/>
+<text x="279.0" y="240.8" text-anchor="middle" font-size="7.5" font-weight="700" fill="#ffffff">44.5</text>
+<rect x="239.0" y="198.6" width="80" height="25.0" fill="#0f766e" stroke="#ffffff" stroke-width="0.6"/>
+<text x="279.0" y="214.1" text-anchor="middle" font-size="7.5" font-weight="700" fill="#ffffff">39.1</text>
+<rect x="239.0" y="179.8" width="80" height="18.8" fill="#0284c7" stroke="#ffffff" stroke-width="0.6"/>
+<text x="279.0" y="192.2" text-anchor="middle" font-size="7.5" font-weight="700" fill="#ffffff">29.4</text>
+<rect x="239.0" y="173.4" width="80" height="6.4" fill="#f59e0b" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="239.0" y="167.1" width="80" height="6.3" fill="#6366f1" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="239.0" y="156.2" width="80" height="10.9" fill="#94a3b8" stroke="#ffffff" stroke-width="0.6"/>
+<text x="279.0" y="152.2" text-anchor="middle" font-size="8.4" font-weight="700" fill="#0f172a">149.96 ms</text>
+<text x="279.0" y="264.0" text-anchor="middle" font-size="8.0" font-weight="600" fill="#1e293b">720p 5s</text>
+<text x="279.0" y="273.5" text-anchor="middle" font-size="8.0" font-weight="600" fill="#1e293b">(S=28,000)</text>
+<rect x="367.5" y="200.4" width="80" height="51.6" fill="#1d4ed8" stroke="#ffffff" stroke-width="0.6"/>
+<text x="407.5" y="229.2" text-anchor="middle" font-size="7.5" font-weight="700" fill="#ffffff">80.8</text>
+<rect x="367.5" y="155.5" width="80" height="44.9" fill="#0f766e" stroke="#ffffff" stroke-width="0.6"/>
+<text x="407.5" y="180.9" text-anchor="middle" font-size="7.5" font-weight="700" fill="#ffffff">70.3</text>
+<rect x="367.5" y="121.6" width="80" height="33.9" fill="#0284c7" stroke="#ffffff" stroke-width="0.6"/>
+<text x="407.5" y="141.5" text-anchor="middle" font-size="7.5" font-weight="700" fill="#ffffff">53.0</text>
+<rect x="367.5" y="110.0" width="80" height="11.6" fill="#f59e0b" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="367.5" y="98.8" width="80" height="11.2" fill="#6366f1" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="367.5" y="76.5" width="80" height="22.3" fill="#94a3b8" stroke="#ffffff" stroke-width="0.6"/>
+<text x="407.5" y="90.6" text-anchor="middle" font-size="7.5" font-weight="700" fill="#ffffff">34.9</text>
+<text x="407.5" y="72.5" text-anchor="middle" font-size="8.4" font-weight="700" fill="#0f172a">274.79 ms</text>
+<text x="407.5" y="264.0" text-anchor="middle" font-size="8.0" font-weight="600" fill="#1e293b">1080p</text>
+<text x="407.5" y="273.5" text-anchor="middle" font-size="8.0" font-weight="600" fill="#1e293b">(S=50,688)</text>
+<rect x="70" y="60" width="146" height="80" rx="3" fill="#ffffff" fill-opacity="0.93" stroke="#cbd5e1" stroke-width="0.8"/>
+<rect x="76" y="65.0" width="9" height="7.5" fill="#1d4ed8"/>
+<text x="89" y="71.5" font-size="7.4" fill="#1e293b">FC2 BF16 (96.6 TF)</text>
+<rect x="76" y="77.0" width="9" height="7.5" fill="#0f766e"/>
+<text x="89" y="83.5" font-size="7.4" fill="#1e293b">FC1 FP8 (222.2 TF)</text>
+<rect x="76" y="89.0" width="9" height="7.5" fill="#0284c7"/>
+<text x="89" y="95.5" font-size="7.4" fill="#1e293b">QKV FP8 (221.0 TF)</text>
+<rect x="76" y="101.0" width="9" height="7.5" fill="#f59e0b"/>
+<text x="89" y="107.5" font-size="7.4" fill="#1e293b">Fused SwiGLU (18.1ms)</text>
+<rect x="76" y="113.0" width="9" height="7.5" fill="#6366f1"/>
+<text x="89" y="119.5" font-size="7.4" fill="#1e293b">Out Proj FP8 (17.6ms)</text>
+<rect x="76" y="125.0" width="9" height="7.5" fill="#94a3b8"/>
+<text x="89" y="131.5" font-size="7.4" fill="#1e293b">Norm+AdaLN+Res</text>
+<text x="782.0" y="39" text-anchor="middle" font-size="10.4" font-weight="700" fill="#0f172a">(b) Audited 1080p Warm Budget &amp; #1 Kernel ROI (FC1+SwiGLU)</text>
+<rect x="542" y="54" width="480" height="198" fill="#fafbfc" stroke="#cbd5e1"/>
+<text x="672" y="76.0" text-anchor="end" font-size="7.8" font-weight="600" fill="#1e293b">Compiled PyTorch S2-6b</text>
+<rect x="678" y="65.0" width="218.4" height="16" rx="2" fill="#475569"/>
+<text x="901.4" y="76.0" font-size="7.4" font-weight="700" fill="#475569">23.40m (Measured 90f)</text>
+<text x="672" y="101.5" text-anchor="end" font-size="7.8" font-weight="600" fill="#1e293b">iie-h3-c Real 90f (Audited)</text>
+<rect x="678" y="90.5" width="130.7" height="16" rx="2" fill="#0f766e"/>
+<rect x="808.7" y="90.5" width="42.0" height="16" rx="2" fill="#0f766e" fill-opacity="0.35" stroke="#0f766e" stroke-width="1"/>
+<text x="855.7" y="101.5" font-size="7.4" font-weight="700" fill="#0f766e">14.0–18.5m (1.3–1.65× PT)</text>
+<text x="672" y="127.0" text-anchor="end" font-size="7.8" font-weight="600" fill="#1e293b">iie-h3-c @ S=50,688</text>
+<rect x="678" y="116.0" width="110.1" height="16" rx="2" fill="#0284c7"/>
+<rect x="788.1" y="116.0" width="32.7" height="16" rx="2" fill="#0284c7" fill-opacity="0.35" stroke="#0284c7" stroke-width="1"/>
+<text x="825.8" y="127.0" font-size="7.4" font-weight="700" fill="#0284c7">11.8–15.3m (incl. dense+δ)</text>
+<text x="672" y="152.5" text-anchor="end" font-size="7.8" font-weight="600" fill="#1e293b">E5 Synthetic Composite</text>
+<rect x="678" y="141.5" width="80.9" height="16" rx="2" fill="#94a3b8"/>
+<text x="763.9" y="152.5" font-size="7.4" font-weight="700" fill="#94a3b8">8.67m (Fixed 158ms, No Warmup)</text>
+<text x="672" y="178.0" text-anchor="end" font-size="7.8" font-weight="600" fill="#1e293b">iie-h3-c + 12s Turbo-v4</text>
+<rect x="678" y="167.0" width="56.0" height="16" rx="2" fill="#15803d"/>
+<rect x="734.0" y="167.0" width="14.0" height="16" rx="2" fill="#15803d" fill-opacity="0.35" stroke="#15803d" stroke-width="1"/>
+<text x="753.0" y="178.0" font-size="7.4" font-weight="700" fill="#15803d">~6.0–7.5m (Paper 3 Synergy!)</text>
+<rect x="550" y="193" width="464" height="52" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.2"/>
+<text x="558" y="207" font-size="8.4" font-weight="700" fill="#92400e">#1 Post-Parity Kernel ROI: Fused FC1 + SwiGLU Epilogue</text>
+<text x="558" y="221" font-size="7.7" fill="#78350f">• Current: FP8 FC1 (70.31ms) writes [S, 28672] BF16 (2.91 GB) → SwiGLU (18.14ms) rereads it.</text>
+<text x="558" y="234" font-size="7.7" font-weight="700" fill="#92400e">• Paired-tile epilogue eliminates -5.81 GB/layer logical traffic (target: beat 88.45 ms/layer)!</text>
+<text x="782.0" y="269" text-anchor="middle" font-size="7.8" fill="#475569">Real 90f 1080p FastVideo packing = 27×34×60 = 55,080 video + keyframe/audio = 57,420 + text tokens.</text>
+</svg>

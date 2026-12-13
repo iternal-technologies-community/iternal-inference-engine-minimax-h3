@@ -1,0 +1,168 @@
+{
+  "health_initial": {
+    "status": "ok",
+    "version": "2.0.0",
+    "service": "hyperbridge-h3",
+    "co_resident_with_iie_8080": true,
+    "iie_url": "http://127.0.0.1:8080",
+    "quant_mode": "nvlabs_fp8_no_fc2",
+    "sparse_backend": "sol_attn",
+    "sol_vae_enabled": true,
+    "compile_enabled": true,
+    "default_preset": "final_cinema",
+    "primary_presets": [
+      "previs_fast",
+      "final_cinema",
+      "long_take"
+    ],
+    "long_take_available": true,
+    "long_take_max_seconds": 25.0,
+    "openvdn_loras": [
+      "h3-realism-people-t2v-i2v-r2v.safetensors@0.55",
+      "cinemagrade_style_h3_ep50.safetensors@0.55"
+    ],
+    "previs_turbo_available": true,
+    "loaded_dits": [
+      "transformer:final_cinema"
+    ],
+    "baked_loras": [
+      "h3-realism-people-t2v-i2v-r2v.safetensors@0.55",
+      "cinemagrade_style_h3_ep50.safetensors@0.55"
+    ],
+    "music_filter_modes": [
+      "off",
+      "normal",
+      "strict"
+    ],
+    "default_music_filter": "normal",
+    "default_e1_alpha": 1.0,
+    "default_room_tone_dbfs": -58.0,
+    "default_arri_grade_v2": true,
+    "max_reference_images": 6,
+    "post_refine_supported": true,
+    "bridges": [
+      "faithful",
+      "subtext"
+    ],
+    "cuda_alloc_gib": 37.65,
+    "queue_depth": 0
+  },
+  "health_post": {
+    "status": "ok",
+    "version": "2.0.0",
+    "service": "hyperbridge-h3",
+    "co_resident_with_iie_8080": true,
+    "iie_url": "http://127.0.0.1:8080",
+    "quant_mode": "nvlabs_fp8_no_fc2",
+    "sparse_backend": "sol_attn",
+    "sol_vae_enabled": true,
+    "compile_enabled": true,
+    "default_preset": "final_cinema",
+    "primary_presets": [
+      "previs_fast",
+      "final_cinema",
+      "long_take"
+    ],
+    "long_take_available": true,
+    "long_take_max_seconds": 25.0,
+    "openvdn_loras": [
+      "h3-realism-people-t2v-i2v-r2v.safetensors@0.55",
+      "cinemagrade_style_h3_ep50.safetensors@0.55"
+    ],
+    "previs_turbo_available": true,
+    "loaded_dits": [],
+    "baked_loras": [
+      "h3-realism-people-t2v-i2v-r2v.safetensors@0.55",
+      "cinemagrade_style_h3_ep50.safetensors@0.55"
+    ],
+    "music_filter_modes": [
+      "off",
+      "normal",
+      "strict"
+    ],
+    "default_music_filter": "normal",
+    "default_e1_alpha": 1.0,
+    "default_room_tone_dbfs": -58.0,
+    "default_arri_grade_v2": true,
+    "max_reference_images": 6,
+    "post_refine_supported": true,
+    "bridges": [
+      "faithful",
+      "subtext"
+    ],
+    "cuda_alloc_gib": 13.4,
+    "queue_depth": 0
+  },
+  "iie_chat_pre_ms": 349.6,
+  "iie_chat_post_ms": 358.2,
+  "guard_25s_error": "ValueError: long_take is capped at 25.0s for guaranteed zero-repeat narrative continuity (got 30.0s; pass allow_experimental_over_25s=true to override)",
+  "previs_fast_timings": {
+    "encode_s": 2.513,
+    "dit_swap_s": 44.97,
+    "denoise_s": 247.02,
+    "computed_steps": 12,
+    "skipped_steps": 0,
+    "sec_per_computed_step": 20.585,
+    "decode_s": 97.91,
+    "arri_grade_s": 11.52,
+    "arri_grade_applied": true,
+    "music_filter": "normal",
+    "e1_alpha": 1.0,
+    "e1_zero_music_applied": true,
+    "room_tone_dbfs": -58.0,
+    "post_refine": {
+      "applied": false,
+      "reason": "no_distant_faces_or_text_rois_detected",
+      "cuts": [],
+      "inliers_f0": 713,
+      "elapsed_s": 0.31
+    },
+    "baked_loras": [
+      "minimax_h3_turbo_v4_step600_ema.safetensors@1.0",
+      "h3-realism-people-t2v-i2v-r2v.safetensors@0.55",
+      "cinemagrade_style_h3_ep50.safetensors@0.55"
+    ],
+    "num_reference_images": 1,
+    "vae_mode": "sol_24l",
+    "sparse_backend": "sol_attn",
+    "total_s": 394.03,
+    "resolution": "1280x704",
+    "frames": 107,
+    "duration_s": 4.46,
+    "mode": "fl2va",
+    "preset": "previs_fast",
+    "quant_mode": "nvlabs_fp8_no_fc2"
+  },
+  "long_take_3ref_timings": {
+    "encode_s": 6.097,
+    "dit_swap_s": 335.53,
+    "denoise_s": 348.33,
+    "computed_steps": 8,
+    "skipped_steps": 0,
+    "sec_per_computed_step": 43.54,
+    "decode_s": 173.81,
+    "arri_grade_s": 14.72,
+    "arri_grade_applied": true,
+    "music_filter": "normal",
+    "e1_alpha": 1.0,
+    "e1_zero_music_applied": true,
+    "room_tone_dbfs": -58.0,
+    "post_refine": {
+      "applied": false
+    },
+    "baked_loras": [
+      "h3-realism-people-t2v-i2v-r2v.safetensors@0.55",
+      "cinemagrade_style_h3_ep50.safetensors@0.55"
+    ],
+    "num_reference_images": 3,
+    "vae_mode": "diffusers_tiled",
+    "sparse_backend": "openvdn_hybrid_deltanet",
+    "total_s": 1006.96,
+    "resolution": "1344x768",
+    "frames": 124,
+    "duration_s": 5.17,
+    "mode": "ref2va",
+    "preset": "long_take",
+    "quant_mode": "openvdn_fp8"
+  }
+}

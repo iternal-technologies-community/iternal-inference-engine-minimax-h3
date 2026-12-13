@@ -1,0 +1,40 @@
+[
+  {
+    "name": "s22_hybrid_mxfp8_bnd2_50step",
+    "quant_mode": "hybrid_mxfp8",
+    "boundary_layers": 2,
+    "load_s": 70.14,
+    "dit_cuda_gib": 21.48,
+    "mode": "exact",
+    "elapsed_s": 410.64,
+    "steps": 50,
+    "computed_steps": 49,
+    "skipped_steps": 0,
+    "sec_per_computed_step": 8.38,
+    "speedup_vs_bf16_eager": 1.1,
+    "vCos_vs_bf16_50step": 0.96618,
+    "aCos_vs_bf16_50step": 0.98464,
+    "ssim_vs_bf16_50step": 0.84068,
+    "psnr_db": 21.05,
+    "lt2pct_pass": false
+  },
+  {
+    "name": "s22_hybrid_mxfp8_bnd2_geoshrink_post",
+    "quant_mode": "hybrid_mxfp8",
+    "boundary_layers": 2,
+    "load_s": 70.14,
+    "dit_cuda_gib": 21.48,
+    "mode": "geoshrink_post",
+    "elapsed_s": 202.91,
+    "steps": 50,
+    "computed_steps": 24,
+    "skipped_steps": 25,
+    "sec_per_computed_step": 8.454,
+    "speedup_vs_bf16_eager": 2.22,
+    "vCos_vs_bf16_50step": 0.96721,
+    "aCos_vs_bf16_50step": 0.96493,
+    "ssim_vs_bf16_50step": 0.84918,
+    "psnr_db": 21.22,
+    "lt2pct_pass": false
+  }
+]

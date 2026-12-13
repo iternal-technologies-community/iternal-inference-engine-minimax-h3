@@ -1,0 +1,32 @@
+{
+  "tag": "t47_vdn_8nfe_5s_duo055_e1a100",
+  "timestamp_utc": "2026-12-11T22:17:32.202272+00:00",
+  "resolution": "1344x768",
+  "frames": 124,
+  "duration_s": 5.17,
+  "denoise_s": 281.51,
+  "s_per_nfe": 35.19,
+  "decode_s": 138.8,
+  "peak_dit_gib": 69.99,
+  "duo_metrics": {
+    "lap_var": 128.52,
+    "edge_halo_p95": 10.525
+  },
+  "baseline_fixed_ar_metrics": {
+    "lap_var": 193.02,
+    "edge_halo_p95": 10.838
+  },
+  "audio_audit": {
+    "overall_rms_dbfs": -26.82,
+    "speech_peak_dbfs": -22.95,
+    "gap_floor_dbfs": -65.0,
+    "gap_p90_dbfs": -47.92,
+    "speech_to_gap_snr_db": 42.06,
+    "gap_spectral_flatness": 0.589,
+    "gap_tonal_persistence": 0.0,
+    "max_sustained_harmonic_ridges": 0.0,
+    "gap_music_leakage_score": 0.0,
+    "verdict": "ZERO_MUSIC"
+  },
+  "graded_mp4": "./opt_h3_gb10/phase3_explorations/t47_openvdn_duo_ab/t47_vdn_8nfe_5s_duo055_e1a100_arri.mp4"
+}

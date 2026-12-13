@@ -1,0 +1,27 @@
+{
+  "tag": "e8a_arm3_540p_to_1080p_sdedit8_cinema_duo",
+  "task": "learned_latent_upscaler_1080p",
+  "clip_id": "gold-04-boardroom-strategy-multicut-6s",
+  "resolution": "1920x1088",
+  "frames": 90,
+  "quant_mode": "bf16_folded_adaln",
+  "sparse_backend": "sol_attn",
+  "dit_cuda_gib": 37.94,
+  "base_540p_s": 280.57,
+  "upscaler_s": 1.25,
+  "elapsed_s": 710.19,
+  "decode_s": 26.89,
+  "total_e2e_s": 737.08,
+  "grade_metrics": {
+    "laplacian_energy": 1353.23,
+    "checkerboard_nyquist_energy": 33.82,
+    "shadow_clip_pct": 0.401,
+    "highlight_clip_pct": 47.023,
+    "luma_std": 41.79,
+    "edge_halo_overshoot": 17.1536
+  },
+  "verdict": "rejected",
+  "ref_mp4": "./opt_h3_gb10/hd_s2/s26b_1080p_gold04_nvlabsfp8_compiled_solattn_cute.mp4",
+  "ref_desc": "S2-6b Native 1080p Champion (23.4m)",
+  "note": "REJECTED: LBH-123-AI 2D Conv Latent Upscaler bf16 checkpoint activations exploded across in_blocks.0..11 (std 388, max 4320 -> conv_out min -31.75), saturating Sol-H3-VAE into a 16x16 pink grid (Lap=1353-1510). Furthermore, E7 native 8-step Turbo-v4 + Dream Cinema Duo (8.47 min) is ALREADY faster than 540p->SDEdit8 (12.3 min) with zero upscaling!"
+}

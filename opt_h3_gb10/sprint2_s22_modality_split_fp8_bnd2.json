@@ -1,0 +1,40 @@
+[
+  {
+    "name": "s22_modality_split_fp8_bnd2_50step",
+    "quant_mode": "modality_split_fp8",
+    "boundary_layers": 2,
+    "load_s": 51.78,
+    "dit_cuda_gib": 21.27,
+    "mode": "exact",
+    "elapsed_s": 440.07,
+    "steps": 50,
+    "computed_steps": 49,
+    "skipped_steps": 0,
+    "sec_per_computed_step": 8.981,
+    "speedup_vs_bf16_eager": 1.03,
+    "vCos_vs_bf16_50step": 0.95303,
+    "aCos_vs_bf16_50step": 0.96373,
+    "ssim_vs_bf16_50step": 0.75674,
+    "psnr_db": 20.35,
+    "lt2pct_pass": false
+  },
+  {
+    "name": "s22_modality_split_fp8_bnd2_geoshrink_post",
+    "quant_mode": "modality_split_fp8",
+    "boundary_layers": 2,
+    "load_s": 51.78,
+    "dit_cuda_gib": 21.27,
+    "mode": "geoshrink_post",
+    "elapsed_s": 218.07,
+    "steps": 50,
+    "computed_steps": 24,
+    "skipped_steps": 25,
+    "sec_per_computed_step": 9.086,
+    "speedup_vs_bf16_eager": 2.07,
+    "vCos_vs_bf16_50step": 0.95056,
+    "aCos_vs_bf16_50step": 0.95636,
+    "ssim_vs_bf16_50step": 0.73948,
+    "psnr_db": 19.64,
+    "lt2pct_pass": false
+  }
+]

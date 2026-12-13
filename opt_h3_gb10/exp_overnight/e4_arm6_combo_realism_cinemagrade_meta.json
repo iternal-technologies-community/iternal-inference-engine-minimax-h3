@@ -1,0 +1,26 @@
+{
+  "tag": "e4_arm6_combo_realism_cinemagrade",
+  "task": "lora_opensource_eval",
+  "clip_id": "gold-04-boardroom-strategy-multicut-6s",
+  "resolution": "1280x704",
+  "frames": 90,
+  "quant_mode": "bf16_folded_adaln",
+  "sparse_backend": "sol_attn",
+  "dit_cuda_gib": 37.94,
+  "elapsed_s": 512.19,
+  "computed_steps": 24,
+  "decode_s": 12.41,
+  "grade_metrics": {
+    "laplacian_energy": 163.97,
+    "checkerboard_nyquist_energy": 3.87,
+    "shadow_clip_pct": 2.228,
+    "highlight_clip_pct": 0.014,
+    "luma_std": 61.1,
+    "psnr_vs_base_db": 15.52,
+    "ssim_vs_base": 0.60525
+  },
+  "verdict": "pass",
+  "ref_mp4": "./opt_h3_gb10/exp_overnight/e4_arm1_base_bf16_720p.mp4",
+  "ref_desc": "E4 Arm 1 Pure BF16 Base-H3 Reference (no LoRA, 720p)",
+  "note": "Dream Cinema Duo: fal/Realism-People (0.55) + CinemaGrade (0.55) | 512.19s (24 NFEs) | Lap=163.97 Nyq=3.87 Clip=2.228%/0.014% | SSIM=0.60525."
+}

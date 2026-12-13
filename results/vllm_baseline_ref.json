@@ -1,0 +1,118 @@
+{
+  "backend": "vllm-openai:nightly (Qwen/Qwen4-35B-A3B-FP8)",
+  "base_url": "http://127.0.0.1:8080/v1",
+  "free_m": "               total        used        free      shared  buff/cache   available\nMem:          124546       98661        9609       38057       55454       25884\nSwap:          16383        9142        7241\n",
+  "aggregate_decode_tok_s": 8.31,
+  "total_completion_tokens": 553,
+  "total_elapsed_s": 66.526,
+  "results": [
+    {
+      "id": "g01_pong",
+      "prompt": "Reply with the single word pong.",
+      "content": "pong",
+      "prompt_tokens": 30,
+      "completion_tokens": 2,
+      "elapsed_s": 18.0618,
+      "tok_s": 0.11
+    },
+    {
+      "id": "g02_math",
+      "prompt": "Compute 347 * 89 step by step and end with the exact integer.",
+      "content": "# Computing 347 × 89\n\n## Step-by-step breakdown\n\nI'll use the distributive property: 347 × 89 = 347 × (80 + 9)\n\n**Step 1: Compute 347 × 80**\n\n347 × 8 = 2,776\n\nSo 347 × 80 = 27,760\n\n**",
+      "prompt_tokens": 42,
+      "completion_tokens": 96,
+      "elapsed_s": 7.9054,
+      "tok_s": 12.14
+    },
+    {
+      "id": "g03_code",
+      "prompt": "Write a 5-line Python function `fib(n)` returning the n-th Fibonacci number.",
+      "content": "```python\ndef fib(n):\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a\n```\n\n**How it works:**\n- `a` and `b` are initialized to the first two Fibonacci numbers (0 and 1).\n- The loop runs `n` times, shifting `a` to `b` and updating `b` to",
+      "prompt_tokens": 41,
+      "completion_tokens": 96,
+      "elapsed_s": 9.0693,
+      "tok_s": 10.59
+    },
+    {
+      "id": "g04_logic",
+      "prompt": "All blorps are razzes. Some razzes are green. Must some blorps be green? Answer Yes or No and explain in one sentence.",
+      "content": "No. While all blorps are razzes and some razzes are green, the razzes that are green are not necessarily the same razzes that are blorps, so it is not guaranteed that any blorp is green.",
+      "prompt_tokens": 57,
+      "completion_tokens": 53,
+      "elapsed_s": 4.1085,
+      "tok_s": 12.9
+    },
+    {
+      "id": "g05_physics",
+      "prompt": "In a vacuum chamber on Earth, a 5 kg bowling ball and a 2 g feather are released simultaneously from 3 meters. Which hits the floor first? One sentence.",
+      "content": "In a vacuum, there is no air resistance, so both the bowling ball and the feather hit the floor at exactly the same time, since all objects accelerate equally under gravity at approximately 9.8 m/s² regardless of mass.",
+      "prompt_tokens": 59,
+      "completion_tokens": 48,
+      "elapsed_s": 3.8904,
+      "tok_s": 12.34
+    },
+    {
+      "id": "g06_zh",
+      "prompt": "用一句话解释为什么天空是蓝色的。",
+      "content": "因为太阳光进入大气层时，波长较短的蓝光比红光更容易被空气分子散射（瑞利散射），使得整个天空看起来呈现蓝色。",
+      "prompt_tokens": 31,
+      "completion_tokens": 32,
+      "elapsed_s": 3.3574,
+      "tok_s": 9.53
+    },
+    {
+      "id": "g07_dialogue",
+      "prompt": "Write a one-sentence video prompt containing MiniMax-H3 spoken dialogue tags <d> and </d>.",
+      "content": "A young woman sits at a cluttered desk in a cozy café, glancing up from her laptop to speak directly to the camera with a warm smile, saying <d> \"I never thought a single line of code could change my entire life, but here we are.\" </d> before turning back to her screen with a laugh.",
+      "prompt_tokens": 45,
+      "completion_tokens": 69,
+      "elapsed_s": 5.8694,
+      "tok_s": 11.76
+    },
+    {
+      "id": "g08_json",
+      "prompt": "Output ONLY valid JSON with keys `color` (\"crimson\") and `count` (3).",
+      "content": "{\"color\": \"crimson\", \"count\": 3}",
+      "prompt_tokens": 43,
+      "completion_tokens": 14,
+      "elapsed_s": 1.4127,
+      "tok_s": 9.91
+    },
+    {
+      "id": "g09_count",
+      "prompt": "How many times does the letter 'r' appear in the word 'strawberry'? Reply with just the number.",
+      "content": "3",
+      "prompt_tokens": 47,
+      "completion_tokens": 2,
+      "elapsed_s": 0.7182,
+      "tok_s": 2.78
+    },
+    {
+      "id": "g10_capital",
+      "prompt": "What is the capital of Australia? Reply with just the city name.",
+      "content": "Canberra",
+      "prompt_tokens": 37,
+      "completion_tokens": 3,
+      "elapsed_s": 0.7455,
+      "tok_s": 4.02
+    },
+    {
+      "id": "g11_av",
+      "prompt": "Describe in 2 sentences the sound of rain hitting a tin roof at night.",
+      "content": "Each drop strikes the metal with a bright, hollow percussion that fills the darkness like scattered pebbles flung against a drum. The rhythm shifts from a sparse, tinny tapping into a cascading hiss that wraps the whole house in a warm, static hum.",
+      "prompt_tokens": 39,
+      "completion_tokens": 54,
+      "elapsed_s": 5.6319,
+      "tok_s": 9.59
+    },
+    {
+      "id": "g12_short",
+      "prompt": "Name three prime numbers greater than 50.",
+      "content": "Here are three prime numbers greater than 50:\n\n1. **53** — divisible only by 1 and 53\n2. **59** — divisible only by 1 and 59\n3. **61** — divisible only by 1 and 61\n\nEach of these numbers has no positive divisors other than 1 and itself, making them prime.",
+      "prompt_tokens": 33,
+      "completion_tokens": 84,
+      "elapsed_s": 5.756,
+      "tok_s": 14.59
+    }
+  ]
+}

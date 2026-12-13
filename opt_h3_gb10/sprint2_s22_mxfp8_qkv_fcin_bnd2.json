@@ -1,0 +1,40 @@
+[
+  {
+    "name": "s22_mxfp8_qkv_fcin_bnd2_50step",
+    "quant_mode": "mxfp8_qkv_fcin",
+    "boundary_layers": 2,
+    "load_s": 102.54,
+    "dit_cuda_gib": 26.68,
+    "mode": "exact",
+    "elapsed_s": 335.68,
+    "steps": 50,
+    "computed_steps": 49,
+    "skipped_steps": 0,
+    "sec_per_computed_step": 6.851,
+    "speedup_vs_bf16_eager": 1.34,
+    "vCos_vs_bf16_50step": 0.95057,
+    "aCos_vs_bf16_50step": 0.97674,
+    "ssim_vs_bf16_50step": 0.77875,
+    "psnr_db": 19.57,
+    "lt2pct_pass": false
+  },
+  {
+    "name": "s22_mxfp8_qkv_fcin_bnd2_geoshrink_post",
+    "quant_mode": "mxfp8_qkv_fcin",
+    "boundary_layers": 2,
+    "load_s": 102.54,
+    "dit_cuda_gib": 26.68,
+    "mode": "geoshrink_post",
+    "elapsed_s": 163.35,
+    "steps": 50,
+    "computed_steps": 24,
+    "skipped_steps": 25,
+    "sec_per_computed_step": 6.806,
+    "speedup_vs_bf16_eager": 2.76,
+    "vCos_vs_bf16_50step": 0.94271,
+    "aCos_vs_bf16_50step": 0.98221,
+    "ssim_vs_bf16_50step": 0.7509,
+    "psnr_db": 18.93,
+    "lt2pct_pass": false
+  }
+]

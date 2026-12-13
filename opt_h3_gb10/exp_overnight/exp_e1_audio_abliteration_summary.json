@@ -1,0 +1,203 @@
+{
+  "dissection_stats": {
+    "blk_34": {
+      "top1_var_frac": 0.3756,
+      "top8_var_frac": 0.8033,
+      "top16_var_frac": 0.911,
+      "raw_overlap_with_speech_foley": 0.4852,
+      "mean_diff_l2": 1089.403
+    },
+    "blk_38": {
+      "top1_var_frac": 0.3473,
+      "top8_var_frac": 0.7505,
+      "top16_var_frac": 0.8719,
+      "raw_overlap_with_speech_foley": 0.4086,
+      "mean_diff_l2": 1769.026
+    },
+    "blk_42": {
+      "top1_var_frac": 0.4352,
+      "top8_var_frac": 0.8072,
+      "top16_var_frac": 0.9016,
+      "raw_overlap_with_speech_foley": 0.3946,
+      "mean_diff_l2": 5454.728
+    },
+    "blk_46": {
+      "top1_var_frac": 0.4178,
+      "top8_var_frac": 0.8439,
+      "top16_var_frac": 0.9273,
+      "raw_overlap_with_speech_foley": 0.4028,
+      "mean_diff_l2": 13984.567
+    },
+    "blk_49": {
+      "top1_var_frac": 0.3508,
+      "top8_var_frac": 0.8516,
+      "top16_var_frac": 0.9523,
+      "raw_overlap_with_speech_foley": 0.4363,
+      "mean_diff_l2": 39408.289
+    },
+    "audio_proj_out_in": {
+      "top1_var_frac": 0.3016,
+      "top8_var_frac": 0.8224,
+      "top16_var_frac": 0.928,
+      "raw_overlap_with_speech_foley": 0.4743,
+      "mean_diff_l2": 0.393
+    }
+  },
+  "arms": [
+    {
+      "tag": "e1_arm1_ctrl_asks_music",
+      "task": "audio_music_abliteration",
+      "clip_id": "e1-boardroom-audio-abliteration",
+      "resolution": "640x352",
+      "frames": 124,
+      "quant_mode": "nvlabs_fp8_no_fc2",
+      "sparse_backend": "dense",
+      "dit_cuda_gib": 24.64,
+      "elapsed_s": 128.64,
+      "decode_s": 5.97,
+      "rank_k": 0,
+      "alpha": 0.0,
+      "multilayer": false,
+      "vCos_vs_arm1": 1.00003,
+      "aCos_vs_dry_ctrl": 0.0,
+      "audio_metrics": {
+        "rms_dbfs": -19.43,
+        "quiet_floor_dbfs": -37.97,
+        "peak_dbfs": -12.64,
+        "dynamic_range_db": 25.33,
+        "tonal_sustain_ratio": 0.2056,
+        "sustained_energy_frac": 0.122,
+        "music_score": 0.5877
+      },
+      "music_ratio": 0.5877,
+      "verdict": "baseline",
+      "ref_mp4": "",
+      "ref_desc": "E1 Arm 1 Control (unmodified weights on music-requesting prompt)",
+      "note": "Control: Prompt explicitly requests dramatic orchestral score (unmodified weights) | music_score=0.588, sustain=0.122, quiet_floor=-38.0dB, vCos=1.0000."
+    },
+    {
+      "tag": "e1_arm2_ctrl_nomusic_prompt",
+      "task": "audio_music_abliteration",
+      "clip_id": "e1-boardroom-audio-abliteration",
+      "resolution": "640x352",
+      "frames": 124,
+      "quant_mode": "nvlabs_fp8_no_fc2",
+      "sparse_backend": "dense",
+      "dit_cuda_gib": 24.64,
+      "elapsed_s": 127.43,
+      "decode_s": 5.07,
+      "rank_k": 0,
+      "alpha": 0.0,
+      "multilayer": false,
+      "vCos_vs_arm1": 0.83392,
+      "aCos_vs_dry_ctrl": 1.0,
+      "audio_metrics": {
+        "rms_dbfs": -28.06,
+        "quiet_floor_dbfs": -61.29,
+        "peak_dbfs": -20.01,
+        "dynamic_range_db": 41.28,
+        "tonal_sustain_ratio": 0.1588,
+        "sustained_energy_frac": 0.1279,
+        "music_score": 0.5099
+      },
+      "music_ratio": 0.5099,
+      "verdict": "baseline",
+      "ref_mp4": "./opt_h3_gb10/exp_overnight/e1_arm1_ctrl_asks_music.mp4",
+      "ref_desc": "E1 Arm 1 Control (unmodified weights on music-requesting prompt)",
+      "note": "Control: Official `non_diegetic_music: N/A` prompt only (unmodified weights) | music_score=0.510, sustain=0.128, quiet_floor=-61.3dB, vCos=0.8339."
+    },
+    {
+      "tag": "e1_arm3_projout_weight_ablit_k8",
+      "task": "audio_music_abliteration",
+      "clip_id": "e1-boardroom-audio-abliteration",
+      "resolution": "640x352",
+      "frames": 124,
+      "quant_mode": "nvlabs_fp8_no_fc2",
+      "sparse_backend": "dense",
+      "dit_cuda_gib": 24.64,
+      "elapsed_s": 129.65,
+      "decode_s": 5.04,
+      "rank_k": 8,
+      "alpha": 1.0,
+      "multilayer": false,
+      "vCos_vs_arm1": 0.93213,
+      "aCos_vs_dry_ctrl": 0.66415,
+      "audio_metrics": {
+        "rms_dbfs": -23.35,
+        "quiet_floor_dbfs": -43.95,
+        "peak_dbfs": -16.1,
+        "dynamic_range_db": 27.84,
+        "tonal_sustain_ratio": 0.2029,
+        "sustained_energy_frac": 0.115,
+        "music_score": 0.549
+      },
+      "music_ratio": 0.549,
+      "verdict": "pass",
+      "ref_mp4": "./opt_h3_gb10/exp_overnight/e1_arm1_ctrl_asks_music.mp4",
+      "ref_desc": "E1 Arm 1 Control (unmodified weights on music-requesting prompt)",
+      "note": "Direct `audio_proj_out.weight` orthogonal projection (k=8, a=1.0, 0ms overhead) ON music-requesting prompt | music_score=0.549, sustain=0.115, quiet_floor=-44.0dB, vCos=0.9321."
+    },
+    {
+      "tag": "e1_arm4_multilayer_ablit_k8_a100",
+      "task": "audio_music_abliteration",
+      "clip_id": "e1-boardroom-audio-abliteration",
+      "resolution": "640x352",
+      "frames": 124,
+      "quant_mode": "nvlabs_fp8_no_fc2",
+      "sparse_backend": "dense",
+      "dit_cuda_gib": 24.64,
+      "elapsed_s": 129.85,
+      "decode_s": 5.02,
+      "rank_k": 8,
+      "alpha": 1.0,
+      "multilayer": true,
+      "vCos_vs_arm1": 0.9153,
+      "aCos_vs_dry_ctrl": 0.90546,
+      "audio_metrics": {
+        "rms_dbfs": -32.77,
+        "quiet_floor_dbfs": -70.22,
+        "peak_dbfs": -24.78,
+        "dynamic_range_db": 45.44,
+        "tonal_sustain_ratio": 0.0757,
+        "sustained_energy_frac": 0.0663,
+        "music_score": 0.295
+      },
+      "music_ratio": 0.295,
+      "verdict": "pass",
+      "ref_mp4": "./opt_h3_gb10/exp_overnight/e1_arm1_ctrl_asks_music.mp4",
+      "ref_desc": "E1 Arm 1 Control (unmodified weights on music-requesting prompt)",
+      "note": "Multi-layer audio-stream abliteration (blocks 34..49 + audio_proj_out, k=8, a=1.0) ON music-requesting prompt | music_score=0.295, sustain=0.066, quiet_floor=-70.2dB, vCos=0.9153."
+    },
+    {
+      "tag": "e1_arm5_multilayer_ablit_k16_a130_raw",
+      "task": "audio_music_abliteration",
+      "clip_id": "e1-boardroom-audio-abliteration",
+      "resolution": "640x352",
+      "frames": 124,
+      "quant_mode": "nvlabs_fp8_no_fc2",
+      "sparse_backend": "dense",
+      "dit_cuda_gib": 24.64,
+      "elapsed_s": 128.12,
+      "decode_s": 5.04,
+      "rank_k": 16,
+      "alpha": 1.3,
+      "multilayer": true,
+      "vCos_vs_arm1": 0.68643,
+      "aCos_vs_dry_ctrl": 0.71022,
+      "audio_metrics": {
+        "rms_dbfs": -36.04,
+        "quiet_floor_dbfs": -70.54,
+        "peak_dbfs": -28.4,
+        "dynamic_range_db": 42.13,
+        "tonal_sustain_ratio": 0.1118,
+        "sustained_energy_frac": 0.1052,
+        "music_score": 0.4445
+      },
+      "music_ratio": 0.4445,
+      "verdict": "pass",
+      "ref_mp4": "./opt_h3_gb10/exp_overnight/e1_arm1_ctrl_asks_music.mp4",
+      "ref_desc": "E1 Arm 1 Control (unmodified weights on music-requesting prompt)",
+      "note": "Multi-layer audio-stream abliteration (k=16, a=1.3) on raw prompt with NO `non_diegetic_music` tag | music_score=0.445, sustain=0.105, quiet_floor=-70.5dB, vCos=0.6864."
+    }
+  ]
+}

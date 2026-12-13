@@ -1,0 +1,42 @@
+{
+  "tag": "t46_a_spectre_void_15s_3ref",
+  "desc": "14.38s (345f) 5-Shot Multi-Ref Title Sequence (3 Novel Plates)",
+  "status": "ok",
+  "timestamp_utc": "2026-12-11T18:47:35.986468+00:00",
+  "resolution": "1344x768",
+  "frames": 345,
+  "duration_s": 14.38,
+  "num_refs": 3,
+  "nfe_steps": 8,
+  "denoise_s": 1045.7,
+  "s_per_nfe": 130.71,
+  "step_seconds": [
+    130.26,
+    131.61,
+    130.49,
+    130.62,
+    130.65,
+    130.65,
+    130.71,
+    130.71
+  ],
+  "decode_s": 271.22,
+  "arri_s": 39.99,
+  "wall_total_s": 1884.47,
+  "min_per_video_sec": 1.21,
+  "peak_dit_cuda_gib": 75.61,
+  "peak_total_cuda_gib": 75.61,
+  "audio_gap_audit": {
+    "overall_rms_dbfs": -11.91,
+    "speech_peak_dbfs": -10.14,
+    "gap_floor_dbfs": -30.53,
+    "gap_p90_dbfs": -25.69,
+    "speech_to_gap_snr_db": 20.39,
+    "gap_spectral_flatness": 0.4241,
+    "gap_tonal_persistence": 0.06585,
+    "max_sustained_harmonic_ridges": 32.0,
+    "gap_music_leakage_score": 0.8728,
+    "verdict": "MUSIC_PRESENT"
+  },
+  "graded_mp4": "./opt_h3_gb10/phase3_explorations/t46_multiref_long_title/t46_a_spectre_void_15s_3ref_arri.mp4"
+}

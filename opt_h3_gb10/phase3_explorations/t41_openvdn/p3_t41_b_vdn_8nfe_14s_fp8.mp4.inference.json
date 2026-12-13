@@ -1,0 +1,71 @@
+{
+  "ablation_active": [],
+  "checkpoint": "h3_phase_b/weights/vdn-h3/stage-dmd-step-250",
+  "checkpoint_head_sha256": "355b4a26ebb0539cb71cfc06e684e6f53f03cfc4b364432eb610ecb0b5d14e14",
+  "external_loras": [],
+  "flex_backend": {
+    "compiled_variants": [],
+    "flash_available": null
+  },
+  "fp8_linears": 363,
+  "git_commit": "e262cb5770b3dc992d4f44f251cd17bbfe0c4d8b",
+  "merged_lora_pairs": 571,
+  "model_spec_base_hash": "fa5c3b3b3bc9f2e604f7a790d5a67369b975daeea3f0db7a6ceadbd5315cd3d0",
+  "overlay": {
+    "ablation": {
+      "enabled": false,
+      "overrides": {}
+    },
+    "base_source": "~/.cache/huggingface/hub/models--MiniMaxAI--MiniMax-H3/snapshots/42ed227ee7df40d41602854ae760620d6eb651fe",
+    "behavior": {
+      "teacher_mode": false
+    },
+    "checkpoint": "h3_phase_b/weights/vdn-h3/stage-dmd-step-250",
+    "external_loras": [],
+    "kernels": {
+      "inference_kernels": true,
+      "softmax_backend": "auto"
+    },
+    "parallel": {
+      "profile": false,
+      "softmax_ranks": 6
+    },
+    "precision": {
+      "dtype": "bfloat16",
+      "fp8": {
+        "enabled": true,
+        "skip_end_blocks": 0
+      }
+    },
+    "render": {
+      "audio_shift": 3.0,
+      "device": "cuda:0",
+      "latents_root": "artifacts/latents",
+      "num_frames": 345,
+      "num_steps": 8,
+      "out": "./opt_h3_gb10/phase3_explorations/t41_openvdn/p3_t41_b_vdn_8nfe_14s_fp8.mp4",
+      "prompt_file": "./opt_h3_gb10/phase3_explorations/t41_openvdn/gold04_qwen4_hyperbridge_vdn_cache.pt",
+      "record": true,
+      "save_latents": false,
+      "seed": 42004,
+      "video_shift": 12.0,
+      "warmup_steps": 1
+    },
+    "vae_source": "~/.cache/huggingface/hub/models--MiniMaxAI--MiniMax-H3/snapshots/42ed227ee7df40d41602854ae760620d6eb651fe"
+  },
+  "softmax_backend": {
+    "resolved": "decomposed"
+  },
+  "timings": {
+    "step_seconds": [
+      143.60839092099923,
+      144.66244020301383,
+      143.59455817000708,
+      143.4301969879889,
+      143.5316400330048,
+      145.33960189699428,
+      146.2552602000069,
+      143.56549908901798
+    ]
+  }
+}

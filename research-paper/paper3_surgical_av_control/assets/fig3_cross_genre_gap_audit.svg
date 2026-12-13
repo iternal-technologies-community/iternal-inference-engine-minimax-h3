@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="345" viewBox="0 0 1040 345" style="background:#ffffff;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;">
+<text x="520" y="20" text-anchor="middle" font-size="13.2" font-weight="700" fill="#0f172a">Cross-Genre Non-Speech Gap Music Leakage Audit (18 Representative Clips Across Controls, Prompt-Only E3, &amp; E1-Protected Stack)</text>
+<rect x="58" y="54" width="962" height="138" fill="#fafbfc" stroke="#cbd5e1"/>
+<rect x="58" y="54" width="160.3" height="138" fill="#fee2e2" opacity="0.45"/>
+<rect x="218.3" y="54" width="374.1" height="138" fill="#fef3c7" opacity="0.45"/>
+<rect x="592.4" y="54" width="427.6" height="138" fill="#dcfce7" opacity="0.48"/>
+<text x="138.2" y="67" text-anchor="middle" font-size="8.4" font-weight="700" fill="#991b1b">Music Ctrls / Head-Only</text>
+<text x="405.4" y="67" text-anchor="middle" font-size="8.4" font-weight="700" fill="#92400e">Prompt-Only E3 (Breaks on Fantasy &amp; Sci-Fi!)</text>
+<text x="806.2" y="67" text-anchor="middle" font-size="8.4" font-weight="700" fill="#166534">E1 Multi-Layer Protected Stack (100%: 0.0000 Leakage!)</text>
+<line x1="58" y1="192.0" x2="1020" y2="192.0" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="53" y="195.0" text-anchor="end" font-size="8.2" fill="#475569">0.00</text>
+<line x1="58" y1="157.5" x2="1020" y2="157.5" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="53" y="160.5" text-anchor="end" font-size="8.2" fill="#475569">0.25</text>
+<line x1="58" y1="123.0" x2="1020" y2="123.0" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="53" y="126.0" text-anchor="end" font-size="8.2" fill="#475569">0.50</text>
+<line x1="58" y1="88.5" x2="1020" y2="88.5" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="53" y="91.5" text-anchor="end" font-size="8.2" fill="#475569">0.75</text>
+<line x1="58" y1="54.0" x2="1020" y2="54.0" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="53" y="57.0" text-anchor="end" font-size="8.2" fill="#475569">1.00</text>
+<text x="16" y="123.0" text-anchor="middle" font-size="8.8" font-weight="700" fill="#0f172a" transform="rotate(-90 16 123.0)">Gap Leak ↓</text>
+<rect x="58" y="204" width="962" height="82" fill="#fafbfc" stroke="#cbd5e1"/>
+<line x1="58" y1="286.0" x2="1020" y2="286.0" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="53" y="289.0" text-anchor="end" font-size="8.0" fill="#475569">0</text>
+<line x1="58" y1="258.7" x2="1020" y2="258.7" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="53" y="261.7" text-anchor="end" font-size="8.0" fill="#475569">20</text>
+<line x1="58" y1="231.3" x2="1020" y2="231.3" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="53" y="234.3" text-anchor="end" font-size="8.0" fill="#475569">40</text>
+<line x1="58" y1="204.0" x2="1020" y2="204.0" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="53" y="207.0" text-anchor="end" font-size="8.0" fill="#475569">60</text>
+<text x="16" y="245.0" text-anchor="middle" font-size="8.5" font-weight="700" fill="#0f172a" transform="rotate(-90 16 245.0)">SNR (dB) ↑</text>
+<rect x="64.0" y="87.6" width="41.4" height="104.4" rx="1.5" fill="#dc2626"/>
+<text x="84.7" y="84.6" text-anchor="middle" font-size="7.3" font-weight="700" fill="#dc2626">0.87 (24r)</text>
+<rect x="64.0" y="260.1" width="41.4" height="25.9" rx="1.5" fill="#dc2626" opacity="0.80"/>
+<text x="84.7" y="257.6" text-anchor="middle" font-size="7.1" font-weight="700" fill="#1e293b">19</text>
+<text x="84.7" y="293" text-anchor="end" font-size="7.3" font-weight="500" fill="#1e293b" transform="rotate(-28 84.7 293)">E3d Music Ctrl</text>
+<rect x="117.4" y="92.7" width="41.4" height="99.3" rx="1.5" fill="#dc2626"/>
+<text x="138.2" y="89.7" text-anchor="middle" font-size="7.3" font-weight="700" fill="#dc2626">0.83 (34r)</text>
+<rect x="117.4" y="259.7" width="41.4" height="26.3" rx="1.5" fill="#dc2626" opacity="0.80"/>
+<text x="138.2" y="257.2" text-anchor="middle" font-size="7.1" font-weight="700" fill="#1e293b">19</text>
+<text x="138.2" y="293" text-anchor="end" font-size="7.3" font-weight="500" fill="#1e293b" transform="rotate(-28 138.2 293)">E1-1 Asks Music</text>
+<rect x="170.9" y="108.0" width="41.4" height="84.0" rx="1.5" fill="#ea580c"/>
+<text x="191.6" y="105.0" text-anchor="middle" font-size="7.3" font-weight="700" fill="#ea580c">0.70 (30r)</text>
+<rect x="170.9" y="260.3" width="41.4" height="25.7" rx="1.5" fill="#ea580c" opacity="0.80"/>
+<text x="191.6" y="257.8" text-anchor="middle" font-size="7.1" font-weight="700" fill="#1e293b">19</text>
+<text x="191.6" y="293" text-anchor="end" font-size="7.3" font-weight="500" fill="#1e293b" transform="rotate(-28 191.6 293)">E1-3 Head-Only</text>
+<rect x="224.3" y="128.8" width="41.4" height="63.2" rx="1.5" fill="#b91c1c"/>
+<text x="245.1" y="125.8" text-anchor="middle" font-size="7.3" font-weight="700" fill="#b91c1c">0.53 (14r)</text>
+<rect x="224.3" y="272.9" width="41.4" height="13.1" rx="1.5" fill="#b91c1c" opacity="0.80"/>
+<text x="245.1" y="270.4" text-anchor="middle" font-size="7.1" font-weight="700" fill="#1e293b">10</text>
+<text x="245.1" y="293" text-anchor="end" font-size="7.3" font-weight="700" fill="#b91c1c" transform="rotate(-28 245.1 293)">E3h Fantasy (No E1!)</text>
+<rect x="277.8" y="166.1" width="41.4" height="25.9" rx="1.5" fill="#d97706"/>
+<text x="298.5" y="163.1" text-anchor="middle" font-size="7.3" font-weight="700" fill="#d97706">0.22 (7r)</text>
+<rect x="277.8" y="242.5" width="41.4" height="43.5" rx="1.5" fill="#d97706" opacity="0.80"/>
+<text x="298.5" y="240.0" text-anchor="middle" font-size="7.1" font-weight="700" fill="#1e293b">32</text>
+<text x="298.5" y="293" text-anchor="end" font-size="7.3" font-weight="700" fill="#d97706" transform="rotate(-28 298.5 293)">E3j Sci-Fi (No E1!)</text>
+<rect x="331.2" y="179.9" width="41.4" height="12.1" rx="1.5" fill="#f59e0b"/>
+<text x="351.9" y="176.9" text-anchor="middle" font-size="7.3" font-weight="700" fill="#f59e0b">0.10 (1r)</text>
+<rect x="331.2" y="250.0" width="41.4" height="36.0" rx="1.5" fill="#f59e0b" opacity="0.80"/>
+<text x="351.9" y="247.5" text-anchor="middle" font-size="7.1" font-weight="700" fill="#1e293b">26</text>
+<text x="351.9" y="293" text-anchor="end" font-size="7.3" font-weight="500" fill="#1e293b" transform="rotate(-28 351.9 293)">E3a Verbose 1344t</text>
+<rect x="384.7" y="186.3" width="41.4" height="5.7" rx="1.5" fill="#0284c7"/>
+<text x="405.4" y="183.3" text-anchor="middle" font-size="7.3" font-weight="700" fill="#0284c7">0.05 (2r)</text>
+<rect x="384.7" y="244.6" width="41.4" height="41.4" rx="1.5" fill="#0284c7" opacity="0.80"/>
+<text x="405.4" y="242.1" text-anchor="middle" font-size="7.1" font-weight="700" fill="#1e293b">30</text>
+<text x="405.4" y="293" text-anchor="end" font-size="7.3" font-weight="500" fill="#1e293b" transform="rotate(-28 405.4 293)">E3g Police 720p</text>
+<rect x="438.1" y="190.0" width="41.4" height="2.0" rx="1.5" fill="#0284c7"/>
+<text x="458.8" y="186.0" text-anchor="middle" font-size="7.2" font-weight="700" fill="#0284c7">0.00</text>
+<rect x="438.1" y="221.9" width="41.4" height="64.1" rx="1.5" fill="#0284c7" opacity="0.80"/>
+<text x="458.8" y="219.4" text-anchor="middle" font-size="7.1" font-weight="700" fill="#1e293b">47</text>
+<text x="458.8" y="293" text-anchor="end" font-size="7.3" font-weight="500" fill="#1e293b" transform="rotate(-28 458.8 293)">E3b Boardroom 640p</text>
+<rect x="491.6" y="190.0" width="41.4" height="2.0" rx="1.5" fill="#0284c7"/>
+<text x="512.3" y="186.0" text-anchor="middle" font-size="7.2" font-weight="700" fill="#0284c7">0.00</text>
+<rect x="491.6" y="242.8" width="41.4" height="43.2" rx="1.5" fill="#0284c7" opacity="0.80"/>
+<text x="512.3" y="240.3" text-anchor="middle" font-size="7.1" font-weight="700" fill="#1e293b">32</text>
+<text x="512.3" y="293" text-anchor="end" font-size="7.3" font-weight="500" fill="#1e293b" transform="rotate(-28 512.3 293)">E3f Boardroom 1080p</text>
+<rect x="545.0" y="190.0" width="41.4" height="2.0" rx="1.5" fill="#0284c7"/>
+<text x="565.7" y="186.0" text-anchor="middle" font-size="7.2" font-weight="700" fill="#0284c7">0.00</text>
+<rect x="545.0" y="241.0" width="41.4" height="45.0" rx="1.5" fill="#0284c7" opacity="0.80"/>
+<text x="565.7" y="238.5" text-anchor="middle" font-size="7.1" font-weight="700" fill="#1e293b">33</text>
+<text x="565.7" y="293" text-anchor="end" font-size="7.3" font-weight="500" fill="#1e293b" transform="rotate(-28 565.7 293)">E3i Thriller 720p</text>
+<rect x="598.4" y="190.0" width="41.4" height="2.0" rx="1.5" fill="#0f766e"/>
+<text x="619.2" y="186.0" text-anchor="middle" font-size="7.2" font-weight="700" fill="#0f766e">0.00</text>
+<rect x="598.4" y="224.8" width="41.4" height="61.2" rx="1.5" fill="#0f766e" opacity="0.80"/>
+<text x="619.2" y="222.3" text-anchor="middle" font-size="7.1" font-weight="700" fill="#1e293b">45</text>
+<text x="619.2" y="293" text-anchor="end" font-size="7.3" font-weight="700" fill="#1e293b" transform="rotate(-28 619.2 293)">E1-4 Asks Music+E1</text>
+<rect x="651.9" y="190.0" width="41.4" height="2.0" rx="1.5" fill="#0f766e"/>
+<text x="672.6" y="186.0" text-anchor="middle" font-size="7.2" font-weight="700" fill="#0f766e">0.00</text>
+<rect x="651.9" y="231.8" width="41.4" height="54.2" rx="1.5" fill="#0f766e" opacity="0.80"/>
+<text x="672.6" y="229.3" text-anchor="middle" font-size="7.1" font-weight="700" fill="#1e293b">40</text>
+<text x="672.6" y="293" text-anchor="end" font-size="7.3" font-weight="700" fill="#1e293b" transform="rotate(-28 672.6 293)">E7-4 Ultimate 1080p</text>
+<rect x="705.3" y="190.0" width="41.4" height="2.0" rx="1.5" fill="#0f766e"/>
+<text x="726.1" y="186.0" text-anchor="middle" font-size="7.2" font-weight="700" fill="#0f766e">0.00</text>
+<rect x="705.3" y="241.2" width="41.4" height="44.8" rx="1.5" fill="#0f766e" opacity="0.80"/>
+<text x="726.1" y="238.7" text-anchor="middle" font-size="7.1" font-weight="700" fill="#1e293b">33</text>
+<text x="726.1" y="293" text-anchor="end" font-size="7.3" font-weight="700" fill="#1e293b" transform="rotate(-28 726.1 293)">E7-5 12s Turbo 1080p</text>
+<rect x="758.8" y="190.0" width="41.4" height="2.0" rx="1.5" fill="#0f766e"/>
+<text x="779.5" y="186.0" text-anchor="middle" font-size="7.2" font-weight="700" fill="#0f766e">0.00</text>
+<rect x="758.8" y="238.1" width="41.4" height="47.9" rx="1.5" fill="#0f766e" opacity="0.80"/>
+<text x="779.5" y="235.6" text-anchor="middle" font-size="7.1" font-weight="700" fill="#1e293b">35</text>
+<text x="779.5" y="293" text-anchor="end" font-size="7.3" font-weight="700" fill="#1e293b" transform="rotate(-28 779.5 293)">E7-6 8s Duo 1080p</text>
+<rect x="812.2" y="190.0" width="41.4" height="2.0" rx="1.5" fill="#15803d"/>
+<text x="832.9" y="186.0" text-anchor="middle" font-size="7.2" font-weight="700" fill="#15803d">0.00</text>
+<rect x="812.2" y="216.5" width="41.4" height="69.5" rx="1.5" fill="#15803d" opacity="0.80"/>
+<text x="832.9" y="214.0" text-anchor="middle" font-size="7.1" font-weight="700" fill="#1e293b">51</text>
+<text x="832.9" y="293" text-anchor="end" font-size="7.3" font-weight="700" fill="#1e293b" transform="rotate(-28 832.9 293)">Live :8092 FL2VA</text>
+<rect x="865.7" y="190.0" width="41.4" height="2.0" rx="1.5" fill="#15803d"/>
+<text x="886.4" y="186.0" text-anchor="middle" font-size="7.2" font-weight="700" fill="#15803d">0.00</text>
+<rect x="865.7" y="254.0" width="41.4" height="32.0" rx="1.5" fill="#15803d" opacity="0.80"/>
+<text x="886.4" y="251.5" text-anchor="middle" font-size="7.1" font-weight="700" fill="#1e293b">23</text>
+<text x="886.4" y="293" text-anchor="end" font-size="7.3" font-weight="700" fill="#1e293b" transform="rotate(-28 886.4 293)">Live :8092 Ref2VA</text>
+<rect x="919.1" y="190.0" width="41.4" height="2.0" rx="1.5" fill="#15803d"/>
+<text x="939.8" y="186.0" text-anchor="middle" font-size="7.2" font-weight="700" fill="#15803d">0.00</text>
+<rect x="919.1" y="233.8" width="41.4" height="52.2" rx="1.5" fill="#15803d" opacity="0.80"/>
+<text x="939.8" y="231.3" text-anchor="middle" font-size="7.1" font-weight="700" fill="#1e293b">38</text>
+<text x="939.8" y="293" text-anchor="end" font-size="7.3" font-weight="700" fill="#1e293b" transform="rotate(-28 939.8 293)">12s 720p Duo0.35</text>
+<rect x="972.6" y="190.0" width="41.4" height="2.0" rx="1.5" fill="#15803d"/>
+<text x="993.3" y="186.0" text-anchor="middle" font-size="7.2" font-weight="700" fill="#15803d">0.00</text>
+<rect x="972.6" y="231.6" width="41.4" height="54.4" rx="1.5" fill="#15803d" opacity="0.80"/>
+<text x="993.3" y="229.1" text-anchor="middle" font-size="7.1" font-weight="700" fill="#1e293b">40</text>
+<text x="993.3" y="293" text-anchor="end" font-size="7.3" font-weight="700" fill="#1e293b" transform="rotate(-28 993.3 293)">12s 1080p Duo0.35</text>
+</svg>

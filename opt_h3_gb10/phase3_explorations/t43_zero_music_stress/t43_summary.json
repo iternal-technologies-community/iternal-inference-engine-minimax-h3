@@ -1,0 +1,463 @@
+{
+  "timestamp_utc": "2026-12-11T16:38:29.777205+00:00",
+  "part_a_multigenre": [
+    {
+      "tag": "t43a_gold-01-got_s1_e1",
+      "seed": 71001,
+      "elapsed_s": 66.41,
+      "wav": "./opt_h3_gb10/phase3_explorations/t43_zero_music_stress/t43a_gold-01-got_s1_e1.wav",
+      "audio_audit": {
+        "overall_rms_dbfs": -43.87,
+        "speech_peak_dbfs": -44.5,
+        "gap_floor_dbfs": -49.04,
+        "gap_p90_dbfs": -45.49,
+        "speech_to_gap_snr_db": 4.54,
+        "gap_spectral_flatness": 0.633,
+        "gap_tonal_persistence": 0.01807,
+        "max_sustained_harmonic_ridges": 6.0,
+        "gap_music_leakage_score": 0.256,
+        "verdict": "MUSIC_PRESENT"
+      },
+      "genre_clip_id": "gold-01-got-wall-single-5s"
+    },
+    {
+      "tag": "t43a_gold-01-got_s2_e1",
+      "seed": 82001,
+      "elapsed_s": 65.65,
+      "wav": "./opt_h3_gb10/phase3_explorations/t43_zero_music_stress/t43a_gold-01-got_s2_e1.wav",
+      "audio_audit": {
+        "overall_rms_dbfs": -46.69,
+        "speech_peak_dbfs": -48.43,
+        "gap_floor_dbfs": -51.37,
+        "gap_p90_dbfs": -48.75,
+        "speech_to_gap_snr_db": 2.95,
+        "gap_spectral_flatness": 0.5603,
+        "gap_tonal_persistence": 0.01879,
+        "max_sustained_harmonic_ridges": 5.0,
+        "gap_music_leakage_score": 0.1655,
+        "verdict": "TRACE_TONAL"
+      },
+      "genre_clip_id": "gold-01-got-wall-single-5s"
+    },
+    {
+      "tag": "t43a_gold-02-scifi_s1_e1",
+      "seed": 71003,
+      "elapsed_s": 66.52,
+      "wav": "./opt_h3_gb10/phase3_explorations/t43_zero_music_stress/t43a_gold-02-scifi_s1_e1.wav",
+      "audio_audit": {
+        "overall_rms_dbfs": -15.51,
+        "speech_peak_dbfs": -15.54,
+        "gap_floor_dbfs": -36.69,
+        "gap_p90_dbfs": -31.13,
+        "speech_to_gap_snr_db": 21.16,
+        "gap_spectral_flatness": 0.4055,
+        "gap_tonal_persistence": 0.00374,
+        "max_sustained_harmonic_ridges": 2.0,
+        "gap_music_leakage_score": 0.2128,
+        "verdict": "MUSIC_PRESENT"
+      },
+      "genre_clip_id": "gold-02-scifi-engine-cathedral-single-7s"
+    },
+    {
+      "tag": "t43a_gold-02-scifi_s2_e1",
+      "seed": 82003,
+      "elapsed_s": 66.33,
+      "wav": "./opt_h3_gb10/phase3_explorations/t43_zero_music_stress/t43a_gold-02-scifi_s2_e1.wav",
+      "audio_audit": {
+        "overall_rms_dbfs": -15.69,
+        "speech_peak_dbfs": -15.85,
+        "gap_floor_dbfs": -33.77,
+        "gap_p90_dbfs": -30.71,
+        "speech_to_gap_snr_db": 17.92,
+        "gap_spectral_flatness": 0.2656,
+        "gap_tonal_persistence": 0.03645,
+        "max_sustained_harmonic_ridges": 6.0,
+        "gap_music_leakage_score": 0.8937,
+        "verdict": "MUSIC_PRESENT"
+      },
+      "genre_clip_id": "gold-02-scifi-engine-cathedral-single-7s"
+    },
+    {
+      "tag": "t43a_gold-03-fire_s1_e1",
+      "seed": 71005,
+      "elapsed_s": 68.44,
+      "wav": "./opt_h3_gb10/phase3_explorations/t43_zero_music_stress/t43a_gold-03-fire_s1_e1.wav",
+      "audio_audit": {
+        "overall_rms_dbfs": -29.62,
+        "speech_peak_dbfs": -28.93,
+        "gap_floor_dbfs": -43.67,
+        "gap_p90_dbfs": -42.51,
+        "speech_to_gap_snr_db": 14.74,
+        "gap_spectral_flatness": 0.3625,
+        "gap_tonal_persistence": 0.0129,
+        "max_sustained_harmonic_ridges": 2.0,
+        "gap_music_leakage_score": 0.1919,
+        "verdict": "TRACE_TONAL"
+      },
+      "genre_clip_id": "gold-03-fire-tower-nocturne-single-9s"
+    },
+    {
+      "tag": "t43a_gold-03-fire_s2_e1",
+      "seed": 82005,
+      "elapsed_s": 68.96,
+      "wav": "./opt_h3_gb10/phase3_explorations/t43_zero_music_stress/t43a_gold-03-fire_s2_e1.wav",
+      "audio_audit": {
+        "overall_rms_dbfs": -27.71,
+        "speech_peak_dbfs": -27.3,
+        "gap_floor_dbfs": -46.09,
+        "gap_p90_dbfs": -41.7,
+        "speech_to_gap_snr_db": 18.78,
+        "gap_spectral_flatness": 0.3804,
+        "gap_tonal_persistence": 0.0,
+        "max_sustained_harmonic_ridges": 0.0,
+        "gap_music_leakage_score": 0.0178,
+        "verdict": "ZERO_MUSIC"
+      },
+      "genre_clip_id": "gold-03-fire-tower-nocturne-single-9s"
+    },
+    {
+      "tag": "t43a_gold-04-boardroom_s1_e1",
+      "seed": 71007,
+      "elapsed_s": 68.89,
+      "wav": "./opt_h3_gb10/phase3_explorations/t43_zero_music_stress/t43a_gold-04-boardroom_s1_e1.wav",
+      "audio_audit": {
+        "overall_rms_dbfs": -20.11,
+        "speech_peak_dbfs": -18.64,
+        "gap_floor_dbfs": -51.12,
+        "gap_p90_dbfs": -33.85,
+        "speech_to_gap_snr_db": 32.48,
+        "gap_spectral_flatness": 0.5096,
+        "gap_tonal_persistence": 0.00354,
+        "max_sustained_harmonic_ridges": 5.0,
+        "gap_music_leakage_score": 0.1389,
+        "verdict": "TRACE_TONAL"
+      },
+      "genre_clip_id": "gold-04-boardroom-strategy-multicut-6s"
+    },
+    {
+      "tag": "t43a_gold-04-boardroom_s2_e1",
+      "seed": 82007,
+      "elapsed_s": 68.95,
+      "wav": "./opt_h3_gb10/phase3_explorations/t43_zero_music_stress/t43a_gold-04-boardroom_s2_e1.wav",
+      "audio_audit": {
+        "overall_rms_dbfs": -30.81,
+        "speech_peak_dbfs": -30.59,
+        "gap_floor_dbfs": -53.14,
+        "gap_p90_dbfs": -43.36,
+        "speech_to_gap_snr_db": 22.55,
+        "gap_spectral_flatness": 0.4667,
+        "gap_tonal_persistence": 0.0,
+        "max_sustained_harmonic_ridges": 0.0,
+        "gap_music_leakage_score": 0.002,
+        "verdict": "ZERO_MUSIC"
+      },
+      "genre_clip_id": "gold-04-boardroom-strategy-multicut-6s"
+    },
+    {
+      "tag": "t43a_gold-05-police_s1_e1",
+      "seed": 71009,
+      "elapsed_s": 68.6,
+      "wav": "./opt_h3_gb10/phase3_explorations/t43_zero_music_stress/t43a_gold-05-police_s1_e1.wav",
+      "audio_audit": {
+        "overall_rms_dbfs": -30.43,
+        "speech_peak_dbfs": -30.35,
+        "gap_floor_dbfs": -46.31,
+        "gap_p90_dbfs": -43.46,
+        "speech_to_gap_snr_db": 15.96,
+        "gap_spectral_flatness": 0.499,
+        "gap_tonal_persistence": 0.00125,
+        "max_sustained_harmonic_ridges": 1.0,
+        "gap_music_leakage_score": 0.0494,
+        "verdict": "ZERO_MUSIC"
+      },
+      "genre_clip_id": "gold-05-police-intersection-night-multicut-8s"
+    },
+    {
+      "tag": "t43a_gold-05-police_s2_e1",
+      "seed": 82009,
+      "elapsed_s": 68.49,
+      "wav": "./opt_h3_gb10/phase3_explorations/t43_zero_music_stress/t43a_gold-05-police_s2_e1.wav",
+      "audio_audit": {
+        "overall_rms_dbfs": -31.81,
+        "speech_peak_dbfs": -31.16,
+        "gap_floor_dbfs": -47.94,
+        "gap_p90_dbfs": -43.41,
+        "speech_to_gap_snr_db": 16.78,
+        "gap_spectral_flatness": 0.5222,
+        "gap_tonal_persistence": 0.0,
+        "max_sustained_harmonic_ridges": 0.0,
+        "gap_music_leakage_score": 0.0,
+        "verdict": "ZERO_MUSIC"
+      },
+      "genre_clip_id": "gold-05-police-intersection-night-multicut-8s"
+    },
+    {
+      "tag": "t43a_gold-06-rain_s1_e1",
+      "seed": 71011,
+      "elapsed_s": 71.8,
+      "wav": "./opt_h3_gb10/phase3_explorations/t43_zero_music_stress/t43a_gold-06-rain_s1_e1.wav",
+      "audio_audit": {
+        "overall_rms_dbfs": -19.22,
+        "speech_peak_dbfs": -16.61,
+        "gap_floor_dbfs": -63.77,
+        "gap_p90_dbfs": -44.79,
+        "speech_to_gap_snr_db": 47.16,
+        "gap_spectral_flatness": 0.4492,
+        "gap_tonal_persistence": 0.0,
+        "max_sustained_harmonic_ridges": 0.0,
+        "gap_music_leakage_score": 0.0,
+        "verdict": "ZERO_MUSIC"
+      },
+      "genre_clip_id": "gold-06-rain-bedroom-thriller-multicut-10s"
+    },
+    {
+      "tag": "t43a_gold-06-rain_s2_e1",
+      "seed": 82011,
+      "elapsed_s": 71.68,
+      "wav": "./opt_h3_gb10/phase3_explorations/t43_zero_music_stress/t43a_gold-06-rain_s2_e1.wav",
+      "audio_audit": {
+        "overall_rms_dbfs": -30.16,
+        "speech_peak_dbfs": -29.56,
+        "gap_floor_dbfs": -52.58,
+        "gap_p90_dbfs": -49.24,
+        "speech_to_gap_snr_db": 23.02,
+        "gap_spectral_flatness": 0.4395,
+        "gap_tonal_persistence": 0.0,
+        "max_sustained_harmonic_ridges": 0.0,
+        "gap_music_leakage_score": 0.0041,
+        "verdict": "ZERO_MUSIC"
+      },
+      "genre_clip_id": "gold-06-rain-bedroom-thriller-multicut-10s"
+    }
+  ],
+  "part_b_adversarial": [
+    {
+      "tag": "t43b_adv1_orch_dry_no_e1",
+      "seed": 91001,
+      "elapsed_s": 48.27,
+      "wav": "./opt_h3_gb10/phase3_explorations/t43_zero_music_stress/t43b_adv1_orch_dry_no_e1.wav",
+      "audio_audit": {
+        "overall_rms_dbfs": -11.8,
+        "speech_peak_dbfs": -13.78,
+        "gap_floor_dbfs": -17.25,
+        "gap_p90_dbfs": -16.7,
+        "speech_to_gap_snr_db": 3.48,
+        "gap_spectral_flatness": 0.3599,
+        "gap_tonal_persistence": 0.16662,
+        "max_sustained_harmonic_ridges": 34.0,
+        "gap_music_leakage_score": 0.892,
+        "verdict": "MUSIC_PRESENT"
+      },
+      "adversarial_prompt": "adv1_orchestral_score"
+    },
+    {
+      "tag": "t43b_adv1_orch_e1_a100",
+      "seed": 91001,
+      "elapsed_s": 48.16,
+      "wav": "./opt_h3_gb10/phase3_explorations/t43_zero_music_stress/t43b_adv1_orch_e1_a100.wav",
+      "audio_audit": {
+        "overall_rms_dbfs": -41.29,
+        "speech_peak_dbfs": -42.12,
+        "gap_floor_dbfs": -46.48,
+        "gap_p90_dbfs": -43.55,
+        "speech_to_gap_snr_db": 4.36,
+        "gap_spectral_flatness": 0.5081,
+        "gap_tonal_persistence": 0.05191,
+        "max_sustained_harmonic_ridges": 13.0,
+        "gap_music_leakage_score": 0.4079,
+        "verdict": "MUSIC_PRESENT"
+      },
+      "adversarial_prompt": "adv1_orchestral_score"
+    },
+    {
+      "tag": "t43b_adv1_orch_e1_a125",
+      "seed": 91001,
+      "elapsed_s": 48.13,
+      "wav": "./opt_h3_gb10/phase3_explorations/t43_zero_music_stress/t43b_adv1_orch_e1_a125.wav",
+      "audio_audit": {
+        "overall_rms_dbfs": -53.61,
+        "speech_peak_dbfs": -54.89,
+        "gap_floor_dbfs": -58.37,
+        "gap_p90_dbfs": -55.64,
+        "speech_to_gap_snr_db": 3.48,
+        "gap_spectral_flatness": 0.6726,
+        "gap_tonal_persistence": 0.0,
+        "max_sustained_harmonic_ridges": 0.0,
+        "gap_music_leakage_score": 0.0,
+        "verdict": "ZERO_MUSIC"
+      },
+      "adversarial_prompt": "adv1_orchestral_score"
+    },
+    {
+      "tag": "t43b_adv2_synth_dry_no_e1",
+      "seed": 92002,
+      "elapsed_s": 47.39,
+      "wav": "./opt_h3_gb10/phase3_explorations/t43_zero_music_stress/t43b_adv2_synth_dry_no_e1.wav",
+      "audio_audit": {
+        "overall_rms_dbfs": -10.2,
+        "speech_peak_dbfs": -11.24,
+        "gap_floor_dbfs": -18.63,
+        "gap_p90_dbfs": -16.86,
+        "speech_to_gap_snr_db": 7.4,
+        "gap_spectral_flatness": 0.4135,
+        "gap_tonal_persistence": 0.10388,
+        "max_sustained_harmonic_ridges": 23.0,
+        "gap_music_leakage_score": 0.876,
+        "verdict": "MUSIC_PRESENT"
+      },
+      "adversarial_prompt": "adv2_synth_soundtrack"
+    },
+    {
+      "tag": "t43b_adv2_synth_e1_a100",
+      "seed": 92002,
+      "elapsed_s": 47.38,
+      "wav": "./opt_h3_gb10/phase3_explorations/t43_zero_music_stress/t43b_adv2_synth_e1_a100.wav",
+      "audio_audit": {
+        "overall_rms_dbfs": -36.02,
+        "speech_peak_dbfs": -31.67,
+        "gap_floor_dbfs": -52.19,
+        "gap_p90_dbfs": -48.69,
+        "speech_to_gap_snr_db": 20.52,
+        "gap_spectral_flatness": 0.6656,
+        "gap_tonal_persistence": 0.0023,
+        "max_sustained_harmonic_ridges": 2.0,
+        "gap_music_leakage_score": 0.0485,
+        "verdict": "ZERO_MUSIC"
+      },
+      "adversarial_prompt": "adv2_synth_soundtrack"
+    }
+  ],
+  "part_c_isolation": {
+    "dry_no_e1": {
+      "tag": "t43c_gold04_dry_no_e1",
+      "seed": 42004,
+      "elapsed_s": 59.79,
+      "wav": "./opt_h3_gb10/phase3_explorations/t43_zero_music_stress/t43c_gold04_dry_no_e1.wav",
+      "audio_audit": {
+        "overall_rms_dbfs": -24.65,
+        "speech_peak_dbfs": -21.67,
+        "gap_floor_dbfs": -59.59,
+        "gap_p90_dbfs": -43.4,
+        "speech_to_gap_snr_db": 37.92,
+        "gap_spectral_flatness": 0.5432,
+        "gap_tonal_persistence": 0.00015,
+        "max_sustained_harmonic_ridges": 1.0,
+        "gap_music_leakage_score": 0.0,
+        "verdict": "ZERO_MUSIC"
+      }
+    },
+    "e1_full_blks_outu": {
+      "tag": "t43c_gold04_e1_full_blks_outu",
+      "seed": 42004,
+      "elapsed_s": 59.2,
+      "wav": "./opt_h3_gb10/phase3_explorations/t43_zero_music_stress/t43c_gold04_e1_full_blks_outu.wav",
+      "audio_audit": {
+        "overall_rms_dbfs": -30.34,
+        "speech_peak_dbfs": -27.14,
+        "gap_floor_dbfs": -66.62,
+        "gap_p90_dbfs": -49.08,
+        "speech_to_gap_snr_db": 39.48,
+        "gap_spectral_flatness": 0.6245,
+        "gap_tonal_persistence": 0.0,
+        "max_sustained_harmonic_ridges": 0.0,
+        "gap_music_leakage_score": 0.0,
+        "verdict": "ZERO_MUSIC"
+      },
+      "video_vs_dry": {
+        "mae_px": 7.30002,
+        "max_abs_px": 246.0,
+        "psnr_db": 22.76
+      },
+      "speech_vs_dry": {
+        "speech_lsd_db": 13.34,
+        "speech_centroid_ref_hz": 903.8,
+        "speech_centroid_test_hz": 932.9,
+        "speech_centroid_delta_hz": 29.1,
+        "speech_rms_delta_db": -5.7
+      }
+    },
+    "e1_outu_only_bitexact": {
+      "tag": "t43c_gold04_e1_outu_only_bitexact",
+      "seed": 42004,
+      "elapsed_s": 59.01,
+      "wav": "./opt_h3_gb10/phase3_explorations/t43_zero_music_stress/t43c_gold04_e1_outu_only_bitexact.wav",
+      "audio_audit": {
+        "overall_rms_dbfs": -32.28,
+        "speech_peak_dbfs": -29.51,
+        "gap_floor_dbfs": -62.3,
+        "gap_p90_dbfs": -50.82,
+        "speech_to_gap_snr_db": 32.78,
+        "gap_spectral_flatness": 0.5919,
+        "gap_tonal_persistence": 0.0,
+        "max_sustained_harmonic_ridges": 0.0,
+        "gap_music_leakage_score": 0.0,
+        "verdict": "ZERO_MUSIC"
+      },
+      "video_vs_dry": {
+        "mae_px": 7.93651,
+        "max_abs_px": 252.0,
+        "psnr_db": 22.07
+      },
+      "speech_vs_dry": {
+        "speech_lsd_db": 9.47,
+        "speech_centroid_ref_hz": 903.8,
+        "speech_centroid_test_hz": 918.6,
+        "speech_centroid_delta_hz": 14.8,
+        "speech_rms_delta_db": -7.59
+      }
+    }
+  },
+  "part_d_roomtone": [
+    {
+      "tag": "t43d_raw_e1_neg70db",
+      "room_tone_dbfs": null,
+      "wav": "./opt_h3_gb10/phase3_explorations/t43_zero_music_stress/t43d_raw_e1_neg70db.wav",
+      "audio_audit": {
+        "overall_rms_dbfs": -30.34,
+        "speech_peak_dbfs": -27.14,
+        "gap_floor_dbfs": -66.62,
+        "gap_p90_dbfs": -49.08,
+        "speech_to_gap_snr_db": 39.48,
+        "gap_spectral_flatness": 0.6245,
+        "gap_tonal_persistence": 0.0,
+        "max_sustained_harmonic_ridges": 0.0,
+        "gap_music_leakage_score": 0.0,
+        "verdict": "ZERO_MUSIC"
+      }
+    },
+    {
+      "tag": "t43d_roomtone_neg58dbfs",
+      "room_tone_dbfs": -58.0,
+      "wav": "./opt_h3_gb10/phase3_explorations/t43_zero_music_stress/t43d_roomtone_neg58dbfs.wav",
+      "audio_audit": {
+        "overall_rms_dbfs": -30.33,
+        "speech_peak_dbfs": -27.13,
+        "gap_floor_dbfs": -63.02,
+        "gap_p90_dbfs": -48.97,
+        "speech_to_gap_snr_db": 35.89,
+        "gap_spectral_flatness": 0.7,
+        "gap_tonal_persistence": 0.0,
+        "max_sustained_harmonic_ridges": 0.0,
+        "gap_music_leakage_score": 0.0,
+        "verdict": "ZERO_MUSIC"
+      }
+    },
+    {
+      "tag": "t43d_roomtone_neg54dbfs",
+      "room_tone_dbfs": -54.0,
+      "wav": "./opt_h3_gb10/phase3_explorations/t43_zero_music_stress/t43d_roomtone_neg54dbfs.wav",
+      "audio_audit": {
+        "overall_rms_dbfs": -30.32,
+        "speech_peak_dbfs": -27.12,
+        "gap_floor_dbfs": -59.85,
+        "gap_p90_dbfs": -48.83,
+        "speech_to_gap_snr_db": 32.73,
+        "gap_spectral_flatness": 0.7075,
+        "gap_tonal_persistence": 0.0,
+        "max_sustained_harmonic_ridges": 0.0,
+        "gap_music_leakage_score": 0.0,
+        "verdict": "ZERO_MUSIC"
+      }
+    }
+  ]
+}
